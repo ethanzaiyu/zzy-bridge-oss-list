@@ -104,12 +104,19 @@ const tablet=window.matchMedia('(max-width:890px)')
 const simple=(n,d=1)=>Number.isSafeInteger(+n)&&+n>0?+n:d
 const valid=(m,k)=>k&&Object.hasOwn(m,k)
 const homeLink='https://ethanzaiyu.github.io/zzy-bridge-oss-list/'
-let current=[],pageRows=[],pageCount=1,tab='focus',compact=!!restore('compact',true),timer,topicSet,topicSection=0,dialogId='',choosing=0
-let size=[5,10,20].includes(restore('size',0))?restore('size',0):0
+// A narrow screen and a desktop can have different preferences on one device.
+const layoutKey=()=>tablet.matches?'narrow':'wide'
+const layouts={narrow:!!restore('compact-narrow',true),wide:!!restore('compact-wide',false)}
+const sizes=Object.fromEntries(['narrow','wide'].map(k=>{
+ const n=restore('size-'+k,0)
+ return [k,[5,10,20].includes(n)?n:0]
+}))
+let current=[],pageRows=[],pageCount=1,tab='focus',compact=layouts[layoutKey()],timer,topicSet,topicSection=0,dialogId='',choosing=0
+let size=sizes[layoutKey()]
 const perPage=()=>size||(tablet.matches?5:10)
 const defaultState=(view='home')=>({view,query:'',group:'',mode:'',kind:'',flag:'',page:1,left:'galena',right:'q235',part:'base',route:0})
 let state=defaultState()
-const panelNames={base:'桥型与工况',channels:'测点与采样',scope:'适用边界',full:'全部'}
+const panelNames={base:'桥型工况',channels:'测点采样',scope:'适用边界',full:'全部'}
 const toast=message=>{
  clearTimeout(timer);let el=$('toast');($('dialog').open?$('dialog'):$('app')).appendChild(el)
  el.textContent=message;el.hidden=false;timer=setTimeout(()=>el.hidden=true,2100)
@@ -240,7 +247,7 @@ function tile(t){
  let meta='<small>'+esc(labels[t.group]?.[0]||byGroup.get(t.group).name)+'</small><small>'+esc(modeText(t))+'</small>'
  if(t.archived||t.special)meta+='<small class="flag">'+(t.archived?'已归档':'许可提醒')+'</small>'
  if(t.compare)meta+='<small>对照 '+esc(t.compare)+'</small>'
- return '<article class="tool">'+swatch(t.group)+'<div class="core">'+titleLink(t,esc(t.name)+icon('out'),'name')+'<div class="description">'+esc(t.use)+'</div><div class="meta">'+meta+'</div></div><div class="miniTools">'+star(t.name)+'<button class="low" aria-label="'+esc(t.name)+' 详情" data-detail="'+esc(t.name)+'">详情</button></div></article>'
+ return '<article class="tool">'+swatch(t.group)+'<div class="core">'+titleLink(t,'<span>'+esc(t.name)+'</span>'+icon('out'),'name')+'<div class="description">'+esc(t.use)+'</div><div class="meta">'+meta+'</div></div><div class="miniTools">'+star(t.name)+'<button class="low" aria-label="'+esc(t.name)+' 详情" data-detail="'+esc(t.name)+'">详情</button></div></article>'
 }
 function wayRow(r){
  const i=(isPlan()?plans:routes).indexOf(r)+1
@@ -314,11 +321,17 @@ function openRoute(i){
 // Every long subject list is scoped to a picker or a page.
 function startTopics(edit){
  topicSet=fav.slice();topicSection=0
- popup(edit?'edit':'topics',edit?'自定义常用方向':'研究方向','<label class="pickSearch">'+icon('search')+'<input type="search" id="topicQuery" aria-label="搜索方向" placeholder="搜方向、工具或关键词"></label><div id="subnav" class="railTabs"></div><div id="topicList" class="topicGrid"></div><div class="shelf" id="topicFooter"></div>',true)
+ popup(edit?'edit':'topics',edit?'自定义常用方向':'研究方向',(edit?'<div id="pins"></div>':'')+'<label class="pickSearch">'+icon('search')+'<input type="search" id="topicQuery" aria-label="搜索方向" placeholder="搜方向、工具或关键词"></label><div id="subnav" class="railTabs"></div><div id="topicList" class="topicGrid"></div><div class="shelf" id="topicFooter"></div>',true)
  paintTopics()
 }
 function paintTopics(){
  const edit=dialogId==='edit',q=folded($('topicQuery').value.trim())
+ if(edit){
+  $('pins').innerHTML='<small>'+(topicSet.length===6?'点 × 移除一个方向，再从下方补选':'还可添加 '+(6-topicSet.length)+' 个方向')+'</small><div class="pinGrid">'+topicSet.map(k=>{
+   const n=esc(labels[k]?.[0]||byGroup.get(k).name)
+   return '<button class="pill" data-pin="'+k+'" aria-label="移除'+n+'">'+n+icon('close')+'</button>'
+  }).join('')+'</div>'
+ }
  $('subnav').innerHTML=q?'':sections.map(([n],i)=>'<button data-section="'+i+'" class="'+(i===topicSection?'selected':'')+'">'+esc(n)+'</button>').join('')
  let set=sections[topicSection][1].split(' ')
  if(q)set=groups.filter(g=>folded([g.name,g.desc,labels[g.id]?.[0]].join(' ')).includes(q)||items.some(t=>t.group===g.id&&folded([t.name,t.alias].join(' ')).includes(q))).map(g=>g.id)
@@ -468,7 +481,7 @@ document.addEventListener('click',e=>{
   go(n,false)
  }
  else if(d.page)page(+d.page)
- else if(d.density!==undefined){compact=!compact;store('compact',compact);renderResults()}
+ else if(d.density!==undefined){const k=layoutKey();compact=layouts[k]=!compact;store('compact-'+k,compact);renderResults()}
  else if(d.export)exportAs(d.export)
  else if(d.part){state.part=d.part;renderCompare();saveLocation()}
  else if(d.compare){
@@ -485,7 +498,7 @@ document.addEventListener('change',e=>{
  switch(e.target.id){
  case 'size':{
   let start=(state.page-1)*perPage()
-  size=+v;store('size',size);go({...state,page:Math.floor(start/perPage())+1},false);break}
+  const k=layoutKey();size=sizes[k]=+v;store('size-'+k,size);go({...state,page:Math.floor(start/perPage())+1},false);break}
  case 'jump':page(+v);break
  case 'studyTag':paintBank(1);break
  default:if(dialogId==='filters')filterEstimate()
@@ -525,7 +538,16 @@ document.addEventListener('keydown',e=>{
 $('theme').onclick=()=>{const k=document.documentElement.dataset.theme==='dark'?'light':'dark';theme(k);store('theme',k)}
 $('toTop').onclick=toStart
 window.addEventListener('scroll',()=>{$('toTop').hidden=window.scrollY<320},{passive:true})
-for(const mq of [tablet,phone])mq.addEventListener('change',()=>{if(!size)state.page=1;render();saveLocation()})
+function layoutChanged(){
+ const start=(state.page-1)*(size||(tablet.matches?10:5)),k=layoutKey()
+ compact=layouts[k];size=sizes[k]
+ if(!$('catalog').hidden){
+  state.page=Math.floor(start/perPage())+1
+  renderResults();saveLocation(false,0);toStart()
+ }
+}
+tablet.addEventListener('change',layoutChanged)
+phone.addEventListener('change',()=>{if(state.view==='home')renderHome()})
 window.addEventListener('popstate',init)
 window.addEventListener('hashchange',init)
 window.addEventListener('pageshow',e=>{if(e.persisted&&state.view==='home')renderHome()})

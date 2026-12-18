@@ -5,7 +5,7 @@
 ## 快速使用
 
 - [首页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) 只显示常用方向与少量精选条目。点「自定义」可替换六个入口。按键盘上的 `/` 聚焦搜索框。
-- [资源库](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all) 支持搜索与组合筛选。窄屏默认每页 5 项，宽屏 10 项。底部栏可直接跳页、调整数量，键盘左右键也能翻页。点名称访问上游，点详情查看许可与命令。
+- [资源库](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all) 支持搜索与组合筛选。窄屏默认每页 5 项紧凑列表，宽屏默认每页 10 项卡片。可切换「卡片 / 列表」，两种屏宽单独记住布局及每页数量。底部栏可直接跳页、调整数量，键盘左右键也能翻页。点名称访问上游，点详情查看许可与命令。
 - 「导出」可选择全部匹配结果或本页。搜索词留在当前浏览器会话，分享链接不携带搜索词。
 - [桥梁档案](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges) 点击 A、B 选择记录，按桥型、测点或适用边界对照。点击「分享」可复制当前组合的链接。布点核查表可按组展开。
 - [研究路线](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways) 可直接搜索任务或工具。点击路线查看步骤、收藏整组或复制任务。
