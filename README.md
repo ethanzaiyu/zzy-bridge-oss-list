@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <strong>420 个独立入口</strong>　·　29 个方向　·　18 条实战路线
+  <strong>430 个独立入口</strong>　·　29 个方向　·　20 条实战路线
 </p>
 <p align="center">
   <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/"><strong>打开在线图谱 ↗</strong></a> · <a href="#目录">全部资源</a> · <a href="BRIDGES.md">桥梁档案</a> · <a href="ROUTES.md">实战路线</a> · <a href="METHOD.md">核验说明</a>
@@ -20,10 +20,11 @@
 
 ## 桥梁监测专题
 
-[查看 13 份档案](BRIDGES.md) · [布点核查表](data/field-template.csv) · [按布点与采集筛选](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all&group=placement)
+[查看 17 份档案](BRIDGES.md) · [布点核查表](data/field-template.csv) · [按布点与采集筛选](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all&group=placement)
 
 | 现在要回答的问题 | 先看哪些数据 | 关键区别 |
 | --- | --- | --- |
+| 加速度计数量与安装位置怎样区分？ | [Galena Creek 和 6 米钢桁架](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=galena&right=q235) | 实桥系统设计和模型试验通道需分开核对 |
 | 能否在不同试次识别损伤？ | [Hell Bridge 和 Route 345](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=hell&right=rt345) | 激振、车辆通过、静载需分别标注 |
 | 异常源于环境还是结构变化？ | [Vänersborg 和 KW51](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=van&right=kw51) | 经核实的断裂和计划内加固需要不同标签 |
 | 这些数据能验证瞬时触发吗？ | [openLAB 和 FLOOD-SHAB](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=openload&right=flood) | 时程与半小时特征的时间分辨率不同 |
@@ -46,24 +47,24 @@
 
 点击方向跳到对应列表。GitHub 页面可用浏览器查找项目名。交互版可搜索 MIDAS、Abaqus、COMSOL、ArcGIS、MATLAB、Origin 等软件名，按具体功能筛选替代方案。
 
-**结构与监测**　[结构健康监测与模态 18](#shm) · [布点与同步采集 16](#placement) · [传感器质量与异常 16](#quality) · [疲劳与结构耐久 9](#fatigue) · [桥梁结构与车桥耦合 17](#bridge) · [有限元与多物理场 15](#fem) · [网格与仿真后处理 9](#mesh) · [风工程与流固耦合 9](#wind)
+**结构与监测**　[结构健康监测与模态 19](#shm) · [布点与同步采集 17](#placement) · [传感器质量与异常 16](#quality) · [疲劳与结构耐久 9](#fatigue) · [桥梁结构与车桥耦合 17](#bridge) · [有限元与多物理场 15](#fem) · [网格与仿真后处理 9](#mesh) · [风工程与流固耦合 9](#wind)
 
-**测量与装备**　[双目视觉与位移测量 13](#vision) · [无人机巡检与无损检测 15](#inspect) · [摄影测量与点云 16](#cloud) · [参数化 CAD 与工程制图 13](#cad) · [压电俘能与低功耗硬件 12](#energy) · [BIM 与数字孪生 19](#bim)
+**测量与装备**　[双目视觉与位移测量 13](#vision) · [无人机巡检与无损检测 20](#inspect) · [摄影测量与点云 16](#cloud) · [参数化 CAD 与工程制图 13](#cad) · [压电俘能与低功耗硬件 12](#energy) · [BIM 与数字孪生 19](#bim)
 
-**城市与灾害**　[地震、岩土与区域韧性 15](#quake) · [供排水与内涝 17](#water) · [隧道火灾与疏散 7](#fire) · [空间分析与遥感 15](#gis) · [交通荷载与应急调度 9](#traffic) · [物联网、告警与设备管理 17](#iot)
+**城市与灾害**　[地震、岩土与区域韧性 15](#quake) · [供排水与内涝 17](#water) · [隧道火灾与疏散 7](#fire) · [空间分析与遥感 15](#gis) · [交通荷载与应急调度 9](#traffic) · [物联网、告警与设备管理 18](#iot)
 
 **计算与成果**　[数值计算与统计 15](#science) · [反演、降阶与优化 24](#inverse) · [论文、专利与科研 Skills 13](#papers) · [文献、专利检索与文档解析 16](#library) · [学术绘图与成果输出 17](#write) · [本地 AI 与科研应用 17](#local) · [科研复现与工程交付 13](#repro)
 
-**实测与基准**　[桥梁实测与结构基准 15](#data) · [巡检、管网与灾害数据 13](#bench)
+**实测与基准**　[桥梁实测与结构基准 17](#data) · [巡检、管网与灾害数据 13](#bench)
 
 > [!NOTE]
-> 核对日期为 2026-12-18。349 个公开仓库经 GitHub 元数据核对，63 个网页已核对入口。另有 8 个入口仅核对发布方索引，尚未逐页打开。开源工具、研究原型、数据及在线服务分列。公开访问不代表可自由再分发，代码、权重、数据及商业服务需分别看许可。
+> 核对日期为 2026-12-18。355 个公开仓库经 GitHub 元数据核对，75 个网页已核对入口。开源工具、研究原型、数据及在线服务分列。公开访问不代表可自由再分发，代码、权重、数据及商业服务需分别看许可。
 
 <a name="shm"></a>
 
 ## 01　结构健康监测与模态
 
-加速度、应变、拉索与桥梁振动识别　·　18 项　·　[回目录 ↑](#目录)
+加速度、应变、拉索与桥梁振动识别　·　19 项　·　[回目录 ↑](#目录)
 
 | 资源与入口 | 科研用途与核查线索 |
 | --- | --- |
@@ -85,12 +86,13 @@
 | **[RTKLIB](https://github.com/tomojitakasu/RTKLIB)**<br>命令行 · 图形界面 | 处理 GNSS 基线和定位结果，核查桥塔长期位移 <br>功能对照 Trimble Business Center |
 | **[pyfar](https://github.com/pyfar/pyfar)**<br>Python | 处理声学扫频与脉冲响应，检查传递函数和反射时延，用于台架声振交叉试验 <br>[许可](https://github.com/pyfar/pyfar/blob/main/LICENSE) · [PyPI](https://pypi.org/project/pyfar/) |
 | **[OpenModal](https://github.com/openmodal/OpenModal)**<br>Python · 图形界面 | 从几何、量测到振型动画复核实验模态分析流程。作者注明已停止活跃开发，复现旧项目时隔离环境 <br>[许可](https://github.com/openmodal/OpenModal/blob/master/LICENSE) |
+| **[CAFDA-SHM](https://github.com/wittenberg/CAFDA-SHM_code)**<br>命令行 | 用 R 与 Quarto 复算 KW51 桥模态频率的协变量调整与函数型数据分析。核对 Mode06 对应关系，保留数据提取脚本、包版本和中间结果 <br>[许可](https://github.com/wittenberg/CAFDA-SHM_code/blob/main/LICENSE) |
 
 <a name="placement"></a>
 
 ## 02　布点与同步采集
 
-模态可观测性、稀疏重构、时钟校验、数据回放与格式转换　·　16 项　·　[回目录 ↑](#目录)
+模态可观测性、稀疏重构、时钟校验、数据回放与格式转换　·　17 项　·　[回目录 ↑](#目录)
 
 | 资源与入口 | 科研用途与核查线索 |
 | --- | --- |
@@ -108,8 +110,9 @@
 | **[cantools](https://github.com/cantools/cantools)**<br>Python · 命令行 | 按 DBC 解码授权试验车辆的 CAN 记录，用轴速等通道与桥上响应配对 <br>[许可](https://github.com/cantools/cantools/blob/master/LICENSE) · [PyPI](https://pypi.org/project/cantools/) |
 | **[rosbag2](https://github.com/ros2/rosbag2)**<br>命令行 · 开发库 | 记录与回放 ROS 2 巡检机器人相机、惯导和位姿消息，复核丢帧及消息顺序 <br>[许可](https://github.com/ros2/rosbag2/blob/rolling/LICENSE) |
 | **[MCAP](https://github.com/foxglove/mcap)**<br>Python · 开发库 | 按时间与主题截取桥检机器人记录，把关键帧和惯导数据定位到同一事件窗口 <br>[许可](https://github.com/foxglove/mcap/blob/main/LICENSE) · [PyPI](https://pypi.org/project/mcap/) |
-| **[LTBP 构件编号](https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/024.cfm)**<br>网页资料 | 按结构分段、构件编号定位测点，区分桥面和其他构件的位置描述。FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范 <br>索引核对 |
-| **[LTBP 局部坐标](https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/025.cfm)**<br>网页资料 | 给梁、墩和其他桥梁构件定义测点局部原点，留存坐标与朝向。FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范 <br>索引核对 |
+| **[LTBP 现场研究规程](https://rosap.ntl.bts.gov/view/dot/35722)**<br>网页资料 | 查构件编号、测量局部原点、冲击回波方法。专题附三个章节的 PDF 页码直达链接。FHWA-HRT-16-007，2016 年第 1 版。用于研究设计，实际项目另核适用规范 <br>[构件编号 P141](https://rosap.ntl.bts.gov/view/dot/35722/dot_35722_DS1.pdf#page=141) · [局部坐标 P147](https://rosap.ntl.bts.gov/view/dot/35722/dot_35722_DS1.pdf#page=147) · [冲击回波 P211](https://rosap.ntl.bts.gov/view/dot/35722/dot_35722_DS1.pdf#page=211) |
+| **[康涅狄格州桥梁长期监测](https://rosap.ntl.bts.gov/view/dot/28410)**<br>网页资料 | 参照监测网络的长期运行经验，编写传感器数据格式、噪声与校验要求。第 7 卷为系统设计与数据规格研究报告 |
+| **[Galena Creek 监测系统](https://rosap.ntl.bts.gov/view/dot/64360)**<br>网页资料 | 查阅在役桥梁地震监测、辅助传感与事件报告的实桥布设案例。报告含传感器布置与安装说明，未将其视为可下载的地震实测波形集 <br>[研究档案](BRIDGES.md#galena) |
 
 <a name="quality"></a>
 
@@ -266,7 +269,7 @@
 
 ## 10　无人机巡检与无损检测
 
-裂缝、剥落、热像和地下探测　·　15 项　·　[回目录 ↑](#目录)
+裂缝、剥落、热像和地下探测　·　20 项　·　[回目录 ↑](#目录)
 
 | 资源与入口 | 科研用途与核查线索 |
 | --- | --- |
@@ -284,7 +287,12 @@
 | **[FLIR Image Extractor](https://github.com/Nervengift/read_thermal.py)**<br>Python | 提取兼容热像中的辐射信息，核对发射率与反射温度 <br>[许可](https://github.com/Nervengift/read_thermal.py/blob/master/LICENSE) |
 | **[gprMax](https://github.com/gprMax/gprMax)**<br>Python · 命令行 | 正演探地雷达回波，对比桥面板脱空、钢筋和介质变化 <br>[许可](https://github.com/gprMax/gprMax/blob/master/LICENSE) · 功能对照 GPR-SLICE 建模 |
 | **[pyGIMLi](https://github.com/gimli-org/pyGIMLi)**<br>Python | 联合分析电阻率与地球物理剖面，评估地下空洞解释的非唯一性 <br>[许可](https://github.com/gimli-org/pyGIMLi/blob/main/LICENSE.md) |
-| **[LTBP 冲击回波](https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/036.cfm)**<br>网页资料 | 按桥面网格记录冲击回波检测点，复查疑似脱空位置并与其他检测结果对照。FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范 <br>索引核对 |
+| **[加铺层桥面板无损检测](https://rosap.ntl.bts.gov/view/dot/54794)**<br>网页资料 | 比较有加铺层的混凝土桥面板在实验室与现场条件下的检测方法适用性。FHWA-HRT-21-023 |
+| **[无损检测与桥面板性能](https://rosap.ntl.bts.gov/view/dot/79833)**<br>网页资料 | 用加速试验中的多期检测结果考察病害指标与桥面板性能变化的对应关系。FHWA-HRT-25-029，试件研究须与实桥验证区分 |
+| **[桥面养护与检测方法选择](https://rosap.ntl.bts.gov/view/dot/79051)**<br>网页资料 | 按桥面、铺装和劣化类型选择无损检测技术，梳理检测结果对养护判断的支持程度。FHWA-HRT-25-009 |
+| **[SDNET2021](https://commons.und.edu/data/19/)**<br>数据与算例 | 五座在役桥面板的红外、探地雷达与冲击回波标注，用于跨桥脱层识别和多模态对照。保留桥号、空间分区与真值地图，避免同一位置的不同模态落入训练和测试两侧 <br>[研究档案](BRIDGES.md#sdnet) |
+| **[CHARISMA](https://github.com/TFHRCFASTNDElab/CHARISMA)**<br>Python | 查找桥面冲击回波、超声等无损检测示例，评估多源传感结果与基础设施模型的关联。各研究子项目的数据、脚本和依赖需分别核对 <br>[许可](https://github.com/TFHRCFASTNDElab/CHARISMA/blob/main/LICENSE) |
+| **[冲击回波预处理数据](https://github.com/ehoxha91/impact_echo_datasets)**<br>数据与算例 | 比较 CCNY 未标注信号与 SDNET2021 预处理样本，检查裁剪和上采样对频谱的影响。CCNY 子集不带真值。不要把处理后的 SDNET2021 和原始样本当作独立外部验证集 <br>条款另核 |
 
 <a name="cloud"></a>
 
@@ -494,7 +502,7 @@
 
 ## 20　物联网、告警与设备管理
 
-从边缘协议到时序存储、回放和看板　·　17 项　·　[回目录 ↑](#目录)
+从边缘协议到时序存储、回放和看板　·　18 项　·　[回目录 ↑](#目录)
 
 | 资源与入口 | 科研用途与核查线索 |
 | --- | --- |
@@ -515,6 +523,7 @@
 | **[Prometheus](https://github.com/prometheus/prometheus)**<br>服务 / API | 采集服务可用率、丢包等运行指标并定义报警条件 <br>[许可](https://github.com/prometheus/prometheus/blob/main/LICENSE) |
 | **[Alertmanager](https://github.com/prometheus/alertmanager)**<br>服务 / API | 配置报警分组、抑制与静默，复核恢复通知 <br>[许可](https://github.com/prometheus/alertmanager/blob/main/LICENSE) |
 | **[Grafana](https://github.com/grafana/grafana)**<br>服务 / API · 图形界面 | 把实测、标记值与维修记录放到同一时间轴，核查告警依据 <br>条款另核 · [许可](https://github.com/grafana/grafana/blob/main/LICENSE) · 功能对照 Power BI 看板 |
+| **[Camber](https://github.com/vukovicvl/camber)**<br>图形界面 · 服务 / API | 导入桥梁多通道 CSV，管理资产与传感器，查看时频图、阈值状态和地图。原名 BridgeQ。先用内置样例测试，平台阈值功能不代表工程预警已经验证 <br>[许可](https://github.com/vukovicvl/camber/blob/main/LICENSE) |
 
 <a name="science"></a>
 
@@ -698,7 +707,7 @@
 
 ## 28　桥梁实测与结构基准
 
-多桥、多工况和有限元模型，区分真实、试验与合成　·　15 项　·　[回目录 ↑](#目录)
+多桥、多工况和有限元模型，区分真实、试验与合成　·　17 项　·　[回目录 ↑](#目录)
 
 | 资源与入口 | 科研用途与核查线索 |
 | --- | --- |
@@ -712,11 +721,13 @@
 | **[混凝土箱梁桥荷载试验](https://zenodo.org/records/18860209)**<br>数据与算例 | 荷载试验与监测。先区分已知荷载和运营事件再作对照 <br>[研究档案](BRIDGES.md#box) |
 | **[FHWA NBI](https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm)**<br>数据与算例 | 桥梁资产清单。按年度核对字段定义与编码变化，研究桥龄和状态分布 |
 | **[Z24 桥试验](https://bwk.kuleuven.be/bwm/z24)**<br>数据与算例 | 瑞士斜交预应力混凝土箱梁桥。对照长期温变与拆除前的分阶段损伤试验。KU Leuven 限非商业研究，需登记、致谢并引用相关论文，不得转交第三方 <br>[研究档案](BRIDGES.md#z24) · 条款另核 · [许可](https://bwk.kuleuven.be/bwm/z24) |
-| **[openLAB 损伤加载](https://zenodo.org/records/18546379)**<br>数据与算例 | 对比不同损伤阶段的激振与振动速度，按轨道车辆位置区分通过事件 <br>[研究档案](BRIDGES.md#openload) · 索引核对 |
-| **[openLAB 混凝土硬化](https://zenodo.org/records/12735389)**<br>数据与算例 | 跟踪施工期温度和加速度，研究早龄期混凝土动力特性演变。公开上传部分为 49 天，不能按整个施工期连续数据使用 <br>[研究档案](BRIDGES.md#early) · 索引核对 |
-| **[FLOOD-SHAB 斜拉桥](https://zenodo.org/records/20443860)**<br>数据与算例 | 对齐水文事件、索力和模态指标，识别环境扰动和缺测。约半小时一条特征记录，不含原始加速度时程。水位是上游代理量 <br>[研究档案](BRIDGES.md#flood) · 索引核对 |
-| **[钢桁架缩尺试验](https://zenodo.org/records/15658671)**<br>数据与算例 | 根据缩尺试件的应变与位移比较不同构件缺失后的传力变化。属于实验室数据，外推前核查相似准则、支承和加载条件 <br>[研究档案](BRIDGES.md#truss) · 索引核对 |
-| **[桁架桥连续倒塌案例库](https://zenodo.org/records/8154618)**<br>数据与算例 | 按桥型、初始损伤、破坏传播与后果检索历史案例，建立待验证的场景集合。案例字段不提供可直接标定触发阈值的同步传感器波形 <br>[研究档案](BRIDGES.md#history) · 索引核对 |
+| **[openLAB 损伤加载](https://zenodo.org/records/18546379)**<br>数据与算例 | 对比不同损伤阶段的激振与振动速度，按轨道车辆位置区分通过事件 <br>[研究档案](BRIDGES.md#openload) |
+| **[openLAB 混凝土硬化](https://zenodo.org/records/12735389)**<br>数据与算例 | 跟踪施工期温度和加速度，研究早龄期混凝土动力特性演变。公开上传部分为 49 天，不能按整个施工期连续数据使用 <br>[研究档案](BRIDGES.md#early) |
+| **[FLOOD-SHAB 斜拉桥](https://zenodo.org/records/20443860)**<br>数据与算例 | 对齐水文事件、索力和模态指标，识别环境扰动和缺测。约半小时一条特征记录，不含原始加速度时程。水位是上游代理量 <br>[研究档案](BRIDGES.md#flood) |
+| **[钢桁架缩尺试验](https://zenodo.org/records/15658671)**<br>数据与算例 | 根据缩尺试件的应变与位移比较不同构件缺失后的传力变化。属于实验室数据，外推前核查相似准则、支承和加载条件 <br>[研究档案](BRIDGES.md#truss) |
+| **[桁架桥连续倒塌案例库](https://zenodo.org/records/8154618)**<br>数据与算例 | 按桥型、初始损伤、破坏传播与后果检索历史案例，建立待验证的场景集合。案例字段不提供可直接标定触发阈值的同步传感器波形 <br>[研究档案](BRIDGES.md#history) |
+| **[6 米钢桁架振动基准](https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset)**<br>数据与算例 | Q235 简支桁架模型。比较激振器与两轴车下 16 个结构状态的加速度或位移。数据下载位于仓库说明，仓库许可与外部数据使用条件分别核对 <br>[研究档案](BRIDGES.md#q235) · 条款另核 · [许可](https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset/blob/main/LICENSE) |
+| **[Munich 试验桥样例](https://github.com/imcs-compsim/munich-bridge-data)**<br>数据与算例 · Python · MATLAB 依赖 | 复现一次加载试验的加速度、应变、力和倾角时程，用 Python 或 MATLAB 核对读数。仓库只含一组样例，完整数据另向作者申请 <br>[研究档案](BRIDGES.md#munich) · [许可](https://github.com/imcs-compsim/munich-bridge-data/blob/main/LICENSE) |
 
 <a name="bench"></a>
 

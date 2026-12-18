@@ -73,6 +73,9 @@ for x in study:
         assert '['+label+']('+url+')' in refs
         u=urlsplit(url)
         assert u.scheme=='https' and u.hostname and not u.username and not u.query
+for c in d['chapters']:
+    assert c['url'].endswith('#page='+str(c['page']))
+    assert c['url'] in refs and c['url'] in md and c['code'] in refs
 for path in R.glob('*.md'):
     body=path.read_text(encoding='utf-8')
     for filename,key in re.findall(r'\]\(([A-Z]+\.md)#([a-z0-9-]+)\)',body):
