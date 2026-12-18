@@ -37,8 +37,12 @@ with tempfile.TemporaryDirectory(prefix="atlas-browser-") as new:
         tab.wait_for_selector('#first:enabled')
         assert tab.locator('input[type=password]').count()==2
         assert tab.locator('[name][type=password]').count()==0
-        password=secrets.token_urlsafe(20)
+        assert not tab.locator('input[maxlength],input[minlength],input[pattern]').count()
+        tab.click('#create')
+        assert tab.locator('#first:invalid').count() and not tab.locator('#result').is_visible()
+        password=' '+secrets.token_urlsafe(258)+'桥🌉<&"\'{}!　'
         tab.fill('#first',password)
+        assert tab.input_value('#first')==password
         tab.fill('#second','bad-value')
         tab.click('#create')
         assert '不一致' in tab.inner_text('#hint')
@@ -67,7 +71,8 @@ with tempfile.TemporaryDirectory(prefix="atlas-browser-") as new:
         assert 'id="dataset"' not in Path('index.html').read_text()
         tab.goto(base+'?access=1#view=all')
         tab.wait_for_selector('#pass:enabled')
-        tab.fill('#pass',password+'x')
+        assert not tab.locator('#pass[maxlength],#pass[minlength],#pass[pattern]').count()
+        tab.fill('#pass',password.strip())
         tab.click('#open')
         tab.wait_for_selector('#pass[aria-invalid]')
         assert tab.input_value('#pass')=='' and not tab.locator('#app').count()
@@ -96,6 +101,22 @@ with tempfile.TemporaryDirectory(prefix="atlas-browser-") as new:
         tab.wait_for_selector('#app:visible')
         assert len(json.loads(tab.text_content('#dataset'))['items'])==total
         assert not errors,errors[:3]
-        print('New build with same password and fresh ciphertext OK. No browser errors.',flush=True)
+        print('Long Unicode password, symbols, edge spaces and rebuild OK.',flush=True)
+        for i,short in enumerate(('7',' ')):
+            tab.goto(base+'setup.html?v=2')
+            tab.fill('#first',short)
+            tab.fill('#second',short)
+            tab.click('#create')
+            tab.wait_for_selector('#result:visible')
+            link=urlsplit(tab.locator('#publish').get_attribute('href'))
+            profile=parse_qs(link.query)['value'][0]
+            sp.run(['node','scripts/lock.cjs','apply'],input=profile,text=True,check=True)
+            build()
+            tab.goto(base+'?test='+str(i))
+            tab.fill('#pass',short)
+            tab.click('#open')
+            tab.wait_for_selector('#app:visible')
+        assert not errors,errors[:3]
+        print('Single digit and single space both unlock. Empty password rejected.',flush=True)
         browser.close()
     host.shutdown()

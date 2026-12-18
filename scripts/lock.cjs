@@ -49,7 +49,7 @@ function pending(){
 <h1>图谱访问密码设置中</h1>
 <p>交互图谱暂未开放。你仍可在公开仓库按研究方向查找工具和数据集。</p>
 <a id="open" style="display:grid;place-items:center;text-decoration:none" href="https://github.com/ethanzaiyu/zzy-bridge-oss-list#目录">浏览公开清单 ↗</a>
-<small>仓库所有者可在<a style="color:var(--accent)" href="./setup.html">设置页</a>创建访问密码</small>
+<small>仓库所有者可在<a style="color:var(--accent)" href="./setup.html?v=2">设置页</a>创建访问密码</small>
 </section>
 </main>
 </body>
@@ -84,6 +84,7 @@ function html(plain,packet) {
 }
 
 async function tests(){
+  await assert.rejects(setup(''),/empty password/)
   const code=b64(random(24)),profile=await setup(code),open=client()
   const sample='<script>/* sample */</script>内部回归测试'
   validate(profile)

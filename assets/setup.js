@@ -3,7 +3,7 @@
 async function makeAtlasProfile(password, webcrypto=globalThis.crypto) {
   const {subtle}=webcrypto
   const phrase=password.normalize('NFC')
-  if (Array.from(phrase).length<12 || phrase.length>256 || phrase!==phrase.trim()) throw Error('phrase')
+  if (!phrase) throw Error('empty password')
   const bytes=s=>new TextEncoder().encode(s)
   const random=n=>webcrypto.getRandomValues(new Uint8Array(n))
   const encode=b=>btoa(String.fromCharCode(...new Uint8Array(b)))
@@ -58,8 +58,8 @@ function startOwnerSetup(){
   $('setup').addEventListener('submit',async e=>{
     e.preventDefault()
     if(next.disabled)return
-    if(Array.from(one.value.normalize('NFC')).length<12 || one.value.trim()!==one.value){
-      hint.textContent='至少输入 12 个字符，开头和结尾不能有空格。'
+    if(!one.value){
+      hint.textContent='请输入新密码。'
       one.focus()
       return
     }
