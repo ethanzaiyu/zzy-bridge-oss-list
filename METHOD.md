@@ -123,7 +123,7 @@ python3 scripts/check.py
 
 ### 设置或更换访问密码
 
-1. 仓库所有者打开[密码设置页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/setup.html)，输入两次新密码，点「生成加密配置」。建议用密码管理器生成独立长密码。
+1. 仓库所有者打开[密码设置页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/setup.html?v=2)，输入两次新密码，点「生成加密配置」。任意非空的单行密码都可以使用，页面不设长度上限，首尾空格会保留。短密码容易被猜到，建议使用独立的长密码。
 2. 点「前往 GitHub 保存」，用仓库所有者账号检查目标文件为 `data/atlas-access.json`，内容应为含 `public` 和 `lock` 的 JSON。如果编辑框为空，从设置页复制**加密配置**粘贴。切勿提交密码原文。
 3. 单独提交该文件到 `main`，在[发布记录](https://github.com/ethanzaiyu/zzy-bridge-oss-list/actions/workflows/atlas-access.yml)核对结果。也可以将下载的配置交给可信维护者代为发布。发布程序校验配置、更新两个分支并在成功时移除临时输入文件。若上次发布失败且临时文件仍存在，编辑该文件并重新提交。
 4. 刷新[在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/)，使用新密码确认能打开。遗忘密码可重新设置，无法找回旧密码。
@@ -134,11 +134,11 @@ python3 scripts/check.py
 
 构建使用公开密钥封装每次生成的页面，每次独立生成内容密钥与随机数。浏览器在本机由密码派生解锁密钥，解开受保护的私钥和页面。发布环境不需要读取密码。密码强度会影响离线猜测的难度，请使用独立且足够长的随机密码。
 
-维护者可以在可信的本地 Bash 终端中执行以下命令。新密码至少 12 个字符，不要使用其他账户的密码。更换时重新生成整对密钥，核对并提交生成的锁文件、网页和预览文件。新密码须另行告知读者。原有静态副本仍可用原密码打开。
+维护者可以在可信的本地 Bash 终端中执行以下命令。不要使用其他账户的密码。更换时重新生成整对密钥，核对并提交生成的锁文件、网页和预览文件。新密码须另行告知读者。原有静态副本仍可用原密码打开。
 
 ```bash
 set -o pipefail
-read -r -s -p '新访问密码 ' atlas_phrase
+IFS= read -r -s -p '新访问密码 ' atlas_phrase
 printf '\n'
 printf '%s' "$atlas_phrase" | node scripts/lock.cjs init && python3 -B scripts/build.py && python3 -B scripts/check.py && node scripts/test-ui.cjs
 unset atlas_phrase

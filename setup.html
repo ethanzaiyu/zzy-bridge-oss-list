@@ -42,7 +42,7 @@ code{overflow-wrap:anywhere;color:var(--ink)}
 @media(max-width:440px){section{padding:20px 21px}main{border-radius:18px}h1,h2{font-size:20px}p{font-size:13px}footer{margin-top:14px;font-size:12px}}
 @media(max-height:520px){img{display:none}}
 </style>
-<script src="assets/setup.js" defer></script>
+<script src="assets/setup.js?v=2" defer></script>
 </head>
 <body>
 <main>
@@ -50,12 +50,12 @@ code{overflow-wrap:anywhere;color:var(--ink)}
 <section>
 <div id="entry">
 <h1>设置图谱访问密码</h1>
-<p>密码只在这台设备上处理。请使用单独的长密码，避免与 GitHub 或其他账号共用。</p>
+<p>密码只在这台设备上处理。支持中文、数字、符号和表情，首尾空格也会保留。请勿与其他账号共用密码。</p>
 <form id="setup" autocomplete="off">
 <label for="first">新密码</label>
-<div class="field"><input id="first" type="password" placeholder="至少 12 个字符" autocomplete="new-password" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="256" aria-describedby="hint" enterkeyhint="next" required disabled><button type="button" id="eye" aria-label="显示两次输入的密码" aria-pressed="false" disabled>显示</button></div>
+<div class="field"><input id="first" type="password" placeholder="输入密码，长度不限" autocomplete="new-password" autocorrect="off" autocapitalize="none" spellcheck="false" aria-describedby="hint" enterkeyhint="next" required disabled><button type="button" id="eye" aria-label="显示两次输入的密码" aria-pressed="false" disabled>显示</button></div>
 <label for="second">确认密码</label>
-<div class="field"><input id="second" type="password" placeholder="再输入一次" autocomplete="new-password" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="256" aria-describedby="hint" enterkeyhint="done" required disabled></div>
+<div class="field"><input id="second" type="password" placeholder="再输入一次" autocomplete="new-password" autocorrect="off" autocapitalize="none" spellcheck="false" aria-describedby="hint" enterkeyhint="done" required disabled></div>
 <div id="hint" role="status" aria-live="polite"></div>
 <button class="primary" id="create" type="submit" disabled>生成加密配置</button>
 <small>下一步需要仓库所有者在 GitHub 确认发布。</small>
