@@ -9,6 +9,8 @@
   <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/"><strong>打开在线图谱 ↗</strong></a>　·　<a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all">搜索 430 项资源</a>　·　<a href="ROUTES.md">实战路线 20</a>　·　<a href="BRIDGES.md">桥梁档案 17</a>
 </p>
 
+[最近更新 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=updates)　·　[收录记录](UPDATES.md)　·　2026-12-18
+
 ## 常用入口
 
 | 研究任务 | 工具清单 | 快速开始 |
@@ -91,4 +93,4 @@
 
 [优先试用 20 项](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=focus) · [数据集](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
 
-<sub>2026-12-18 核对 · 355 个公开仓库与 75 个网页入口。数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>
+<sub>初始核对 2026-12-18 · 355 个公开仓库与 75 个网页入口。数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>

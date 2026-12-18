@@ -12,7 +12,7 @@ const chips={pip:'有安装命令',compare:'商业软件替代',terms:'有条款
 const statusName={'仓库':'公开仓库已核对','页面':'网页入口已核对','索引':'已查到原始记录，未实开'}
 
 const folded=s=>String(s).normalize('NFKC').toLowerCase().replace(/[\s._-]/g,'')
-const searchIndex=new Map(items.map(t=>[t.name,folded([t.name,t.alias,t.use,t.note,t.kind,t.pip,modeText(t),t.compare,t.license,byGroup.get(t.group).name,t.url].join(' '))]))
+const searchIndex=new Map(items.map(t=>[t.name,folded([t.name,t.alias,t.use,t.note,t.radar?.version,t.radar?.why,t.kind,t.pip,modeText(t),t.compare,t.license,byGroup.get(t.group).name,t.url].join(' '))]))
 
 const studies=data.studies, studyMap=new Map(studies.map(b=>[b.id,b])), studyByName=new Map(studies.map(b=>[b.name,b]))
 studyByName.set('KW51 有限元模型',studyMap.get('kw51'))
@@ -31,7 +31,7 @@ function trial(a,r){
  return start+'\n\n'+a.map(t=>t.name+'  '+t.url+'\n'+t.use+(t.note?'。'+t.note:'')).join('\n\n')+'\n\n请先核实上游许可、维护状态、Python 版本、CLI、无界面与容器支持。只在授权的独立工作区运行，保留原始数据，先用公开样例或明确标记的合成数据。不要上传未公开资料。逐项报告版本、平台、输入、可复现命令、输出、对照、误差和失败原因。未运行项不能写成通过。'
 }
 function csvText(a){
- let rows=[['名称','研究方向','类型','接口','用途','直接链接','对照软件','核查状态','许可线索','条款','归档','安装包','说明','日期'],...a.map(t=>[t.name,byGroup.get(t.group).name,t.kind,modeText(t),t.use,t.url,t.compare,statusName[t.check],t.license,t.terms,t.archived?'是':'',t.pip,t.note,data.asof])]
+ let rows=[['名称','研究方向','类型','接口','用途','直接链接','对照软件','核查状态','许可线索','条款','归档','安装包','说明','核对日期','变动','版本或记录号','收录理由','证据'],...a.map(t=>[t.name,byGroup.get(t.group).name,t.kind,modeText(t),t.use,t.url,t.compare,statusName[t.check],t.license,t.terms,t.archived?'是':'',t.pip,t.note,t.radar?.date||data.asof,t.radar?.change,t.radar?.version,t.radar?.why,t.radar?.source])]
  return encodeRows(rows)
 }
 function encodeRows(rows){
@@ -90,8 +90,13 @@ function art(k){
  const [outline,fill]=artPaths[glyph(k)]||artPaths.cube
  return '<svg class="art" aria-hidden="true" viewBox="0 0 62 44" '+hue(k)+'><path d="'+fill+'" fill="currentColor" opacity=".15" stroke="none"/><path d="'+outline+'"/></svg>'
 }
-const views={home:'首页',all:'资源库',ways:'实战路线',bridges:'桥梁档案',datasets:'数据集',focus:'精选工具',saved:'我的收藏',recent:'最近打开',plan:'自建计划',notes:'收录说明'}
+const views={home:'首页',all:'资源库',ways:'实战路线',bridges:'桥梁档案',datasets:'数据集',focus:'精选工具',saved:'我的收藏',recent:'最近打开',updates:'最近更新',plan:'自建计划',notes:'收录说明'}
 const plans=data.plans||[]
+const news=items.filter(t=>t.radar).sort((a,b)=>b.radar.date.localeCompare(a.radar.date)).map(t=>t.name)
+function changeText(t){
+ const r=t.radar
+ return r?r.date+' '+r.change+' · '+r.why:t.use
+}
 const initial=['shm','placement','fem','energy','quake','papers']
 const shortcuts=['pyOMA2','OpenSeesPy','OpenCV','SfePy','PySWMM','ZZY Paper Review'].filter(n=>byName.has(n))
 const names=a=>Array.isArray(a)?[...new Set(a.filter(n=>byName.has(n)))]:[]
@@ -158,12 +163,12 @@ function pageButton(v,label,key=''){return '<button data-view="'+v+'">'+(key?ico
 function renderHome(){
  $('directions').innerHTML=fav.map(k=>'<button class="dir" data-topic="'+k+'" title="'+esc(byGroup.get(k).name)+'">'+art(k)+'<b>'+esc(labels[k]?.[0]||byGroup.get(k).name)+'</b><small>'+byGroup.get(k).num+' 项资源</small>'+icon('out')+'</button>').join('')
  for(let b of document.querySelectorAll('[data-feed]'))b.setAttribute('aria-pressed',b.dataset.feed===tab)
- let a=tab==='recent'?recent:shortcuts
+ let a=tab==='recent'?recent:tab==='updates'?news:shortcuts
  $('homeActions').innerHTML=(tab==='recent'&&recent.length?'<button class="low" data-clearrecent>清除</button>':'')+'<button class="textlink" data-view="'+tab+'">查看全部 <span>→</span></button>'
  $('picks').innerHTML=a.slice(0,phone.matches?3:6).map(n=>{
   const t=byName.get(n)
-  return '<article class="pick">'+titleLink(t,swatch(t.group)+'<span class="pickbody"><strong><span class="truncate">'+esc(n)+'</span>'+icon('out')+'</strong><small>'+esc(t.use)+'</small></span>')+star(n)+'</article>'
- }).join('')||'<div class="empty">打开资源后，最近的访问记录会保存在此浏览器。</div>'
+  return '<article class="pick">'+titleLink(t,swatch(t.group)+'<span class="pickbody"><strong><span class="truncate">'+esc(n)+'</span>'+icon('out')+'</strong><small>'+esc(tab==='updates'?changeText(t):t.use)+'</small></span>')+star(n)+'</article>'
+ }).join('')||'<div class="empty">'+(tab==='updates'?'下一批核实后会显示在这里。':'打开资源后，最近的访问记录会保存在此浏览器。')+'</div>'
 }
 
 // Preserve search text and scroll position in the current history entry only.
@@ -221,6 +226,7 @@ function init(){
  window.scrollTo(0,cached.y||0)
 }
 function matches(t,s){
+ if(s.view==='updates'&&!t.radar)return false
  if(s.group&&t.group!==s.group||s.mode&&!t.mode.includes(s.mode)||s.kind&&t.kind!==s.kind)return false
  if(s.view==='saved'&&!saved.has(t.name)||s.view==='datasets'&&t.kind!=='数据与算例'||s.view==='focus'&&!focus.includes(t.name)||s.view==='recent'&&!recent.includes(t.name))return false
  if(s.flag&&!s.flag.split(',').every(k=>k==='archive'?t.archived:t[k]))return false
@@ -235,7 +241,7 @@ function collect(s){
  if(s.view==='ways')return routes.filter(r=>keys.every(k=>folded([r.title,...r.tools,r.method,r.inputs,r.check].join(' ')).includes(k)))
  if(s.view==='plan')return plans.filter(p=>keys.every(k=>folded(Object.values(p).join(' ')).includes(k)))
  let a=items.filter(t=>matches(t,s))
- let order=s.view==='recent'?recent:s.view==='focus'?focus:null
+ let order=s.view==='recent'?recent:s.view==='focus'?focus:s.view==='updates'?news:null
  if(order)a.sort((a,b)=>order.indexOf(a.name)-order.indexOf(b.name))
  if(s.query.trim()){
   const q=folded(s.query),rank=x=>folded(x.name)===q?0:folded(x.name).startsWith(q)?1:folded(x.name).includes(q)?2:3
@@ -245,9 +251,10 @@ function collect(s){
 }
 function tile(t){
  let meta='<small>'+esc(labels[t.group]?.[0]||byGroup.get(t.group).name)+'</small><small>'+esc(modeText(t))+'</small>'
+ if(t.radar&&state.view==='updates')meta='<small class="changeTag">'+esc(t.radar.version)+'</small>'+meta
  if(t.archived||t.special)meta+='<small class="flag">'+(t.archived?'已归档':'许可提醒')+'</small>'
  if(t.compare)meta+='<small>对照 '+esc(t.compare)+'</small>'
- return '<article class="tool">'+swatch(t.group)+'<div class="core">'+titleLink(t,'<span>'+esc(t.name)+'</span>'+icon('out'),'name')+'<div class="description">'+esc(t.use)+'</div><div class="meta">'+meta+'</div></div><div class="miniTools">'+star(t.name)+'<button class="low" aria-label="'+esc(t.name)+' 详情" data-detail="'+esc(t.name)+'">详情</button></div></article>'
+ return '<article class="tool">'+swatch(t.group)+'<div class="core">'+titleLink(t,'<span>'+esc(t.name)+'</span>'+icon('out'),'name')+'<div class="description">'+esc(state.view==='updates'?changeText(t):t.use)+'</div><div class="meta">'+meta+'</div></div><div class="miniTools">'+star(t.name)+'<button class="low" aria-label="'+esc(t.name)+' 详情" data-detail="'+esc(t.name)+'">详情</button></div></article>'
 }
 function wayRow(r){
  const i=(isPlan()?plans:routes).indexOf(r)+1
@@ -288,7 +295,7 @@ function render(){
  $('landing').hidden=!home;$('comparison').hidden=!compare;$('catalog').hidden=home||compare
  for(let b of document.querySelectorAll('.bar [data-view],#dock [data-view]')){
   b.removeAttribute('aria-current')
-  if(b.dataset.view===v||(b.dataset.view==='all'&&['recent','focus'].includes(v)))b.setAttribute('aria-current','page')
+  if(b.dataset.view===v||(b.dataset.view==='all'&&['recent','focus','updates'].includes(v)))b.setAttribute('aria-current','page')
  }
  if(home){$('homeQuery').value='';renderHome()}
  else if(compare)renderCompare()
@@ -305,11 +312,15 @@ function toolDetails(n){
  const t=byName.get(n),b=studyByName.get(n),cmd='python -m pip install '+t.pip
  let html='<div class="row"><span class="tag">'+esc(byGroup.get(t.group).name)+'</span><span class="tag">'+esc(modeText(t))+'</span>'+(t.archived?'<span class="tag flag">已归档</span>':'')+star(n)+'</div><p class="lead">'+esc(t.use)+'</p>'+
  '<div class="row">'+titleLink(t,'打开项目 '+icon('out'),'button primary')+(b?'<button class="outline" data-compare="'+b.id+'">查看档案并对比</button>':'')+'<button class="outline" data-trial="'+esc(n)+'">复制试用任务</button></div>'
+ if(t.radar){
+  const r=t.radar
+  html+='<div class="sourceNote"><strong>'+esc(r.date+' '+r.change)+'</strong>　'+link(r.source,r.version)+'<p>'+esc(r.why)+'</p></div>'
+ }
  if(t.compare)html+='<p>功能对照 '+esc(t.compare)+'。迁移前请用已知算例验证。</p>'
  if(t.note)html+='<p>'+esc(t.note)+'</p>'
  if(t.pip)html+='<h3>安装命令</h3><div class="codeblock"><code>'+esc(cmd)+'</code><button class="tone" data-copy="'+esc(cmd)+'">复制</button></div><p>在独立环境中先核对依赖与系统支持。'+link(t.package||t.url,'PyPI')+'</p>'
  if(t.name==='LTBP 现场研究规程')html+='<p>'+chapterLinks()+'</p>'
- html+='<h3>来源与许可</h3><p>'+esc(t.kind)+' · '+esc(statusName[t.check])+' · '+esc(data.asof)+'</p><div class="row">'+(t.guide?link(t.guide,'官方说明'):'')+(t.terms?link(t.terms,t.license==='见原文'?'条款原文':t.license):esc(t.license))+(t.special?'<small>请另行核查使用范围</small>':'')+'</div>'
+ html+='<h3>来源与许可</h3><p>'+esc(t.kind)+' · '+esc(statusName[t.check])+' · '+esc(t.radar?.date||data.asof)+'</p><div class="row">'+(t.guide?link(t.guide,'官方说明'):'')+(t.terms?link(t.terms,t.license==='见原文'?'条款原文':t.license):esc(t.license))+(t.special?'<small>请另行核查使用范围</small>':'')+'</div>'
  popup('details',n,html)
 }
 function openRoute(i){
@@ -343,7 +354,7 @@ function paintTopics(){
 }
 function pickTopic(k){
  if(!k||byGroup.has(k)){
-  const keep=['all','focus','recent','saved','datasets'].includes(state.view)
+  const keep=['all','focus','recent','updates','saved','datasets'].includes(state.view)
   go({...keep?state:defaultState('all'),group:k,page:1})
  }
 }
@@ -374,7 +385,7 @@ function menu(k){
   popup(k,'档案工具','<button class="menuItem" data-export="pair">'+icon('save')+'导出对比 CSV</button><button class="menuItem" data-export="bank">'+icon('save')+'全部档案 CSV<small>'+studies.length+' 份</small></button><button class="menuItem" data-export="sheet">'+icon('save')+'布点核查表 CSV</button><button class="menuItem" data-topic="placement">'+icon('lens')+'布点与同步采集工具</button>'+data.studyNotes.map(s=>'<p>'+esc(s)+'</p>').join(''))
   return
  }
- const links=[['datasets','数据集','data'],['focus','全部精选工具','focus'],['recent','最近打开','list'],['saved','我的收藏','book']]
+ const links=[['updates','最近更新','list'],['datasets','数据集','data'],['focus','全部精选工具','focus'],['recent','最近打开','list'],['saved','我的收藏','book']]
  if(plans.length)links.unshift(['plan','自建计划','paper'])
  popup(k,'更多功能',links.map(([v,t,k])=>pageButton(v,t,k).replace('<button ','<button class="menuItem" ')).join('')+'<button class="menuItem" data-popup="topics">'+icon('grid')+'全部研究方向</button><button class="menuItem" data-popup="sheet">'+icon('paper')+'布点核查表</button><button class="menuItem" data-popup="notes">'+icon('info')+'收录说明</button><a class="menuItem" href="https://github.com/ethanzaiyu/zzy-bridge-oss-list" target="_blank" rel="noopener noreferrer">'+icon('git')+'GitHub 仓库 ↗</a>')
 }

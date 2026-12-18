@@ -10,6 +10,10 @@ data=json.loads((R/'data/catalog.json').read_text(encoding='utf-8'))
 groups,items,routes,focus,modes=(data[k] for k in ['groups','items','routes','focus','modes'])
 N,G,F,T=map(len,[items,groups,focus,routes])
 day=data['asof']
+news=sorted([t for t in items if t.get('radar')],key=lambda t:t['radar']['date'],reverse=True)
+updated=news[0]['radar']['date'] if news else day
+def detail(t,k):
+ return t.get('radar',{}).get(k,'')
 by={t['name']:t for t in items}
 cg={g['id']:g for g in groups}
 count=Counter(t['group'] for t in items)
@@ -58,6 +62,8 @@ def listing(t):
  if t.get('special'):more.append('条款另核')
  if t.get('terms'):more.append('[许可]('+t['terms']+')')
  if t.get('pip'):more.append('[PyPI]('+t.get('package',t['url'])+')')
+ if t.get('radar'):
+  more.extend([detail(t,'date')+' '+detail(t,'change'),'['+detail(t,'version')+']('+detail(t,'source')+')'])
  if t.get('guide'):more.append('[指南]('+t['guide']+')')
  if t.get('compare'):more.append('功能对照 '+t['compare'])
  name='**'+n+'**'
@@ -76,6 +82,8 @@ def renderMD():
 <p align="center">
   <a href="{weburl}"><strong>打开在线图谱 ↗</strong></a>　·　<a href="{weburl}#view=all">搜索 {N} 项资源</a>　·　<a href="ROUTES.md">实战路线 {T}</a>　·　<a href="BRIDGES.md">桥梁档案 {len(studies)}</a>
 </p>
+
+[最近更新 ↗]({weburl}#view=updates)　·　[收录记录](UPDATES.md)　·　{updated}
 
 ## 常用入口
 
@@ -103,8 +111,19 @@ def renderMD():
 
 [优先试用 {F} 项]({weburl}#view=focus) · [数据集]({weburl}#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
 
-<sub>{day} 核对 · {ck["仓库"]} 个公开仓库与 {ck["页面"]} 个网页入口。{pending}数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>'''
+<sub>初始核对 {day} · {ck["仓库"]} 个公开仓库与 {ck["页面"]} 个网页入口。{pending}数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>'''
  output('README.md',head)
+ log=f'# 最近更新\n\n[首页](README.md) · [按日期浏览全部更新]({weburl}#view=updates) · [收录标准](METHOD.md)\n\n列出最近 20 个有实质变化的条目，每项显示最后一次变动。日期为目录核对日期。历史版本见 Git 提交记录。\n'
+ if not news:log+='\n下一批核实后会显示在这里。\n'
+ current=''
+ for t in news[:20]:
+  meta=t['radar']
+  if meta['date']!=current:
+   current=meta['date']
+   log+='\n## '+current+'\n\n'
+  tags=' · '.join([meta['change'],link(t['name']),'['+meta['version']+']('+meta['source']+')','[许可]('+t['terms']+')','[同类资源](topics/'+t['group']+'.md)'])
+  log+='- '+tags+'  \n  '+meta['why']+('（已核对发布索引）' if t['check']=='索引' else '')+'\n'
+ output('UPDATES.md',log)
  for i,g in enumerate(groups):
   key=g['id']
   nav=f'[返回图谱](../README.md#目录)　·　[在线筛选]({weburl}#view=all&group={key})'
@@ -151,10 +170,10 @@ def renderStudies():
 def renderCSV():
  with (R/'data/tools.csv').open('w',encoding='utf-8-sig',newline='') as f:
   c=csv.writer(f,lineterminator='\n')
-  c.writerow(['名称','方向','类别','入口','研究用途','直达链接','功能对照','核查方式','许可线索','条款入口','安装包','发行页','说明','归档','日期'])
+  c.writerow(['名称','方向','类别','入口','研究用途','直达链接','功能对照','核查方式','许可线索','条款入口','安装包','发行页','说明','归档','核对日期','变动','版本或记录号','收录理由','证据'])
   for t in items:
    pp=t.get('pip','')
-   row=[t['name'],cg[t['group']]['name'],t['kind'],interfaces(t),t['use'],t['url'],t.get('compare',''),t['check'],t['license'],t.get('terms',''),pp,t.get('package',t['url'] if pp else ''),t.get('note',''),'已归档' if t.get('archived') else '',day]
+   row=[t['name'],cg[t['group']]['name'],t['kind'],interfaces(t),t['use'],t['url'],t.get('compare',''),t['check'],t['license'],t.get('terms',''),pp,t.get('package',t['url'] if pp else ''),t.get('note',''),'已归档' if t.get('archived') else '',detail(t,'date') or day,detail(t,'change'),detail(t,'version'),detail(t,'why'),detail(t,'source')]
    c.writerow([("'"+x if x.startswith(('=','+','-','@')) else x) for x in row])
 def renderWeb(personal=False):
  s=(R/'assets/template.html').read_text(encoding='utf-8')
@@ -169,14 +188,14 @@ def renderWeb(personal=False):
 <p>从项目名进入原仓库、开发者网站或数据记录。先看用途，再看所需接口。对照软件只表示所列任务有交集，迁移要检查求解精度、格式、单位与验收规范。</p>
 <p>“Python”包括 Python 包和脚本接口。“命令行”包括求解器、文件驱动和批处理。使用图形界面的工具不一定支持无头运行。数据平台、SDK、示例和研究技能也有各自的授权限制。</p>
 <h3>核对到了哪一步</h3>
-<ul><li>核对日期为 {day}，共 {N} 个不同的主链接。项目、文档、插件和数据记录可以分别成项。</li><li>核对 {ck["仓库"]} 个 GitHub 仓库的公开状态和规范地址，标记 {ret} 个归档仓库。{ck["页面"]} 个网页返回了对应入口。{pending}链接核对不含大文件下载测试。</li><li>{tt} 项提供条款或许可原文入口，名称只是阅读线索。未见许可时不推定可以再分发。数据集、模型权重和商用组件需另核。</li><li>{pip} 项给出 Python 包名和安装示例。未对全部软件进行本地安装、兼容性测试或精度验证。</li></ul>
+<ul><li>首批核对日期为 {day}，最近增量更新为 {updated}。各项核对日期见详情，共 {N} 个不同的主链接。项目、文档、插件和数据记录可以分别成项。</li><li>核对 {ck["仓库"]} 个 GitHub 仓库的公开状态和规范地址，标记 {ret} 个归档仓库。{ck["页面"]} 个网页返回了对应入口。{pending}链接核对不含大文件下载测试。</li><li>{tt} 项提供条款或许可原文入口，名称只是阅读线索。未见许可时不推定可以再分发。数据集、模型权重和商用组件需另核。</li><li>{pip} 项给出 Python 包名和安装示例。未对全部软件进行本地安装、兼容性测试或精度验证。</li></ul>
 <h3>如何试用</h3>
 <p>在独立环境使用不含敏感信息的已知小算例，记录系统、版本、硬件、输入、单位、日志和失败条件。对采集数据保留原始值，区分实测、受控试验、合成数据及仿真。工程结论须按适用规范独立复核。</p>
 <h3>本地收藏</h3><p>目录把收藏、显示偏好和最近打开的项目名保存在当前浏览器，最近记录可以在首页清除。搜索词不写入分享链接。浏览器可能限制本地文件的存储或剪贴板。可导出当前结果，或从收藏页导出个人清单。访问资源链接时会离开本页面。</p></article>'''
  nojs='<h1>桥梁科研工具图谱</h1><p>展开研究方向即可访问各项目。完整搜索、对照和收藏功能需要浏览器启用 JavaScript。</p>'+''.join('<details><summary>'+h(g['name'])+' · '+str(count[g['id']])+'</summary><ul>'+''.join('<li><a href="'+h(t['url'])+'">'+h(t['name'])+'</a> · '+h(t['use'])+'</li>' for t in items if t['group']==g['id'])+'</ul></details>' for g in groups)
  nojs+=f'<p><a href="{url}/blob/main/BRIDGES.md">桥梁档案</a> · <a href="{url}/blob/main/ROUTES.md">实战路线</a></p>'
  top='个人研读版' if personal else 'OPEN RESEARCH'
- subs=dict(THEME=(R/'assets/theme.css').read_text(encoding='utf-8'),APP=(R/'assets/app.js').read_text(encoding='utf-8'),COVER=svg('cover'),SMALL=svg('small'),DATE=day,TOP=top,YEAR=day[:4],GIT=url,PLAIN=nojs,POLICY=policy,DATA=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'),N=N,G=G,F=F,R=T,B=len(studies))
+ subs=dict(THEME=(R/'assets/theme.css').read_text(encoding='utf-8'),APP=(R/'assets/app.js').read_text(encoding='utf-8'),COVER=svg('cover'),SMALL=svg('small'),DATE=updated,TOP=top,YEAR=day[:4],GIT=url,PLAIN=nojs,POLICY=policy,DATA=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'),N=N,G=G,F=F,R=T,B=len(studies))
  s=re.sub(r'@@([A-Z]+)@@',lambda m:str(subs[m[1]]),s)
  assert '@@' not in s
  if personal:return s

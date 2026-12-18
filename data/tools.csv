@@ -1,431 +1,431 @@
-﻿名称,方向,类别,入口,研究用途,直达链接,功能对照,核查方式,许可线索,条款入口,安装包,发行页,说明,归档,日期
-pyOMA2,结构健康监测与模态,软件与库,Python,从多通道环境振动识别频率、阻尼和振型，比较 FDD 与 SSI 稳定图,https://github.com/dagghe/pyOMA2,ARTeMIS,仓库,MIT,https://github.com/dagghe/pyOMA2/blob/main/LICENSE,pyOMA-2,https://pypi.org/project/pyoma-2/,,,2026-12-18
-pyOMA,结构健康监测与模态,软件与库,Python,处理多测次环境激励记录，复核参考测点与模态拼接,https://github.com/pyOMA-dev/pyOMA,ARTeMIS,仓库,GPL 系列,https://github.com/pyOMA-dev/pyOMA/blob/master/LICENSE,,,,,2026-12-18
-pyomac,结构健康监测与模态,软件与库,Python,用协方差驱动子空间辨识交叉核对桥梁模态,https://github.com/ajansen-tub/pyomac,,仓库,MIT,https://github.com/ajansen-tub/pyomac/blob/main/LICENSE,pyomac,https://pypi.org/project/pyomac/,,,2026-12-18
-pyFRF,结构健康监测与模态,软件与库,Python,从力锤输入与加速度输出估计频响和相干性,https://pypi.org/project/pyFRF/,LMS Test.Lab,页面,待核,,pyFRF,https://pypi.org/project/pyFRF/,,,2026-12-18
-pyEMA,结构健康监测与模态,软件与库,Python,通过频响函数拟合试验模态，检查与环境激励结果的差别,https://pypi.org/project/pyEMA/,,页面,待核,,pyEMA,https://pypi.org/project/pyEMA/,,,2026-12-18
-pyFBS,结构健康监测与模态,软件与库,Python,在频域连接试验和数值子结构，复核接口方向与自由度,https://pypi.org/project/pyFBS/,,页面,待核,,pyFBS,https://pypi.org/project/pyFBS/,,,2026-12-18
-sdynpy,结构健康监测与模态,软件与库,Python,整理振动试验几何、时程和模态，对照 MAC 与频响,https://github.com/sandialabs/sdynpy,,仓库,GPL 系列,https://github.com/sandialabs/sdynpy/blob/main/LICENSE,,,,,2026-12-18
-SciPy,结构健康监测与模态,软件与库,Python,滤波、Welch 功率谱与峰值识别，复核拉索频峰间距,https://github.com/scipy/scipy,MATLAB Signal Processing,仓库,见原文,https://github.com/scipy/scipy/blob/main/LICENSE.txt,scipy,https://pypi.org/project/scipy/,,,2026-12-18
-ObsPy,结构健康监测与模态,软件与库,Python,读取 MiniSEED、校对地震事件时间窗与仪器响应,https://github.com/obspy/obspy,,仓库,GPL 系列,https://github.com/obspy/obspy/blob/master/LICENSE.txt,obspy,https://pypi.org/project/obspy/,,,2026-12-18
-PyWavelets,结构健康监测与模态,软件与库,Python,用连续小波追踪车辆过桥时的瞬态频带,https://github.com/PyWavelets/pywt,MATLAB Wavelet,仓库,见原文,https://github.com/PyWavelets/pywt/blob/main/LICENSE,PyWavelets,https://pypi.org/project/pywavelets/,,,2026-12-18
-PyEMD,结构健康监测与模态,软件与库,Python,对非平稳信号做经验模态分解，检查端点效应,https://github.com/laszukdawid/PyEMD,,仓库,Apache 系列,https://github.com/laszukdawid/PyEMD/blob/master/LICENSE.md,,,,,2026-12-18
-librosa,结构健康监测与模态,软件与库,Python,提取冲击声的时频特征，先校对采样率与幅值归一化,https://github.com/librosa/librosa,,仓库,ISC,https://github.com/librosa/librosa/blob/main/LICENSE.md,,,,,2026-12-18
-python-control,结构健康监测与模态,软件与库,Python,建立状态空间模型，比较阻尼器参数对结构响应的影响,https://github.com/python-control/python-control,Simulink,仓库,见原文,https://github.com/python-control/python-control/blob/main/LICENSE,,,,,2026-12-18
-FilterPy,结构健康监测与模态,软件与库,Python,用卡尔曼滤波融合低频位移与高频加速度，记录噪声假设,https://github.com/rlabbe/filterpy,,仓库,MIT,https://github.com/rlabbe/filterpy/blob/master/LICENSE,filterpy,https://pypi.org/project/filterpy/,,,2026-12-18
-pyKalman,结构健康监测与模态,软件与库,Python,对含缺测的状态序列做平滑，区分在线估计与事后平滑,https://github.com/pykalman/pykalman,,仓库,BSD 系列,https://github.com/pykalman/pykalman/blob/main/LICENSE,,,,,2026-12-18
-RTKLIB,结构健康监测与模态,软件与库,命令行 · 图形界面,处理 GNSS 基线和定位结果，核查桥塔长期位移,https://github.com/tomojitakasu/RTKLIB,Trimble Business Center,仓库,待核,,,,,,2026-12-18
-pyfar,结构健康监测与模态,软件与库,Python,处理声学扫频与脉冲响应，检查传递函数和反射时延，用于台架声振交叉试验,https://github.com/pyfar/pyfar,,仓库,MIT,https://github.com/pyfar/pyfar/blob/main/LICENSE,pyfar,https://pypi.org/project/pyfar/,,,2026-12-18
-OpenModal,结构健康监测与模态,软件与库,Python · 图形界面,从几何、量测到振型动画复核实验模态分析流程,https://github.com/openmodal/OpenModal,,仓库,GPL-3.0,https://github.com/openmodal/OpenModal/blob/master/LICENSE,,,作者注明已停止活跃开发，复现旧项目时隔离环境,,2026-12-18
-CAFDA-SHM,结构健康监测与模态,示例与原型,命令行,用 R 与 Quarto 复算 KW51 桥模态频率的协变量调整与函数型数据分析,https://github.com/wittenberg/CAFDA-SHM_code,,仓库,MIT,https://github.com/wittenberg/CAFDA-SHM_code/blob/main/LICENSE,,,核对 Mode06 对应关系，保留数据提取脚本、包版本和中间结果,,2026-12-18
-PySensors,布点与同步采集,软件与库,Python,给定通道预算，分别按响应重构和状态分类选点。用未见过的工况比较跨中、支点和算法方案,https://github.com/dynamicslab/pysensors,,仓库,MIT,https://github.com/dynamicslab/pysensors/blob/master/LICENSE,python-sensors,https://pypi.org/project/python-sensors/,安装包名为 python-sensors。仅在训练集选点与建基，不要提前使用测试桥数据,,2026-12-18
-ETH 模态布点工具,布点与同步采集,示例与原型,MATLAB 依赖,用同一振型矩阵比较模态动能、有效独立和信息熵方法，检查近邻点扎堆与 MAC,https://github.com/ETH-IBK-SMECH/Optimal-Sensor-Placement,,仓库,待核,,,,MATLAB 研究代码，先看引用要求并另核再利用许可,,2026-12-18
-OptiSens,布点与同步采集,软件与库,Python · MATLAB 依赖,用导波传播模型优化激励器与传感器位置，比较板件的损伤定位不确定性,https://github.com/scanteroch/OptiSens,,仓库,MIT,https://github.com/scanteroch/OptiSens/blob/master/LICENSE,,,适合超声导波研究。换材料、几何和边界后要重新建模,,2026-12-18
-PyMeasure,布点与同步采集,软件与库,Python · 图形界面,组织台架仪器扫频、负载与重复试验，归档压电输出及仪器量程,https://github.com/pymeasure/pymeasure,,仓库,MIT,https://github.com/pymeasure/pymeasure/blob/master/LICENSE.txt,pymeasure,https://pypi.org/project/pymeasure/,核对具体仪器驱动与校准证书,,2026-12-18
-liblsl,布点与同步采集,软件与库,开发库,为实验室异构采集设备建立带时间戳的数据流，用同一脉冲检查通道间时差,https://github.com/sccn/liblsl,,仓库,MIT,https://github.com/sccn/liblsl/blob/dev/LICENSE,,,软件时间校正不能证明传感器实际同步精度,,2026-12-18
-pylsl,布点与同步采集,软件与库,Python,用 Python 对齐采样流和加载事件标记，保留源时间与接收时间,https://github.com/labstreaminglayer/pylsl,,仓库,MIT,https://github.com/labstreaminglayer/pylsl/blob/main/LICENSE,pylsl,https://pypi.org/project/pylsl/,部分平台需单独安装 liblsl,,2026-12-18
-LabRecorder,布点与同步采集,软件与库,图形界面,将多路 LSL 采样流和试验标记写入同一个 XDF 文件，供离线回放,https://github.com/labstreaminglayer/App-LabRecorder,,仓库,MIT,https://github.com/labstreaminglayer/App-LabRecorder/blob/master/LICENSE,,,,,2026-12-18
-pyxdf,布点与同步采集,软件与库,Python,读取 XDF 各通道时间戳、测值和元数据，比较校时前后丢帧与漂移,https://github.com/xdf-modules/pyxdf,,仓库,BSD-2-Clause,https://github.com/xdf-modules/pyxdf/blob/main/LICENSE,pyxdf,https://pypi.org/project/pyxdf/,,,2026-12-18
-h5py,布点与同步采集,软件与库,Python,逐组查看 Hell Bridge 和 Route 345 的 HDF5 通道、属性及维度，分块读取长记录,https://github.com/h5py/h5py,,仓库,BSD-3-Clause,https://github.com/h5py/h5py/blob/master/LICENSE,h5py,https://pypi.org/project/h5py/,,,2026-12-18
-npTDMS,布点与同步采集,软件与库,Python,读入 NI 采集的 TDMS 文件，核对量程换算、起始时间、采样间隔与组名,https://github.com/adamreeve/npTDMS,,仓库,GPL-3.0,https://github.com/adamreeve/npTDMS/blob/master/COPYING,nptdms,https://pypi.org/project/nptdms/,,,2026-12-18
-pyuff,布点与同步采集,软件与库,Python,用 UFF 交换模态试验数据，往返核对节点编号、自由度和频响函数,https://github.com/ladisk/pyuff,,仓库,MIT,https://github.com/ladisk/pyuff/blob/main/LICENSE,pyuff,https://pypi.org/project/pyuff/,,,2026-12-18
-cantools,布点与同步采集,软件与库,Python · 命令行,按 DBC 解码授权试验车辆的 CAN 记录，用轴速等通道与桥上响应配对,https://github.com/cantools/cantools,,仓库,MIT,https://github.com/cantools/cantools/blob/master/LICENSE,cantools,https://pypi.org/project/cantools/,,,2026-12-18
-rosbag2,布点与同步采集,软件与库,命令行 · 开发库,记录与回放 ROS 2 巡检机器人相机、惯导和位姿消息，复核丢帧及消息顺序,https://github.com/ros2/rosbag2,,仓库,Apache-2.0,https://github.com/ros2/rosbag2/blob/rolling/LICENSE,,,,,2026-12-18
-MCAP,布点与同步采集,软件与库,Python · 开发库,按时间与主题截取桥检机器人记录，把关键帧和惯导数据定位到同一事件窗口,https://github.com/foxglove/mcap,,仓库,MIT,https://github.com/foxglove/mcap/blob/main/LICENSE,mcap,https://pypi.org/project/mcap/,,,2026-12-18
-LTBP 现场研究规程,布点与同步采集,在线资源,网页资料,查构件编号、测量局部原点、冲击回波方法。专题附三个章节的 PDF 页码直达链接,https://rosap.ntl.bts.gov/view/dot/35722,,页面,访问条款,,,,FHWA-HRT-16-007，2016 年第 1 版。用于研究设计，实际项目另核适用规范,,2026-12-18
-康涅狄格州桥梁长期监测,布点与同步采集,在线资源,网页资料,参照监测网络的长期运行经验，编写传感器数据格式、噪声与校验要求,https://rosap.ntl.bts.gov/view/dot/28410,,页面,访问条款,,,,第 7 卷为系统设计与数据规格研究报告,,2026-12-18
-Galena Creek 监测系统,布点与同步采集,在线资源,网页资料,查阅在役桥梁地震监测、辅助传感与事件报告的实桥布设案例,https://rosap.ntl.bts.gov/view/dot/64360,,页面,访问条款,,,,报告含传感器布置与安装说明，未将其视为可下载的地震实测波形集,,2026-12-18
-ruptures,传感器质量与异常,软件与库,Python,在历史序列中定位均值、方差或趋势变化，回查设备更换记录,https://github.com/deepcharles/ruptures,,仓库,BSD 系列,https://github.com/deepcharles/ruptures/blob/master/LICENSE,ruptures,https://pypi.org/project/ruptures/,,,2026-12-18
-River,传感器质量与异常,软件与库,Python,在线跟踪数据分布漂移，比较季节变化与异常偏移,https://github.com/online-ml/river,,仓库,BSD 系列,https://github.com/online-ml/river/blob/main/LICENSE,river,https://pypi.org/project/river/,,,2026-12-18
-PyOD,传感器质量与异常,软件与库,Python,对跨传感器特征做离群检测，分工况检查误报率,https://github.com/yzhao062/pyod,,仓库,BSD 系列,https://github.com/yzhao062/pyod/blob/master/LICENSE,pyod,https://pypi.org/project/pyod/,,,2026-12-18
-tsfresh,传感器质量与异常,软件与库,Python,按传感器和时间窗提取振动统计量，筛选前隔离测试桥,https://github.com/blue-yonder/tsfresh,,仓库,见原文,https://github.com/blue-yonder/tsfresh/blob/main/LICENSE.txt,tsfresh,https://pypi.org/project/tsfresh/,,,2026-12-18
-sktime,传感器质量与异常,软件与库,Python,统一时序分类、预测和滚动验证，避免训练集泄漏,https://github.com/sktime/sktime,,仓库,BSD 系列,https://github.com/sktime/sktime/blob/main/LICENSE,sktime,https://pypi.org/project/sktime/,,,2026-12-18
-Darts,传感器质量与异常,软件与库,Python,比较多变量预测基线，建立温度与挠度的条件预测区间,https://github.com/unit8co/darts,,仓库,Apache 系列,https://github.com/unit8co/darts/blob/master/LICENSE,darts,https://pypi.org/project/darts/,,,2026-12-18
-STUMPY,传感器质量与异常,软件与库,Python,用矩阵剖面查找重复车致波形和异常片段,https://github.com/stumpy-dev/stumpy,,仓库,BSD 系列,https://github.com/stumpy-dev/stumpy/blob/main/LICENSE.txt,,,,,2026-12-18
-aeon,传感器质量与异常,软件与库,Python,比较振动序列分类器，按桥梁和监测时段分组验证,https://github.com/aeon-toolkit/aeon,,仓库,BSD 系列,https://github.com/aeon-toolkit/aeon/blob/main/LICENSE,,,,,2026-12-18
-tslearn,传感器质量与异常,软件与库,Python,用动态时间规整对齐车致响应，核查是否扭曲真实时差,https://github.com/tslearn-team/tslearn,,仓库,BSD 系列,https://github.com/tslearn-team/tslearn/blob/main/LICENSE,,,,,2026-12-18
-PyPOTS,传感器质量与异常,软件与库,Python,比较多变量缺失值插补，保留原始掩码和人工遮挡测试,https://github.com/WenjieDu/PyPOTS,,仓库,见原文,https://github.com/WenjieDu/PyPOTS/blob/main/LICENSE,,,,,2026-12-18
-Merlion,传感器质量与异常,软件与库,Python,统一比较预测与异常检测器，关注事件级误报和检测时延,https://github.com/salesforce/Merlion,,仓库,见原文,https://github.com/salesforce/Merlion/blob/main/LICENSE,,,已归档，适合复现实验。,已归档,2026-12-18
-Pandera,传感器质量与异常,软件与库,Python,验收点位编号、时间戳、量纲与取值范围，隔离异常批次,https://github.com/unionai-oss/pandera,,仓库,MIT,https://github.com/unionai-oss/pandera/blob/main/LICENSE.txt,,,,,2026-12-18
-Great Expectations,传感器质量与异常,软件与库,Python,将采集完整率、重复记录等规则写成可复核的数据检查,https://github.com/fivetran/great_expectations,,仓库,Apache 系列,https://github.com/fivetran/great_expectations/blob/develop/LICENSE,,,,,2026-12-18
-lifelines,传感器质量与异常,软件与库,Python,对未失效设备保留删失标志，估计传感器服役寿命,https://github.com/CamDavidsonPilon/lifelines,,仓库,MIT,https://github.com/CamDavidsonPilon/lifelines/blob/master/LICENSE,,,,,2026-12-18
-scikit-survival,传感器质量与异常,软件与库,Python,把设备批次、环境和维修特征纳入生存模型,https://github.com/sebp/scikit-survival,,仓库,GPL 系列,https://github.com/sebp/scikit-survival/blob/main/COPYING,scikit-survival,https://pypi.org/project/scikit-survival/,,,2026-12-18
-resampy,传感器质量与异常,软件与库,Python,将多采样率信号重采样至统一网格，用已知波形复核滤波衰减与边界误差,https://github.com/bmcfee/resampy,,仓库,ISC,https://github.com/bmcfee/resampy/blob/main/LICENSE.md,resampy,https://pypi.org/project/resampy/,先检查原始时标和缺口。重采样无法还原缺失的高频成分,,2026-12-18
-rainflow,疲劳与结构耐久,软件与库,Python,将应力或应变历程转成雨流循环，保留幅值与均值,https://github.com/iamlikeme/rainflow,,仓库,MIT,https://github.com/iamlikeme/rainflow/blob/main/LICENSE.txt,rainflow,https://pypi.org/project/rainflow/,,,2026-12-18
-fatpack,疲劳与结构耐久,软件与库,Python,分级应力循环并结合选定的 S–N 曲线估计疲劳损伤,https://github.com/Gunnstein/fatpack,,仓库,ISC,https://github.com/Gunnstein/fatpack/blob/master/LICENSE,fatpack,https://pypi.org/project/fatpack/,,,2026-12-18
-pyLife,疲劳与结构耐久,软件与库,Python,复核载荷谱、材料与寿命估算，记录曲线适用范围,https://github.com/boschresearch/pylife,nCode,仓库,Apache 系列,https://github.com/boschresearch/pylife/blob/develop/LICENSE,pylife,https://pypi.org/project/pylife/,,,2026-12-18
-py-fatigue,疲劳与结构耐久,软件与库,Python,对比疲劳循环计数与裂纹扩展模型，显式标出材料参数,https://github.com/OWI-Lab/py_fatigue,,仓库,GPL 系列,https://github.com/OWI-Lab/py_fatigue/blob/develop/LICENSE,,,,,2026-12-18
-reliability,疲劳与结构耐久,软件与库,Python,拟合失效时间分布，比较检修数据的删失处理,https://github.com/MatthewReid854/reliability,,仓库,LGPL 系列,https://github.com/MatthewReid854/reliability/blob/master/LICENSE,,,,,2026-12-18
-OpenTURNS,疲劳与结构耐久,软件与库,Python,计算小失效概率与可靠指标，做输入相关性敏感性分析,https://github.com/openturns/openturns,'@RISK,仓库,BSD 系列,https://github.com/openturns/openturns/blob/master/LICENSE,,,,,2026-12-18
-UQpy,疲劳与结构耐久,软件与库,Python,用抽样和代理模型传播荷载、材料及模型不确定性,https://github.com/SURGroup/UQpy,,仓库,MIT,https://github.com/SURGroup/UQpy/blob/main/LICENSE,,,,,2026-12-18
-Chaospy,疲劳与结构耐久,软件与库,Python,用多项式混沌和数值积分估计响应分布,https://github.com/jonathf/chaospy,,仓库,见原文,https://github.com/jonathf/chaospy/blob/master/LICENSE.txt,,,,,2026-12-18
-SALib,疲劳与结构耐久,软件与库,Python,对索力、刚度、阻尼等参数做 Morris 筛选和 Sobol 分解,https://github.com/SALib/SALib,,仓库,MIT,https://github.com/SALib/SALib/blob/main/LICENSE.md,SALib,https://pypi.org/project/SALib/,,,2026-12-18
-OpenSees,桥梁结构与车桥耦合,软件与库,命令行,用 Tcl 建立纤维截面、支座及桩土非线性模型做时程分析,https://github.com/OpenSees/OpenSees,MIDAS Civil / SAP2000,仓库,UC 条款,https://github.com/OpenSees/OpenSees/blob/master/COPYRIGHT,,,商用再分发和云端集成请先阅读 UC 条款。,,2026-12-18
-OpenSeesPy,桥梁结构与车桥耦合,软件与库,Python,批量改变桥墩、拉索和支座参数，输出地震响应与包络,https://github.com/zhuminjie/OpenSeesPy,MIDAS Civil / SAP2000,仓库,UC 条款,https://github.com/zhuminjie/OpenSeesPy/blob/openseespy/COPYRIGHT,openseespy,https://pypi.org/project/openseespy/,商用再分发和云端集成请先阅读 UC 条款。,,2026-12-18
-opstool,桥梁结构与车桥耦合,软件与库,Python,组织 OpenSeesPy 模型、结果存储和响应动画,https://github.com/yexiang92/opstool,,仓库,待核,,opstool,https://pypi.org/project/opstool/,,,2026-12-18
-opsvis,桥梁结构与车桥耦合,软件与库,Python,快速检查 OpenSeesPy 构件局部轴、变形和内力图,https://github.com/sewkokot/opsvis,,仓库,GPL 系列,https://github.com/sewkokot/opsvis/blob/master/LICENSE,opsvis,https://pypi.org/project/opsvis/,,,2026-12-18
-ospgrillage,桥梁结构与车桥耦合,软件与库,Python,建立桥面梁格并布置移动车辆，提取横向分布和包络,https://github.com/ssp-research/ospgrillage,MIDAS Civil,仓库,MIT,https://github.com/ssp-research/ospgrillage/blob/main/LICENSE.md,ospgrillage,https://pypi.org/project/ospgrillage/,,,2026-12-18
-PyCBA,桥梁结构与车桥耦合,软件与库,Python,用连续梁影响线筛选最不利车列位置，复核支反力,https://github.com/ccaprani/pycba,,仓库,AGPL 系列,https://github.com/ccaprani/pycba/blob/main/LICENSE,PyCBA,https://pypi.org/project/pycba/,,,2026-12-18
-PyNite,桥梁结构与车桥耦合,软件与库,Python,用三维杆系或板单元复核简化桥架和支架的静力响应,https://github.com/JWock82/Pynite,SAP2000,仓库,MIT,https://github.com/JWock82/Pynite/blob/main/LICENSE,PyNiteFEA,https://pypi.org/project/pynitefea/,,,2026-12-18
-anaStruct,桥梁结构与车桥耦合,软件与库,Python,快速建立平面框架，手算核对支座反力与弯矩,https://github.com/anastruct/anaStruct,,仓库,LGPL 系列,https://github.com/anastruct/anaStruct/blob/master/LICENSE.txt,anastruct,https://pypi.org/project/anastruct/,,,2026-12-18
-pyFrame3DD,桥梁结构与车桥耦合,软件与库,Python,分析空间梁系的静力和模态结果，检查节点、质量和局部轴,https://github.com/NLRWindSystems/pyFrame3DD,,仓库,GPL 系列,https://github.com/NLRWindSystems/pyFrame3DD/blob/master/LICENSE.txt,,,,,2026-12-18
-XC,桥梁结构与车桥耦合,软件与库,Python,参数化建立土木结构模型并组织构件验算,https://github.com/xcfem/xc,,仓库,待核,,,,,,2026-12-18
-sectionproperties,桥梁结构与车桥耦合,软件与库,Python,计算异形桥梁截面的面积、惯性矩、扭转常数与应力,https://github.com/robbievanleeuwen/section-properties,,仓库,MIT,https://github.com/robbievanleeuwen/section-properties/blob/master/LICENSE,sectionproperties,https://pypi.org/project/sectionproperties/,,,2026-12-18
-concreteproperties,桥梁结构与车桥耦合,软件与库,Python,分析钢筋混凝土截面的开裂、弯矩曲率和承载力,https://github.com/robbievanleeuwen/concrete-properties,,仓库,MIT,https://github.com/robbievanleeuwen/concrete-properties/blob/master/LICENSE,concreteproperties,https://pypi.org/project/concreteproperties/,,,2026-12-18
-structuralcodes,桥梁结构与车桥耦合,软件与库,Python,按实现的设计规范复算混凝土材料与截面响应，核对规范版本,https://github.com/fib-international/structuralcodes,,仓库,Apache 系列,https://github.com/fib-international/structuralcodes/blob/main/LICENSE,,,,,2026-12-18
-Project Chrono,桥梁结构与车桥耦合,软件与库,命令行 · Python,模拟车辆悬架与轮地接触，向桥面模型传递轮载,https://github.com/projectchrono/chrono,ADAMS,仓库,见原文,https://github.com/projectchrono/chrono/blob/main/LICENSE,,,,,2026-12-18
-MBDyn,桥梁结构与车桥耦合,软件与库,命令行,构建柔性多体动力系统，比较轮轴和悬架的动态传力,https://www.mbdyn.org/,ADAMS,页面,待核,,,,,,2026-12-18
-OpenSees VBI,桥梁结构与车桥耦合,示例与原型,Python,对照车桥相互作用的 Python 示例，复查车辆、桥梁和接触自由度,https://github.com/MTalebi/OpenSees-VBI-Simulation,,仓库,MIT,https://github.com/MTalebi/OpenSees-VBI-Simulation/blob/main/LICENSE,,,,,2026-12-18
-TTB-2D,桥梁结构与车桥耦合,示例与原型,MATLAB 依赖,研究二维列车、轨道与桥梁耦合示例，运行前核对 MATLAB 依赖,https://github.com/DanielCanteroNTNU/TTB-2D,,仓库,GPL 系列,https://github.com/DanielCanteroNTNU/TTB-2D/blob/main/LICENSE,,,,,2026-12-18
-CalculiX,有限元与多物理场,软件与库,命令行,用实体单元检查支座接触、加劲肋和连接局部应力,https://www.calculix.de/,Abaqus,页面,待核,,,,,,2026-12-18
-Code_Aster,有限元与多物理场,软件与库,命令行,组织材料非线性、接触和热力耦合算例，对照试验边界,https://code-aster.org/,ANSYS / Abaqus,页面,待核,,,,,,2026-12-18
-Elmer FEM,有限元与多物理场,软件与库,命令行 · 图形界面,用耦合场求解器分析热、弹性与电场响应,https://github.com/ElmerCSC/elmerfem,COMSOL,仓库,LGPL 系列,https://github.com/ElmerCSC/elmerfem/blob/devel/LICENSE.md,,,,,2026-12-18
-Kratos Multiphysics,有限元与多物理场,软件与库,Python,组合结构、接触和流体求解模块，构造自定义多物理问题,https://github.com/KratosMultiphysics/Kratos,ANSYS,仓库,待核,,,,,,2026-12-18
-NGSolve,有限元与多物理场,软件与库,Python,用弱式表达自定义结构和波动方程,https://github.com/NGSolve/ngsolve,COMSOL,仓库,LGPL 系列,https://github.com/NGSolve/ngsolve/blob/master/LICENSE,,,,,2026-12-18
-FEniCSx,有限元与多物理场,软件与库,Python,用 DOLFINx 开发弱式求解器和损伤反演原型,https://github.com/FEniCS/dolfinx,COMSOL,仓库,GPL 系列,https://github.com/FEniCS/dolfinx/blob/main/COPYING,,,,,2026-12-18
-MOOSE,有限元与多物理场,软件与库,命令行,用输入文件组合相场、热传导与固体力学模块,https://github.com/idaholab/moose,,仓库,LGPL 系列,https://github.com/idaholab/moose/blob/next/LICENSE,,,,,2026-12-18
-MFEM,有限元与多物理场,软件与库,开发库,搭建高阶和并行有限元试验，比较网格与阶次误差,https://github.com/mfem/mfem,,仓库,BSD 系列,https://github.com/mfem/mfem/blob/master/LICENSE,,,,,2026-12-18
-PyMFEM,有限元与多物理场,软件与库,Python,在 Python 中调用 MFEM 的网格和有限元空间,https://github.com/mfem/PyMFEM,,仓库,BSD 系列,https://github.com/mfem/PyMFEM/blob/main/LICENSE,,,,,2026-12-18
-FreeFEM,有限元与多物理场,软件与库,命令行,用脚本快速验证弱式边界与多场耦合算例,https://github.com/FreeFem/FreeFem-sources,COMSOL,仓库,LGPL 系列,https://github.com/FreeFem/FreeFem-sources/blob/master/LICENSE.md,,,,,2026-12-18
-SfePy,有限元与多物理场,软件与库,Python,以压电弹性示例为起点核对材料矩阵、极化方向与电极边界,https://github.com/sfepy/sfepy,COMSOL,仓库,见原文,https://github.com/sfepy/sfepy/blob/master/LICENSE,,,,,2026-12-18
-GetFEM,有限元与多物理场,软件与库,Python,组织多材料接触、摩擦约束和非线性方程组,https://github.com/getfem/getfem,,仓库,LGPL 系列,https://github.com/getfem/getfem/blob/master/COPYING,,,,,2026-12-18
-Akantu,有限元与多物理场,软件与库,Python · 开发库,研究界面破坏、黏聚单元与裂纹扩展,https://akantu.ch/,,页面,待核,,,,,,2026-12-18
-deal.II,有限元与多物理场,软件与库,开发库,开发自适应网格和分布式有限元研究程序,https://github.com/dealii/dealii,,仓库,LGPL 系列,https://github.com/dealii/dealii/blob/master/LICENSE.md,,,,,2026-12-18
-JAX-FEM,有限元与多物理场,软件与库,Python,用自动微分求材料或刚度参数的灵敏度，先核对有限差分,https://github.com/deepmodeling/jax-fem,,仓库,GPL 系列,https://github.com/deepmodeling/jax-fem/blob/main/LICENSE,,,,,2026-12-18
-Gmsh,网格与仿真后处理,软件与库,Python · 命令行 · 图形界面,网格剖分并标记支座、荷载面和材料分组,https://gmsh.info/,HyperMesh,页面,待核,,gmsh,https://pypi.org/project/gmsh/,,,2026-12-18
-pygmsh,网格与仿真后处理,软件与库,Python,按桥梁几何参数批量生成 Gmsh 几何与网格,https://github.com/nschloe/pygmsh,,仓库,GPL 系列,https://github.com/nschloe/pygmsh/blob/main/LICENSE.txt,,,,,2026-12-18
-meshio,网格与仿真后处理,软件与库,Python · 命令行,转换网格格式，在往返测试中检查物理组、单元序与单位,https://github.com/nschloe/meshio,,仓库,MIT,https://github.com/nschloe/meshio/blob/main/LICENSE.txt,meshio,https://pypi.org/project/meshio/,,,2026-12-18
-Netgen,网格与仿真后处理,软件与库,Python · 图形界面,从实体几何生成四面体网格，向 NGSolve 传递区域边界,https://github.com/NGSolve/netgen,,仓库,LGPL 系列,https://github.com/NGSolve/netgen/blob/master/LICENSE,,,,,2026-12-18
-TetGen,网格与仿真后处理,软件与库,命令行,从闭合表面生成四面体，核查标记与狭缝质量,https://wias-berlin.de/software/tetgen/,,页面,待核,,,,,,2026-12-18
-PyVista,网格与仿真后处理,软件与库,Python,绘制应力云图、切片与变形动画，标明放大倍数,https://github.com/pyvista/pyvista,Tecplot,仓库,MIT,https://github.com/pyvista/pyvista/blob/main/LICENSE,pyvista,https://pypi.org/project/pyvista/,,,2026-12-18
-ParaView,网格与仿真后处理,软件与库,Python · 图形界面 · 命令行,用 pvpython 批量导出大规模流场、温度和位移图,https://www.paraview.org/,Tecplot / EnSight,页面,待核,,,,,,2026-12-18
-VTK,网格与仿真后处理,软件与库,Python · 开发库,构建等值面、流线和三维剖切处理管线,https://vtk.org/,,页面,待核,,,,,,2026-12-18
-PyMeshLab,网格与仿真后处理,软件与库,Python,批量清洗扫描表面网格，记录简化对裂纹细节的损失,https://github.com/cnr-isti-vclab/PyMeshLab,,仓库,GPL 系列,https://github.com/cnr-isti-vclab/PyMeshLab/blob/main/LICENSE,,,,,2026-12-18
-OpenFOAM,风工程与流固耦合,软件与库,命令行,计算桥梁断面绕流和风压，做域尺寸与时间步检查,https://openfoam.org/,Fluent / STAR-CCM+,页面,待核,,,,,,2026-12-18
-SU2,风工程与流固耦合,软件与库,命令行,计算外流场与气动形状灵敏度，复核阻力与升力系数,https://github.com/su2code/SU2,Fluent,仓库,LGPL 系列,https://github.com/su2code/SU2/blob/master/LICENSE.md,,,,,2026-12-18
-code_saturne,风工程与流固耦合,软件与库,命令行,模拟复杂几何的湍流与热传递，对比局部通风方案,https://github.com/code-saturne/code_saturne,CFX,仓库,LGPL 系列,https://github.com/code-saturne/code_saturne/blob/master/COPYING,,,,,2026-12-18
-PyFR,风工程与流固耦合,软件与库,命令行,用高阶离散研究非定常流动和旋涡结构,https://github.com/PyFR/PyFR,,仓库,见原文,https://github.com/PyFR/PyFR/blob/develop/LICENSE,,,,,2026-12-18
-Nektar++,风工程与流固耦合,软件与库,命令行,以谱元法研究绕流稳定性和流动转捩,https://www.nektar.info/,,页面,待核,,,,,,2026-12-18
-Basilisk,风工程与流固耦合,软件与库,开发库,用自适应网格研究自由液面及波浪作用,https://basilisk.fr/,,页面,待核,,,,,,2026-12-18
-preCICE,风工程与流固耦合,软件与库,Python · 开发库,在流体和结构网格间传递力与位移，检查界面守恒,https://github.com/precice/precice,,仓库,LGPL 系列,https://github.com/precice/precice/blob/develop/LICENSE,,,,,2026-12-18
-OpenMDAO,风工程与流固耦合,软件与库,Python,联合调度气动、结构和成本子模型，做多学科优化,https://github.com/OpenMDAO/OpenMDAO,,仓库,Apache 系列,https://github.com/OpenMDAO/OpenMDAO/blob/master/LICENSE.txt,,,,,2026-12-18
-fluidfoam,风工程与流固耦合,软件与库,Python,读取 OpenFOAM 结果，提取测线和断面时程,https://github.com/fluiddyn/fluidfoam,,仓库,GPL 系列,https://github.com/fluiddyn/fluidfoam/blob/master/LICENSE,,,,,2026-12-18
-OpenCV,双目视觉与位移测量,软件与库,Python · 开发库,双目标定、立体校正与光流追踪，用固定点核查相机漂移,https://github.com/opencv/opencv,MATLAB Computer Vision,仓库,Apache 系列,https://github.com/opencv/opencv/blob/5.x/LICENSE,opencv-python,https://pypi.org/project/opencv-python/,,,2026-12-18
-OpenCorr,双目视觉与位移测量,软件与库,开发库,用二维或立体数字图像相关追踪散斑与全场位移,https://github.com/vincentjzy/OpenCorr,VIC-3D,仓库,MPL 系列,https://github.com/vincentjzy/OpenCorr/blob/main/LICENSE,,,,,2026-12-18
-DICe,双目视觉与位移测量,软件与库,命令行 · 图形界面,从图像序列估计全场位移与应变，检查子区大小与刚体误差,https://github.com/dicengine/dice,VIC-2D,仓库,见原文,https://github.com/dicengine/dice/blob/master/LICENSE,,,,,2026-12-18
-muDIC,双目视觉与位移测量,软件与库,Python,用可控变形图像验证 DIC 位移误差和空间分辨率,https://github.com/PolymerGuy/muDIC,,仓库,MIT,https://github.com/PolymerGuy/muDIC/blob/master/LICENSE,,,,,2026-12-18
-py2DIC,双目视觉与位移测量,软件与库,Python · 图形界面,评估二维相关窗口与位移场，核对离面运动的影响,https://github.com/Geod-Geom/py2DIC,,仓库,待核,,,,,,2026-12-18
-pyIDI,双目视觉与位移测量,软件与库,Python,从高速摄影测量亚像素振动，和同步加速度谱比较,https://github.com/ladisk/pyidi,,仓库,MIT,https://github.com/ladisk/pyidi/blob/master/LICENSE,,,,,2026-12-18
-Kalibr,双目视觉与位移测量,软件与库,命令行,估计多相机与惯性单元的空间和时间标定参数,https://github.com/ethz-asl/kalibr,,仓库,见原文,https://github.com/ethz-asl/kalibr/blob/master/LICENSE,,,,,2026-12-18
-AprilTag,双目视觉与位移测量,软件与库,开发库,以人工标靶追踪参考点姿态，布设前评估远距可见性,https://github.com/AprilRobotics/apriltag,,仓库,BSD 系列,https://github.com/AprilRobotics/apriltag/blob/master/LICENSE.md,,,,,2026-12-18
-ArUco 标记教程,双目视觉与位移测量,在线资源,Python,用 OpenCV 方形标记辅助定位和位姿核查,https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html,,页面,示例条款,,,,,,2026-12-18
-RAFT,双目视觉与位移测量,示例与原型,Python,比较稠密光流与传统特征跟踪，像素运动须标定后转位移,https://github.com/princeton-vl/RAFT,,仓库,BSD 系列,https://github.com/princeton-vl/RAFT/blob/master/LICENSE,,,,,2026-12-18
-FFmpeg,双目视觉与位移测量,软件与库,命令行,保留视频时间戳和原始帧序，制作事故调查逐帧副本,https://ffmpeg.org/,Premiere 批处理,页面,待核,,,,,,2026-12-18
-PyAV,双目视觉与位移测量,软件与库,Python,按显示时间戳解码变帧率视频，建立多机位事件时间轴,https://github.com/PyAV-Org/PyAV,,仓库,见原文,https://github.com/PyAV-Org/PyAV/blob/master/LICENSE.txt,,,,,2026-12-18
-PySceneDetect,双目视觉与位移测量,软件与库,Python · 命令行,定位剪辑切换点，避免把切镜误作结构突变,https://github.com/Breakthrough/PySceneDetect,,仓库,BSD 系列,https://github.com/Breakthrough/PySceneDetect/blob/main/LICENSE,,,,,2026-12-18
-scikit-image,无人机巡检与无损检测,软件与库,Python,对裂缝掩膜做骨架化和连通域分析，标定后估计宽度,https://github.com/scikit-image/scikit-image,,仓库,见原文,https://github.com/scikit-image/scikit-image/blob/main/LICENSE.txt,scikit-image,https://pypi.org/project/scikit-image/,,,2026-12-18
-Ultralytics YOLO,无人机巡检与无损检测,软件与库,Python · 命令行,训练病害检测和分割基线，按桥和巡检批次拆分数据,https://github.com/ultralytics/ultralytics,,仓库,AGPL 系列,https://github.com/ultralytics/ultralytics/blob/main/LICENSE,,,部署时分别核查代码与权重。,,2026-12-18
-MMSegmentation,无人机巡检与无损检测,软件与库,Python,在统一协议下比较桥面病害语义分割模型,https://github.com/open-mmlab/mmsegmentation,,仓库,Apache 系列,https://github.com/open-mmlab/mmsegmentation/blob/main/LICENSE,,,,,2026-12-18
-segmentation-models-pytorch,无人机巡检与无损检测,软件与库,Python,用 U-Net 等网络建立小样本裂缝分割对照,https://github.com/qubvel-org/segmentation_models.pytorch,,仓库,MIT,https://github.com/qubvel-org/segmentation_models.pytorch/blob/main/LICENSE,,,,,2026-12-18
-Segment Anything,无人机巡检与无损检测,软件与库,Python,交互生成候选掩膜，保留专家修订记录与误分样本,https://github.com/facebookresearch/segment-anything,,仓库,Apache 系列,https://github.com/facebookresearch/segment-anything/blob/main/LICENSE,,,,,2026-12-18
-SAM 2,无人机巡检与无损检测,软件与库,Python,在巡检视频中传播提示掩膜，核查遮挡后的目标漂移,https://github.com/facebookresearch/sam2,,仓库,Apache 系列,https://github.com/facebookresearch/sam2/blob/main/LICENSE,,,,,2026-12-18
-Albumentations,无人机巡检与无损检测,软件与库,Python,同步增强训练图像和标注，避免改变裂缝几何量测尺度,https://github.com/albumentations-team/albumentations,,仓库,归档版许可,https://github.com/albumentations-team/albumentations/blob/main/LICENSE,,,当前链接为归档仓库，升级前另核许可。,已归档,2026-12-18
-CVAT,无人机巡检与无损检测,软件与库,服务 / API · 图形界面,管理检测框、分割和视频轨迹标注，组织双人复核,https://github.com/cvat-ai/cvat,Labelbox,仓库,MIT,https://github.com/cvat-ai/cvat/blob/develop/LICENSE,,,,,2026-12-18
-Label Studio,无人机巡检与无损检测,软件与库,服务 / API · 图形界面,统一图像、文本与时序事件标注，沉淀异常原因标签,https://github.com/HumanSignal/label-studio,,仓库,Apache 系列,https://github.com/HumanSignal/label-studio/blob/develop/LICENSE,,,,,2026-12-18
-FiftyOne,无人机巡检与无损检测,软件与库,Python · 图形界面,审查近重复图片、类别缺口和热点误检样本,https://github.com/voxel51/fiftyone,,仓库,Apache 系列,https://github.com/voxel51/fiftyone/blob/main/LICENSE,,,,,2026-12-18
-Anomalib,无人机巡检与无损检测,软件与库,Python,用正常外观样本建立异常热图，复核光照和锈迹干扰,https://github.com/open-edge-platform/anomalib,,仓库,Apache 系列,https://github.com/open-edge-platform/anomalib/blob/main/LICENSE,,,,,2026-12-18
-FLIR Image Extractor,无人机巡检与无损检测,示例与原型,Python,提取兼容热像中的辐射信息，核对发射率与反射温度,https://github.com/Nervengift/read_thermal.py,,仓库,CC0,https://github.com/Nervengift/read_thermal.py/blob/master/LICENSE,,,,,2026-12-18
-gprMax,无人机巡检与无损检测,软件与库,Python · 命令行,正演探地雷达回波，对比桥面板脱空、钢筋和介质变化,https://github.com/gprMax/gprMax,GPR-SLICE 建模,仓库,GPL 系列,https://github.com/gprMax/gprMax/blob/master/LICENSE,,,,,2026-12-18
-pyGIMLi,无人机巡检与无损检测,软件与库,Python,联合分析电阻率与地球物理剖面，评估地下空洞解释的非唯一性,https://github.com/gimli-org/pyGIMLi,,仓库,Apache 系列,https://github.com/gimli-org/pyGIMLi/blob/main/LICENSE.md,,,,,2026-12-18
-加铺层桥面板无损检测,无人机巡检与无损检测,在线资源,网页资料,比较有加铺层的混凝土桥面板在实验室与现场条件下的检测方法适用性,https://rosap.ntl.bts.gov/view/dot/54794,,页面,访问条款,,,,FHWA-HRT-21-023,,2026-12-18
-无损检测与桥面板性能,无人机巡检与无损检测,在线资源,网页资料,用加速试验中的多期检测结果考察病害指标与桥面板性能变化的对应关系,https://rosap.ntl.bts.gov/view/dot/79833,,页面,访问条款,,,,FHWA-HRT-25-029，试件研究须与实桥验证区分,,2026-12-18
-桥面养护与检测方法选择,无人机巡检与无损检测,在线资源,网页资料,按桥面、铺装和劣化类型选择无损检测技术，梳理检测结果对养护判断的支持程度,https://rosap.ntl.bts.gov/view/dot/79051,,页面,访问条款,,,,FHWA-HRT-25-009,,2026-12-18
-SDNET2021,无人机巡检与无损检测,数据与算例,数据与算例,五座在役桥面板的红外、探地雷达与冲击回波标注，用于跨桥脱层识别和多模态对照,https://commons.und.edu/data/19/,,页面,访问条款,,,,保留桥号、空间分区与真值地图，避免同一位置的不同模态落入训练和测试两侧,,2026-12-18
-CHARISMA,无人机巡检与无损检测,示例与原型,Python,查找桥面冲击回波、超声等无损检测示例，评估多源传感结果与基础设施模型的关联,https://github.com/TFHRCFASTNDElab/CHARISMA,,仓库,CC0-1.0,https://github.com/TFHRCFASTNDElab/CHARISMA/blob/main/LICENSE,,,各研究子项目的数据、脚本和依赖需分别核对,,2026-12-18
-冲击回波预处理数据,无人机巡检与无损检测,数据与算例,数据与算例,比较 CCNY 未标注信号与 SDNET2021 预处理样本，检查裁剪和上采样对频谱的影响,https://github.com/ehoxha91/impact_echo_datasets,,仓库,待核,,,,CCNY 子集不带真值。不要把处理后的 SDNET2021 和原始样本当作独立外部验证集,,2026-12-18
-COLMAP,摄影测量与点云,软件与库,命令行 · 图形界面,重建多视图相机位姿与稠密点云，留独立控制点验收,https://github.com/colmap/colmap,Metashape,仓库,BSD 系列,https://github.com/colmap/colmap/blob/main/LICENSE,,,,,2026-12-18
-PyCOLMAP,摄影测量与点云,软件与库,Python,批量读取重建模型并统计重投影残差和观测轨迹,https://colmap.github.io/pycolmap/,,页面,待核,,,,,,2026-12-18
-GLOMAP,摄影测量与点云,软件与库,命令行,复现全局运动恢复试验，对照 COLMAP 的全局重建流程,https://github.com/colmap/glomap,,仓库,见原文,https://github.com/colmap/glomap/blob/main/LICENSE,,,独立仓库已归档，现行功能请看 COLMAP。,已归档,2026-12-18
-AliceVision,摄影测量与点云,软件与库,命令行,调度相机求解、深度图和网格重建各阶段,https://github.com/alicevision/AliceVision,,仓库,MPL 系列,https://github.com/alicevision/AliceVision/blob/develop/COPYING.md,,,,,2026-12-18
-Meshroom,摄影测量与点云,软件与库,图形界面 · 命令行,图形化组织多视重建管线，固定每个节点的参数,https://github.com/alicevision/Meshroom,Metashape,仓库,MPL 系列,https://github.com/alicevision/Meshroom/blob/develop/COPYING.md,,,,,2026-12-18
-OpenMVG,摄影测量与点云,软件与库,命令行,实验特征匹配、几何验证和稀疏重建策略,https://github.com/openMVG/openMVG,,仓库,MPL 系列,https://github.com/openMVG/openMVG/blob/develop/LICENSE,,,,,2026-12-18
-OpenMVS,摄影测量与点云,软件与库,命令行,在已知相机位姿上稠密化点云，生成网格和纹理,https://github.com/cdcseacave/openMVS,,仓库,AGPL 系列,https://github.com/cdcseacave/openMVS/blob/develop/LICENSE,,,,,2026-12-18
-OpenDroneMap,摄影测量与点云,软件与库,命令行,生成航测正射影像、地表模型与点云，检查航线覆盖,https://github.com/OpenDroneMap/ODM,Pix4D,仓库,AGPL 系列,https://github.com/OpenDroneMap/ODM/blob/master/LICENSE,,,,,2026-12-18
-WebODM,摄影测量与点云,软件与库,服务 / API · 图形界面,用网页管理航测批次、控制点和结果产品,https://github.com/WebODM/WebODM,Pix4D,仓库,AGPL 系列,https://github.com/WebODM/WebODM/blob/master/LICENSE.md,,,,,2026-12-18
-MicMac,摄影测量与点云,软件与库,命令行,进行摄影测量空三和稠密匹配，复核像控点与坐标系,https://github.com/micmacIGN/micmac,,仓库,CeCILL 系列,https://github.com/micmacIGN/micmac/blob/master/LICENSE.md,,,,,2026-12-18
-Open3D,摄影测量与点云,软件与库,Python,多期扫描去噪与 ICP 配准，留稳定构件量化对齐误差,https://github.com/isl-org/Open3D,Geomagic,仓库,MIT,https://github.com/isl-org/Open3D/blob/main/LICENSE,open3d,https://pypi.org/project/open3d/,,,2026-12-18
-PDAL,摄影测量与点云,软件与库,命令行,按区域裁切、筛选和转换大规模 LAS 或 LAZ 点云,https://github.com/PDAL/PDAL,,仓库,见原文,https://github.com/PDAL/PDAL/blob/master/LICENSE.txt,,,,,2026-12-18
-laspy,摄影测量与点云,软件与库,Python,按块读取激光点属性与坐标尺度，保留点分类码,https://github.com/laspy/laspy,,仓库,见原文,https://github.com/laspy/laspy/blob/master/LICENSE.txt,,,,,2026-12-18
-PCL,摄影测量与点云,软件与库,开发库,开发实时点云滤波、几何分割与特征匹配,https://github.com/PointCloudLibrary/pcl,,仓库,BSD 系列,https://github.com/PointCloudLibrary/pcl/blob/master/LICENSE.txt,,,,,2026-12-18
-CloudCompare,摄影测量与点云,软件与库,图形界面 · 命令行,开展断面提取与多期点云距离对比，报告配准不确定性,https://github.com/CloudCompare/CloudCompare,Geomagic,仓库,待核,,,,,,2026-12-18
-PyntCloud,摄影测量与点云,软件与库,Python,将小型点云按属性表分组，计算邻域与体素特征,https://github.com/daavoo/pyntcloud,,仓库,MIT,https://github.com/daavoo/pyntcloud/blob/main/LICENSE.md,,,,,2026-12-18
-build123d,参数化 CAD 与工程制图,软件与库,Python,用 Python 生成支座和压电梁参数族，批量导出 STEP,https://github.com/build123d/build123d,SolidWorks,仓库,Apache 系列,https://github.com/build123d/build123d/blob/main/LICENSE,build123d,https://pypi.org/project/build123d/,,,2026-12-18
-CadQuery,参数化 CAD 与工程制图,软件与库,Python,参数化设计支架、螺孔和装配体，检查尺寸约束,https://github.com/CadQuery/cadquery,SolidWorks,仓库,Apache 系列,https://github.com/CadQuery/cadquery/blob/master/LICENSE,cadquery,https://pypi.org/project/cadquery/,,,2026-12-18
-FreeCAD,参数化 CAD 与工程制图,软件与库,Python · 图形界面,组织装配、工程图和 BIM 构件，以宏复用建模步骤,https://github.com/FreeCAD/FreeCAD,Inventor / SolidWorks / Revit,仓库,LGPL 系列,https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE,,,,,2026-12-18
-pythonOCC,参数化 CAD 与工程制图,软件与库,Python,直接访问 Open CASCADE 实体拓扑，检查曲面和边界,https://github.com/tpaviot/pythonocc-core,,仓库,LGPL 系列,https://github.com/tpaviot/pythonocc-core/blob/master/LICENSE,,,,,2026-12-18
-OpenSCAD,参数化 CAD 与工程制图,软件与库,命令行 · 图形界面,用可版本管理的脚本生成传感器外壳和安装夹具,https://github.com/openscad/openscad,,仓库,GPL 系列,https://github.com/openscad/openscad/blob/master/COPYING,,,,,2026-12-18
-SALOME GEOM,参数化 CAD 与工程制图,软件与库,Python · 图形界面,在 SALOME 平台为实体分区、创建边界组并衔接有限元前处理,https://github.com/SalomePlatform/geom,SpaceClaim,仓库,LGPL 系列,https://github.com/SalomePlatform/geom/blob/master/COPYING,,,,,2026-12-18
-COMPAS,参数化 CAD 与工程制图,软件与库,Python,以网络和网格组织参数化桥梁几何与结构数据,https://github.com/compas-dev/compas,,仓库,MIT,https://github.com/compas-dev/compas/blob/main/LICENSE,,,,,2026-12-18
-compas_fea,参数化 CAD 与工程制图,软件与库,Python,在 COMPAS 模型与多种求解器之间映射结构对象,https://github.com/compas-dev/compas_fea,,仓库,MIT,https://github.com/compas-dev/compas_fea/blob/main/LICENSE,,,已归档，锁定依赖后复现。,已归档,2026-12-18
-ezdxf,参数化 CAD 与工程制图,软件与库,Python,从 DXF 图层读取轴线、编号与尺寸，校对竣工图信息,https://github.com/mozman/ezdxf,AutoCAD 批处理,仓库,MIT,https://github.com/mozman/ezdxf/blob/master/LICENSE,ezdxf,https://pypi.org/project/ezdxf/,,,2026-12-18
-LibreCAD,参数化 CAD 与工程制图,软件与库,图形界面,编辑二维构造图和专利附图，逐层检查线型与比例,https://github.com/LibreCAD/LibreCAD,AutoCAD 二维,仓库,GPL 系列,https://github.com/LibreCAD/LibreCAD/blob/master/LICENSE,,,,,2026-12-18
-Blender,参数化 CAD 与工程制图,软件与库,Python · 图形界面 · 命令行,用 bpy 生成桥梁构件分解图和工况动画，标明模拟结果,https://github.com/blender/blender,3ds Max,仓库,GPL 系列,https://github.com/blender/blender/blob/main/COPYING,,,,,2026-12-18
-build123d-mcp,参数化 CAD 与工程制图,技能与连接器,Skills / MCP,让编程助手调用参数化建模工具，先核对导出路径与几何尺寸,https://github.com/pzfreo/build123d-mcp,,仓库,Apache 系列,https://github.com/pzfreo/build123d-mcp/blob/main/LICENSE,,,,,2026-12-18
-FreeCAD MCP,参数化 CAD 与工程制图,技能与连接器,Skills / MCP,在隔离副本上试用对话式建模，限制脚本执行权限,https://github.com/neka-nat/freecad-mcp,,仓库,MIT,https://github.com/neka-nat/freecad-mcp/blob/main/LICENSE,,,,,2026-12-18
-SfePy 压电示例,压电俘能与低功耗硬件,示例与原型,Python,从动态机电耦合方程出发，对照短路和开路电极边界,https://sfepy.org/doc/examples/multi_physics-piezo_elastodynamic.html,,页面,示例条款,,,,,,2026-12-18
-KiCad,压电俘能与低功耗硬件,软件与库,命令行 · 图形界面,绘制整流、储能和采集节点 PCB，做电气与布线规则检查,https://gitlab.com/kicad/code/kicad,Altium Designer,页面,待核,,,,,,2026-12-18
-ngspice,压电俘能与低功耗硬件,软件与库,命令行,模拟压电等效源带整流和储能负载时的瞬态能量收支,https://ngspice.sourceforge.io/,PSpice,页面,待核,,,,,,2026-12-18
-PySpice,压电俘能与低功耗硬件,软件与库,Python,批量改变等效电容、负载和激励频率，对比输出功率曲线,https://github.com/PySpice-org/PySpice,,仓库,GPL 系列,https://github.com/PySpice-org/PySpice/blob/master/LICENSE.txt,PySpice,https://pypi.org/project/pyspice/,,,2026-12-18
-Qucs-S,压电俘能与低功耗硬件,软件与库,图形界面,图形化搭建电路并调用 SPICE 后端，核对启动瞬态,https://github.com/ra3xdh/qucs_s,Multisim,仓库,LGPL 系列,https://github.com/ra3xdh/qucs_s/blob/current/COPYING,,,,,2026-12-18
-Xyce,压电俘能与低功耗硬件,软件与库,命令行,并行求解电路参数扫描，比较不同整流拓扑,https://github.com/Xyce/Xyce,,仓库,GPL 系列,https://github.com/Xyce/Xyce/blob/master/COPYING,,,,,2026-12-18
-PyBaMM,压电俘能与低功耗硬件,软件与库,Python,用电池模型追踪循环工况下的电压和荷电状态，需实测标定,https://github.com/pybamm-team/PyBaMM,,仓库,见原文,https://github.com/pybamm-team/PyBaMM/blob/main/LICENSE.txt,,,,,2026-12-18
-Zephyr,压电俘能与低功耗硬件,软件与库,命令行,构建低功耗传感节点固件，明确睡眠与唤醒阶段,https://github.com/zephyrproject-rtos/zephyr,,仓库,Apache 系列,https://github.com/zephyrproject-rtos/zephyr/blob/main/LICENSE,,,,,2026-12-18
-PlatformIO Core,压电俘能与低功耗硬件,软件与库,命令行,固定嵌入式编译配置，批量构建不同节点固件,https://github.com/platformio/platformio-core,,仓库,Apache 系列,https://github.com/platformio/platformio-core/blob/develop/LICENSE,,,,,2026-12-18
-sigrok,压电俘能与低功耗硬件,软件与库,命令行 · 图形界面,对兼容设备采集数字时序并解码通信协议,https://sigrok.org/,,页面,待核,,,,,,2026-12-18
-pySerial,压电俘能与低功耗硬件,软件与库,Python,记录串口数据和接收时刻，区分采样时钟与到达时刻,https://github.com/pyserial/pyserial,,仓库,见原文,https://github.com/pyserial/pyserial/blob/master/LICENSE.txt,pyserial,https://pypi.org/project/pyserial/,,,2026-12-18
-PyVISA,压电俘能与低功耗硬件,软件与库,Python,自动采集示波器与台式仪表读数，核对仪器和后端支持,https://github.com/pyvisa/pyvisa,,仓库,MIT,https://github.com/pyvisa/pyvisa/blob/main/LICENSE,PyVISA,https://pypi.org/project/pyvisa/,,,2026-12-18
-IfcOpenShell,BIM 与数字孪生,软件与库,Python,读取桥梁 IFC 构件、几何和属性，建立构件与传感器关联,https://github.com/IfcOpenShell/IfcOpenShell,,仓库,GPL 系列,https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/COPYING,,,,,2026-12-18
-IfcConvert,BIM 与数字孪生,软件与库,命令行,将 IFC 批量转换到轻量几何格式，核对单位和坐标,https://docs.ifcopenshell.org/ifcconvert.html,,页面,待核,,,,,,2026-12-18
-IfcTester,BIM 与数字孪生,软件与库,Python · 命令行,用 IDS 核查构件编码、必填属性和交付要求,https://docs.ifcopenshell.org/ifctester.html,,页面,待核,,,,,,2026-12-18
-IfcCSV,BIM 与数字孪生,软件与库,Python · 命令行,导出 IFC 属性表，在副本上测试批量回填,https://docs.ifcopenshell.org/ifccsv.html,,页面,待核,,,,,,2026-12-18
-IfcClash,BIM 与数字孪生,软件与库,Python · 命令行,对指定构件组做碰撞检查，复核容差和净空,https://docs.ifcopenshell.org/ifcclash.html,,页面,待核,,,,,,2026-12-18
-Bonsai,BIM 与数字孪生,软件与库,图形界面,在 Blender 中编辑原生 IFC，检查构件层级与属性,https://bonsaibim.org/,Revit,页面,待核,,,,,,2026-12-18
-Speckle,BIM 与数字孪生,软件与库,服务 / API,组织跨应用模型交换和版本协作，保留对象映射,https://github.com/specklesystems/speckle-server,,仓库,Apache 系列,https://github.com/specklesystems/speckle-server/blob/main/LICENSE,,,,,2026-12-18
-web-ifc,BIM 与数字孪生,软件与库,开发库,在浏览器中读取 IFC 几何与属性,https://github.com/ThatOpen/engine_web-ifc,,仓库,MPL 系列,https://github.com/ThatOpen/engine_web-ifc/blob/main/LICENSE.md,,,,,2026-12-18
-That Open Components,BIM 与数字孪生,软件与库,开发库,组合构件选择、剖切和属性查询等 BIM 浏览功能,https://github.com/ThatOpen/engine_components,,仓库,见原文,https://github.com/ThatOpen/engine_components/blob/main/LICENSE.md,,,,,2026-12-18
-xeokit SDK,BIM 与数字孪生,软件与库,开发库,构建网页轻量化 BIM 模型浏览与批注，交付前核对授权,https://github.com/xeokit/xeokit-sdk,,仓库,AGPL 系列,https://github.com/xeokit/xeokit-sdk/blob/master/LICENSE,,,,,2026-12-18
-BIMserver,BIM 与数字孪生,软件与库,服务 / API,管理 IFC 模型版本和服务端查询,https://github.com/opensourceBIM/BIMserver,,仓库,AGPL 系列,https://github.com/opensourceBIM/BIMserver/blob/master/LICENSE,,,,,2026-12-18
-Eclipse Ditto,BIM 与数字孪生,软件与库,服务 / API,用数字孪生状态映射设备属性、最新值和控制接口,https://github.com/eclipse-ditto/ditto,Azure Digital Twins,仓库,EPL 系列,https://github.com/eclipse-ditto/ditto/blob/main/LICENSE,,,,,2026-12-18
-Eclipse Hono,BIM 与数字孪生,软件与库,服务 / API,通过协议适配接入设备并向后端传递遥测,https://github.com/eclipse-hono/hono,,仓库,EPL 系列,https://github.com/eclipse-hono/hono/blob/master/LICENSE,,,,,2026-12-18
-OpenTwins,BIM 与数字孪生,软件与库,服务 / API,参考设备孪生与仿真服务的集成结构，核对所依赖组件版本,https://github.com/ertis-research/opentwins,,仓库,Apache 系列,https://github.com/ertis-research/opentwins/blob/main/LICENSE,,,,,2026-12-18
-iTwin.js,BIM 与数字孪生,软件与库,开发库,开发工程模型查看与交互，区分 SDK 代码和云服务条款,https://github.com/iTwin/itwinjs-core,,仓库,MIT,https://github.com/iTwin/itwinjs-core/blob/master/LICENSE.md,,,,,2026-12-18
-Orion-LD,BIM 与数字孪生,软件与库,服务 / API,用 NGSI-LD 管理桥梁、道路、传感器和事件的上下文关系,https://github.com/FIWARE/context.Orion-LD,,仓库,AGPL 系列,https://github.com/FIWARE/context.Orion-LD/blob/develop/LICENSE,,,,,2026-12-18
-Three.js,BIM 与数字孪生,软件与库,开发库,开发浏览器三维构件交互与传感器状态叠加,https://github.com/mrdoob/three.js,,仓库,MIT,https://github.com/mrdoob/three.js/blob/dev/LICENSE,,,,,2026-12-18
-Potree,BIM 与数字孪生,软件与库,开发库,分层加载大规模实景点云，支持现场断面与距离查看,https://github.com/potree/potree,,仓库,见原文,https://github.com/potree/potree/blob/develop/LICENSE,,,,,2026-12-18
-OpenUSD,BIM 与数字孪生,软件与库,Python · 开发库,以分层场景组合桥体、设备和事件动画，保留坐标变换,https://github.com/PixarAnimationStudios/OpenUSD,,仓库,Apache 系列,https://github.com/PixarAnimationStudios/OpenUSD/blob/dev/LICENSE.txt,,,,,2026-12-18
-OpenQuake,地震、岩土与区域韧性,软件与库,Python · 命令行,构造区域地震危险性与风险分析，明确暴露和易损性模型,https://github.com/gem/oq-engine,,仓库,AGPL 系列,https://github.com/gem/oq-engine/blob/master/LICENSE,,,,,2026-12-18
-eqsig,地震、岩土与区域韧性,软件与库,Python,从强震动记录计算反应谱、强度指标与持续时间,https://github.com/eng-tools/eqsig,,仓库,MIT,https://github.com/eng-tools/eqsig/blob/master/LICENSE,,,,,2026-12-18
-gmprocess,地震、岩土与区域韧性,软件与库,Python · 命令行,整理强震记录并跟踪处理步骤，旧 GitHub 仓库已转移，现指向发行包,https://pypi.org/project/gmprocess/,,页面,待核,,gmprocess,https://pypi.org/project/gmprocess/,,,2026-12-18
-Pyrocko,地震、岩土与区域韧性,软件与库,Python,浏览和处理地震波形，关联台站、事件与时间窗,https://github.com/pyrocko/pyrocko,,仓库,GPL 系列,https://github.com/pyrocko/pyrocko/blob/master/LICENSE.md,,,,,2026-12-18
-SeisBench,地震、岩土与区域韧性,软件与库,Python,比较地震波到时拾取模型，复核台站和噪声域差异,https://github.com/seisbench/seisbench,,仓库,GPL 系列,https://github.com/seisbench/seisbench/blob/main/LICENSE,,,,,2026-12-18
-PySeismoSoil,地震、岩土与区域韧性,软件与库,Python,模拟一维场地反应，比较基岩输入与地表响应,https://github.com/Caltech-geoquake/PySeismoSoil,,仓库,BSD 系列,https://github.com/Caltech-geoquake/PySeismoSoil/blob/main/LICENSE,,,,,2026-12-18
-liquepy,地震、岩土与区域韧性,软件与库,Python,整理 CPT 和地震动信息，研究液化评价参数的敏感性,https://github.com/eng-tools/liquepy,,仓库,MIT,https://github.com/eng-tools/liquepy/blob/master/LICENSE,,,,,2026-12-18
-geotecha,地震、岩土与区域韧性,软件与库,Python,复核土层固结及排水边界，评估沉降时程,https://github.com/rtrwalker/geotecha,,仓库,GPL 系列,https://github.com/rtrwalker/geotecha/blob/master/LICENSE.txt,,,,,2026-12-18
-Pelicun,地震、岩土与区域韧性,软件与库,Python,把工程需求参数映射到损伤与后果，分开记录自定义桥梁易损性,https://github.com/NHERI-SimCenter/pelicun,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/pelicun/blob/master/LICENSE,,,,,2026-12-18
-BRAILS,地震、岩土与区域韧性,软件与库,Python,从公开数据组织区域资产清单，核查建筑模型与桥梁的差异,https://github.com/NHERI-SimCenter/BRAILS,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/BRAILS/blob/master/LICENSE,,,,,2026-12-18
-EE-UQ,地震、岩土与区域韧性,软件与库,图形界面,试验地震输入和结构参数不确定性，组织批次响应,https://github.com/NHERI-SimCenter/EE-UQ,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/EE-UQ/blob/master/LICENSE,,,,,2026-12-18
-R2D,地震、岩土与区域韧性,软件与库,图形界面,组织区域灾害情景、资产响应与损失空间分布,https://github.com/NHERI-SimCenter/R2DTool,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/R2DTool/blob/master/LICENSE,,,,,2026-12-18
-quoFEM,地震、岩土与区域韧性,软件与库,图形界面,为已有有限元程序配置参数校准、可靠度和不确定性分析,https://github.com/NHERI-SimCenter/quoFEM,,仓库,见原文,https://github.com/NHERI-SimCenter/quoFEM/blob/master/LICENSE,,,,,2026-12-18
-pyIncore,地震、岩土与区域韧性,软件与库,Python · 服务 / API,研究多基础设施损伤与恢复，使用平台数据前核对授权,https://github.com/IN-CORE/pyincore,,仓库,MPL 系列,https://github.com/IN-CORE/pyincore/blob/develop/LICENSE,,,,,2026-12-18
-CLIMADA,地震、岩土与区域韧性,软件与库,Python,组合气象灾害、暴露和影响函数，比较适应措施,https://github.com/CLIMADA-project/climada_python,,仓库,GPL 系列,https://github.com/CLIMADA-project/climada_python/blob/main/LICENSE,,,,,2026-12-18
-WNTR,供排水与内涝,软件与库,Python,生成供水管网破损与供水不足情景，比较节点服务恢复,https://github.com/USEPA/WNTR,,仓库,BSD 系列,https://github.com/USEPA/WNTR/blob/main/LICENSE.md,wntr,https://pypi.org/project/wntr/,水力情景无法单独预测路面塌陷。,,2026-12-18
-EPANET,供排水与内涝,软件与库,命令行 · 开发库,计算有压供水管网压力、流量与水质演化,https://github.com/OpenWaterAnalytics/EPANET,WaterGEMS,仓库,MIT,https://github.com/OpenWaterAnalytics/EPANET/blob/dev/LICENSE,,,有压供水，勿直接套作重力排水。,,2026-12-18
-EPyT,供排水与内涝,软件与库,Python,在 Python 中批量操作 EPANET 输入和输出,https://github.com/OpenWaterAnalytics/EPyT,,仓库,EUPL,https://github.com/OpenWaterAnalytics/EPyT/blob/dev/LICENSE.md,,,,,2026-12-18
-SWMM,供排水与内涝,软件与库,命令行 · 开发库,建立子汇水区、雨水管渠和节点模型，核算超载与溢流,https://github.com/USEPA/Stormwater-Management-Model,InfoWorks ICM 管网,仓库,待核,,,,,,2026-12-18
-PySWMM,供排水与内涝,软件与库,Python,按时间步采集管段流量与节点水位，比较泵闸调度情景,https://github.com/pyswmm/pyswmm,,仓库,见原文,https://github.com/pyswmm/pyswmm/blob/main/LICENSE.txt,pyswmm,https://pypi.org/project/pyswmm/,,,2026-12-18
-swmmio,供排水与内涝,软件与库,Python,检查 SWMM 输入文件、制图并比较管网方案,https://github.com/pyswmm/swmmio,,仓库,MIT,https://github.com/pyswmm/swmmio/blob/master/LICENSE,,,,,2026-12-18
-swmm-api,供排水与内涝,软件与库,Python,读写 SWMM 的 INP、报告和二进制结果文件,https://pypi.org/project/swmm-api/,,页面,待核,,swmm-api,https://pypi.org/project/swmm-api/,,,2026-12-18
-SWMManywhere,供排水与内涝,软件与库,Python,在资料不足时试建合成排水网络，单独标记推断参数,https://github.com/ImperialCollegeLondon/SWMManywhere,,仓库,BSD 系列,https://github.com/ImperialCollegeLondon/SWMManywhere/blob/main/LICENSE,,,,,2026-12-18
-pandapipes,供排水与内涝,软件与库,Python,模拟燃气和热力等管网稳态工况，核对介质模型,https://github.com/e2nIEE/pandapipes,,仓库,见原文,https://github.com/e2nIEE/pandapipes/blob/develop/LICENSE,,,,,2026-12-18
-pandapower,供排水与内涝,软件与库,Python,计算供电拓扑与潮流，联动研究泵站失电情景,https://github.com/e2nIEE/pandapower,,仓库,BSD 系列,https://github.com/e2nIEE/pandapower/blob/develop/LICENSE,,,,,2026-12-18
-HydroMT,供排水与内涝,软件与库,Python · 命令行,将高程、河网、降雨等整理到水文计算网格,https://github.com/Deltares/hydromt,,仓库,MIT,https://github.com/Deltares/hydromt/blob/main/LICENSE,,,,,2026-12-18
-SFINCS,供排水与内涝,软件与库,命令行,模拟地表洪水淹没范围，核查高程基准与边界水位,https://github.com/Deltares/SFINCS,MIKE 21,仓库,GPL 系列,https://github.com/Deltares/SFINCS/blob/main/LICENSE,,,,,2026-12-18
-ANUGA,供排水与内涝,软件与库,Python,用浅水模型研究漫流路径和局地淹没深度,https://github.com/anuga-community/anuga_core,,仓库,Apache 系列,https://github.com/anuga-community/anuga_core/blob/main/LICENSE.txt,,,,,2026-12-18
-TELEMAC-MASCARET,供排水与内涝,软件与库,命令行,研究桥位河段二维或三维水流与输沙，校核糙率和断面,https://www.opentelemac.org/,,页面,待核,,,,,,2026-12-18
-xarray,供排水与内涝,软件与库,Python,按时间与网格坐标管理降雨、水深、温度等多维数据,https://github.com/pydata/xarray,,仓库,Apache 系列,https://github.com/pydata/xarray/blob/main/LICENSE,,,,,2026-12-18
-pysheds,供排水与内涝,软件与库,Python,从高程栅格提取汇流方向与集水区，核查涵洞和人工排水,https://github.com/pysheds/pysheds,,仓库,GPL 系列,https://github.com/pysheds/pysheds/blob/master/LICENSE,,,,,2026-12-18
-WhiteboxTools,供排水与内涝,软件与库,命令行,处理激光高程和地形水文指标，复核洼地填平的影响,https://github.com/jblindsay/whitebox-tools,,仓库,MIT,https://github.com/jblindsay/whitebox-tools/blob/master/LICENSE.txt,,,,,2026-12-18
-FDS,隧道火灾与疏散,软件与库,命令行,组织隧道热释放率和通风工况，检查网格与测点定义,https://github.com/firemodels/fds,PyroSim 求解环节,仓库,NIST 声明,https://github.com/firemodels/fds/blob/master/LICENSE.md,,,,,2026-12-18
-Smokeview,隧道火灾与疏散,软件与库,图形界面,读取 FDS 切片、等值面和烟气动画，核对物理量和色标,https://github.com/firemodels/smv,,仓库,NIST 声明,https://github.com/firemodels/smv/blob/master/LICENSE.md,,,,,2026-12-18
-FDSReader,隧道火灾与疏散,软件与库,Python,从 FDS 输出抽取温度、能见度与探头时程，先查版本兼容,https://github.com/FireDynamics/fdsreader,,仓库,GPL 系列,https://github.com/FireDynamics/fdsreader/blob/master/LICENSE,fdsreader,https://pypi.org/project/fdsreader/,,,2026-12-18
-CFAST,隧道火灾与疏散,软件与库,命令行,以分区火灾模型筛选隔室工况，评估长隧道应用边界,https://github.com/firemodels/cfast,,仓库,NIST 声明,https://github.com/firemodels/cfast/blob/master/LICENSE.md,,,,,2026-12-18
-JuPedSim,隧道火灾与疏散,软件与库,Python,仿真人员轨迹和出口通行，比较瓶颈与可用路径,https://github.com/PedestrianDynamics/jupedsim,Pathfinder 行人运动,仓库,LGPL 系列,https://github.com/PedestrianDynamics/jupedsim/blob/master/LICENSE,,,,,2026-12-18
-PedPy,隧道火灾与疏散,软件与库,Python,按统一测量区从轨迹计算人群速度、密度和流率,https://github.com/PedestrianDynamics/PedPy,,仓库,MIT,https://github.com/PedestrianDynamics/PedPy/blob/main/LICENSE,,,,,2026-12-18
-pyFDS-Evac,隧道火灾与疏散,示例与原型,Python,评估疏散计算与验证算例，核对人员轨迹和出口时间定义,https://github.com/PedestrianDynamics/pyFDS-Evac,,仓库,MIT,https://github.com/PedestrianDynamics/pyFDS-Evac/blob/main/LICENSE,,,,,2026-12-18
-QGIS,空间分析与遥感,软件与库,Python · 图形界面,叠加井点、管线、桥梁和事件，使用 PyQGIS 批量制图,https://github.com/qgis/QGIS,ArcGIS,仓库,LGPL 系列,https://github.com/qgis/QGIS/blob/master/COPYING,,,,,2026-12-18
-GDAL,空间分析与遥感,软件与库,命令行 · Python,转换栅格和矢量格式，统一裁切范围与空间参考,https://github.com/OSGeo/gdal,ArcGIS 批处理,仓库,见原文,https://gdal.org/en/stable/license.html,,,,,2026-12-18
-GeoPandas,空间分析与遥感,软件与库,Python,将桥梁、监测点与事件做空间连接，统计影响范围,https://github.com/geopandas/geopandas,,仓库,见原文,https://github.com/geopandas/geopandas/blob/main/LICENSE.txt,geopandas,https://pypi.org/project/geopandas/,,,2026-12-18
-Shapely,空间分析与遥感,软件与库,Python,检查管线相交、自交、邻近关系与二维几何合法性,https://github.com/shapely/shapely,,仓库,BSD 系列,https://github.com/shapely/shapely/blob/main/LICENSE.txt,,,,,2026-12-18
-Fiona,空间分析与遥感,软件与库,Python,按要素读写矢量文件，保留字段编码和坐标参考,https://github.com/Toblerity/Fiona,,仓库,见原文,https://github.com/Toblerity/Fiona/blob/main/LICENSE.txt,,,,,2026-12-18
-pyproj,空间分析与遥感,软件与库,Python,显式转换坐标轴顺序和参考系，保留原坐标,https://github.com/pyproj4/pyproj,,仓库,见原文,https://github.com/pyproj4/pyproj/blob/main/LICENSE,pyproj,https://pypi.org/project/pyproj/,,,2026-12-18
-Rasterio,空间分析与遥感,软件与库,Python,按窗口抽取地面高程和淹没深度，识别无效值,https://github.com/rasterio/rasterio,,仓库,见原文,https://github.com/rasterio/rasterio/blob/main/LICENSE.txt,,,,,2026-12-18
-PostGIS,空间分析与遥感,软件与库,服务 / API,为空间资产建立索引，查询事件周边的桥梁、管线和道路,https://github.com/postgis/postgis,,仓库,LGPL 系列,https://github.com/postgis/postgis/blob/master/COPYING,,,,,2026-12-18
-GRASS GIS,空间分析与遥感,软件与库,命令行 · Python · 图形界面,开展栅格地形、水文和视域批处理,https://github.com/OSGeo/grass,ArcGIS Spatial Analyst,仓库,GPL 系列,https://github.com/OSGeo/grass/blob/main/COPYING,,,,,2026-12-18
-CesiumJS,空间分析与遥感,软件与库,开发库,在三维地球上组织桥梁、地形、灾害和时间变化图层,https://github.com/CesiumGS/cesium,,仓库,Apache 系列,https://github.com/CesiumGS/cesium/blob/main/LICENSE.md,,,,,2026-12-18
-MapLibre GL JS,空间分析与遥感,软件与库,开发库,用矢量瓦片显示设施状态、道路事件和分区统计,https://github.com/maplibre/maplibre-gl-js,,仓库,见原文,https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt,,,,,2026-12-18
-iTowns,空间分析与遥感,软件与库,开发库,展示多源地理数据、三维城市模型和地形,https://github.com/iTowns/itowns,,仓库,CeCILL 系列,https://github.com/iTowns/itowns/blob/master/LICENSE.md,,,,,2026-12-18
-MintPy,空间分析与遥感,软件与库,Python,处理 InSAR 时间序列，区分视线向位移与竖向沉降,https://github.com/insarlab/MintPy,,仓库,GPL 系列,https://github.com/insarlab/MintPy/blob/main/LICENSE,,,,,2026-12-18
-ISCE2,空间分析与遥感,软件与库,Python · 命令行,处理雷达干涉影像，核对轨道、地形和相干性,https://github.com/isce-framework/isce2,,仓库,Apache 系列,https://github.com/isce-framework/isce2/blob/main/LICENSE,,,,,2026-12-18
-GeoServer,空间分析与遥感,软件与库,服务 / API,发布 WMS 与 WFS 图层，为内网地图提供统一入口,https://github.com/geoserver/geoserver,,仓库,GPL 系列,https://github.com/geoserver/geoserver/blob/main/LICENSE.md,,,,,2026-12-18
-SUMO,交通荷载与应急调度,软件与库,命令行 · Python,仿真交通流与过桥车队，提取车速、间距和到达时刻,https://github.com/eclipse-sumo/sumo,VISSIM,仓库,EPL 系列,https://github.com/eclipse-sumo/sumo/blob/main/LICENSE,,,,,2026-12-18
-MATSim,交通荷载与应急调度,软件与库,开发库,评估网络中断后出行选择与区域交通需求重分配,https://github.com/matsim-org/matsim-libs,,仓库,待核,,,,,,2026-12-18
-NetworkX,交通荷载与应急调度,软件与库,Python,计算桥梁中断对路网连通和绕行距离的影响,https://github.com/networkx/networkx,,仓库,BSD 系列,https://github.com/networkx/networkx/blob/main/LICENSE.txt,networkx,https://pypi.org/project/networkx/,,,2026-12-18
-OSMnx,交通荷载与应急调度,软件与库,Python,构建道路有向图，检查桥隧分层、单向和道路等级,https://github.com/gboeing/osmnx,,仓库,MIT,https://github.com/gboeing/osmnx/blob/main/LICENSE.txt,,,,,2026-12-18
-OSRM,交通荷载与应急调度,软件与库,命令行 · 服务 / API,在本地计算路径和时间矩阵，比较抢修队到场时间,https://github.com/Project-OSRM/osrm-backend,,仓库,见原文,https://github.com/Project-OSRM/osrm-backend/blob/master/LICENSE.TXT,,,,,2026-12-18
-Valhalla,交通荷载与应急调度,软件与库,命令行 · 服务 / API,构建多模式路线与可达圈，比较断路前后的服务范围,https://github.com/valhalla/valhalla,,仓库,MIT,https://github.com/valhalla/valhalla/blob/master/COPYING,,,,,2026-12-18
-OR-Tools,交通荷载与应急调度,软件与库,Python,为抢修车辆和巡检任务建立容量、时窗与路径约束,https://github.com/google/or-tools,CPLEX 部分优化,仓库,Apache 系列,https://github.com/google/or-tools/blob/main/LICENSE,,,,,2026-12-18
-SimPy,交通荷载与应急调度,软件与库,Python,模拟抢修排队、备件到货与作业资源占用过程,https://simpy.readthedocs.io/,,页面,待核,,,,,,2026-12-18
-TrackEval,交通荷载与应急调度,软件与库,Python,量化车辆追踪漏检和身份切换，为车流统计验收,https://github.com/JonathonLuiten/TrackEval,,仓库,MIT,https://github.com/JonathonLuiten/TrackEval/blob/master/LICENSE,,,,,2026-12-18
-Mosquitto,物联网、告警与设备管理,软件与库,服务 / API · 命令行,搭建本地 MQTT 消息代理，按站点规划主题和访问边界,https://github.com/eclipse-mosquitto/mosquitto,,仓库,EPL 系列,https://github.com/eclipse-mosquitto/mosquitto/blob/master/LICENSE.txt,,,,,2026-12-18
-Paho MQTT,物联网、告警与设备管理,软件与库,Python,接收传感器消息，记录设备序号、重传与到达时间,https://github.com/eclipse-paho/paho.mqtt.python,,仓库,EPL 系列,https://github.com/eclipse-paho/paho.mqtt.python/blob/master/LICENSE.txt,paho-mqtt,https://pypi.org/project/paho-mqtt/,,,2026-12-18
-PyModbus,物联网、告警与设备管理,软件与库,Python,在授权试验台读取寄存器，核对字节序与换算系数,https://github.com/pymodbus-dev/pymodbus,,仓库,见原文,https://github.com/pymodbus-dev/pymodbus/blob/dev/LICENSE,pymodbus,https://pypi.org/project/pymodbus/,,,2026-12-18
-asyncua,物联网、告警与设备管理,软件与库,Python,通过 OPC UA 接入授权设备，保留质量码与源时间戳,https://github.com/FreeOpcUa/opcua-asyncio,,仓库,LGPL 系列,https://github.com/FreeOpcUa/opcua-asyncio/blob/master/COPYING,,,,,2026-12-18
-ThingsBoard CE,物联网、告警与设备管理,软件与库,服务 / API · 图形界面,管理设备档案、规则链和监测看板，选用前核对当前许可条件,https://github.com/thingsboard/thingsboard,,仓库,BSL 条款,https://github.com/thingsboard/thingsboard/blob/master/LICENSE,,,上游已列使用条件，部署前按版本核对规模和用途。,,2026-12-18
-Node-RED,物联网、告警与设备管理,软件与库,服务 / API · 图形界面,搭建采集、清洗和告警原型，分开原始与修正数据,https://github.com/node-red/node-red,,仓库,Apache 系列,https://github.com/node-red/node-red/blob/main/LICENSE,,,,,2026-12-18
-Apache Kafka,物联网、告警与设备管理,软件与库,服务 / API,为高频采集提供分区日志与回放，按设备规划有序性,https://github.com/apache/kafka,,仓库,Apache 系列,https://github.com/apache/kafka/blob/trunk/LICENSE,,,,,2026-12-18
-Apache Flink,物联网、告警与设备管理,软件与库,服务 / API,按事件时间开窗处理迟到数据，记录补算规则,https://github.com/apache/flink,,仓库,Apache 系列,https://github.com/apache/flink/blob/master/LICENSE,,,,,2026-12-18
-Telegraf,物联网、告警与设备管理,软件与库,命令行,汇集主机与设备指标，转换成统一采集字段,https://github.com/influxdata/telegraf,,仓库,MIT,https://github.com/influxdata/telegraf/blob/master/LICENSE,,,,,2026-12-18
-InfluxDB,物联网、告警与设备管理,软件与库,服务 / API,存储传感器时间序列，选型时核对不同版本的查询接口,https://github.com/influxdata/influxdb,,仓库,MIT 等,https://github.com/influxdata/influxdb/blob/main/LICENSE-MIT,,,,,2026-12-18
-TimescaleDB,物联网、告警与设备管理,软件与库,服务 / API,用 PostgreSQL 组织时序分区和聚合，区分扩展许可,https://github.com/timescale/timescaledb,,仓库,分组件授权,https://github.com/timescale/timescaledb/blob/main/LICENSE,,,,,2026-12-18
-Apache IoTDB,物联网、告警与设备管理,软件与库,服务 / API,按设备层次管理高频测点，评估压缩与降采样,https://github.com/apache/iotdb,,仓库,Apache 系列,https://github.com/apache/iotdb/blob/master/LICENSE,,,,,2026-12-18
-TDengine,物联网、告警与设备管理,软件与库,服务 / API,按设备标签组织时序记录，核查部署版本与企业功能,https://github.com/taosdata/TDengine,,仓库,AGPL 系列,https://github.com/taosdata/TDengine/blob/main/LICENSE,,,,,2026-12-18
-VictoriaMetrics,物联网、告警与设备管理,软件与库,服务 / API,汇总系统健康指标，观察写入延迟和积压,https://github.com/VictoriaMetrics/VictoriaMetrics,,仓库,Apache 系列,https://github.com/VictoriaMetrics/VictoriaMetrics/blob/master/LICENSE,,,,,2026-12-18
-Prometheus,物联网、告警与设备管理,软件与库,服务 / API,采集服务可用率、丢包等运行指标并定义报警条件,https://github.com/prometheus/prometheus,,仓库,Apache 系列,https://github.com/prometheus/prometheus/blob/main/LICENSE,,,,,2026-12-18
-Alertmanager,物联网、告警与设备管理,软件与库,服务 / API,配置报警分组、抑制与静默，复核恢复通知,https://github.com/prometheus/alertmanager,,仓库,Apache 系列,https://github.com/prometheus/alertmanager/blob/main/LICENSE,,,,,2026-12-18
-Grafana,物联网、告警与设备管理,软件与库,服务 / API · 图形界面,把实测、标记值与维修记录放到同一时间轴，核查告警依据,https://github.com/grafana/grafana,Power BI 看板,仓库,AGPL 系列,https://github.com/grafana/grafana/blob/main/LICENSE,,,,,2026-12-18
-Camber,物联网、告警与设备管理,软件与库,图形界面 · 服务 / API,导入桥梁多通道 CSV，管理资产与传感器，查看时频图、阈值状态和地图,https://github.com/vukovicvl/camber,,仓库,AGPL-3.0,https://github.com/vukovicvl/camber/blob/main/LICENSE,,,原名 BridgeQ。先用内置样例测试，平台阈值功能不代表工程预警已经验证,,2026-12-18
-NumPy,数值计算与统计,软件与库,Python,统一振动矩阵维度、精度和线性代数求解,https://github.com/numpy/numpy,MATLAB 数组计算,仓库,见原文,https://github.com/numpy/numpy/blob/main/LICENSE.txt,numpy,https://pypi.org/project/numpy/,,,2026-12-18
-pandas,数值计算与统计,软件与库,Python,按时间戳对齐多源观测，追踪重采样前后的缺测率,https://github.com/pandas-dev/pandas,Excel 数据整理,仓库,BSD 系列,https://github.com/pandas-dev/pandas/blob/main/LICENSE,pandas,https://pypi.org/project/pandas/,,,2026-12-18
-Polars,数值计算与统计,软件与库,Python,对大批传感器文件延迟扫描和分组聚合,https://github.com/pola-rs/polars,,仓库,见原文,https://github.com/pola-rs/polars/blob/main/LICENSE,polars,https://pypi.org/project/polars/,,,2026-12-18
-DuckDB,数值计算与统计,软件与库,Python · 命令行,直接用 SQL 联查 Parquet、CSV 与运维事件台账,https://github.com/duckdb/duckdb,,仓库,见原文,https://github.com/duckdb/duckdb/blob/main/LICENSE,duckdb,https://pypi.org/project/duckdb/,,,2026-12-18
-Apache Arrow,数值计算与统计,软件与库,Python · 开发库,用列式结构交换多语言监测数据，保留时间与类型元数据,https://github.com/apache/arrow,,仓库,Apache 系列,https://github.com/apache/arrow/blob/main/LICENSE.txt,pyarrow,https://pypi.org/project/pyarrow/,,,2026-12-18
-Dask,数值计算与统计,软件与库,Python,分块处理超出内存的传感器阵列，测试任务切分开销,https://github.com/dask/dask,,仓库,BSD 系列,https://github.com/dask/dask/blob/main/LICENSE.txt,,,,,2026-12-18
-SymPy,数值计算与统计,软件与库,Python,符号推导振动方程、求导和边界极限,https://github.com/sympy/sympy,Mathematica,仓库,见原文,https://github.com/sympy/sympy/blob/master/LICENSE,,,,,2026-12-18
-statsmodels,数值计算与统计,软件与库,Python,拟合含季节项的回归，检查残差自相关与置信区间,https://github.com/statsmodels/statsmodels,SPSS / Stata,仓库,见原文,https://github.com/statsmodels/statsmodels/blob/main/LICENSE.txt,statsmodels,https://pypi.org/project/statsmodels/,,,2026-12-18
-scikit-learn,数值计算与统计,软件与库,Python,建立回归和分类基线，按设备或桥梁分组交叉验证,https://github.com/scikit-learn/scikit-learn,,仓库,BSD 系列,https://github.com/scikit-learn/scikit-learn/blob/main/COPYING,scikit-learn,https://pypi.org/project/scikit-learn/,,,2026-12-18
-PyMC,数值计算与统计,软件与库,Python,用分层贝叶斯模型估计桥间差异和参数后验,https://github.com/pymc-devs/pymc,,仓库,Apache 系列,https://github.com/pymc-devs/pymc/blob/main/LICENSE,pymc,https://pypi.org/project/pymc/,,,2026-12-18
-NumPyro,数值计算与统计,软件与库,Python,用 JAX 加速概率推断，检查多链收敛与有效样本量,https://github.com/pyro-ppl/numpyro,,仓库,Apache 系列,https://github.com/pyro-ppl/numpyro/blob/master/LICENSE.md,,,,,2026-12-18
-ArviZ,数值计算与统计,软件与库,Python,比较后验分布、预测检验与采样诊断,https://github.com/arviz-devs/arviz,,仓库,Apache 系列,https://github.com/arviz-devs/arviz/blob/main/LICENSE,,,,,2026-12-18
-GNU Octave,数值计算与统计,软件与库,命令行 · 图形界面,迁移矩阵与数值脚本，逐项检查专有函数和工具箱依赖,https://octave.org/,MATLAB,页面,待核,,,,,,2026-12-18
-R,数值计算与统计,软件与库,命令行 · 图形界面,复核统计检验、回归和生存分析，固定包版本,https://www.r-project.org/,SPSS / SAS,页面,待核,,,,,,2026-12-18
-Julia,数值计算与统计,软件与库,命令行,编写高性能科学计算与微分方程原型，保留环境清单,https://github.com/JuliaLang/julia,MATLAB,仓库,MIT,https://github.com/JuliaLang/julia/blob/master/LICENSE.md,,,,,2026-12-18
-JAX,反演、降阶与优化,软件与库,Python,对可微物理方程求导，比较自动微分与数值差分,https://github.com/jax-ml/jax,,仓库,Apache 系列,https://github.com/jax-ml/jax/blob/main/LICENSE,,,,,2026-12-18
-PyTorch,反演、降阶与优化,软件与库,Python,训练病害识别和序列模型，按桥梁与时间分离数据,https://github.com/pytorch/pytorch,,仓库,分组件核对,https://github.com/pytorch/pytorch/blob/main/LICENSE,,,,,2026-12-18
-TensorFlow,反演、降阶与优化,软件与库,Python,训练并转换边缘推理所需的神经网络,https://github.com/tensorflow/tensorflow,,仓库,Apache 系列,https://github.com/tensorflow/tensorflow/blob/master/LICENSE,,,,,2026-12-18
-PyTorch Geometric,反演、降阶与优化,软件与库,Python,用桥梁拓扑或管网连接构建图学习任务，保留方向和边权,https://github.com/pyg-team/pytorch_geometric,,仓库,见原文,https://github.com/pyg-team/pytorch_geometric/blob/master/LICENSE,,,,,2026-12-18
-DeepXDE,反演、降阶与优化,软件与库,Python,验证物理信息神经网络的方程残差、边界和观测误差,https://github.com/lululxvi/deepxde,,仓库,LGPL 系列,https://github.com/lululxvi/deepxde/blob/master/LICENSE,,,,,2026-12-18
-PhysicsNeMo,反演、降阶与优化,软件与库,Python,训练物理场代理模型，用独立工况检验外推误差,https://github.com/NVIDIA/physicsnemo,,仓库,Apache 系列,https://github.com/NVIDIA/physicsnemo/blob/main/LICENSE.txt,,,,,2026-12-18
-pyMOR,反演、降阶与优化,软件与库,Python,对重复求解的参数化方程构造降阶基底,https://github.com/pymor/pymor,,仓库,见原文,https://github.com/pymor/pymor/blob/main/LICENSE.txt,,,,,2026-12-18
-PyDMD,反演、降阶与优化,软件与库,Python,从时空快照提取动态模态，对照试验频率和衰减率,https://github.com/PyDMD/PyDMD,,仓库,MIT,https://github.com/PyDMD/PyDMD/blob/master/LICENSE,PyDMD,https://pypi.org/project/pydmd/,,,2026-12-18
-EZyRB,反演、降阶与优化,软件与库,Python,以高保真快照训练非侵入式降阶模型,https://github.com/mathLab/EZyRB,,仓库,MIT,https://github.com/mathLab/EZyRB/blob/master/LICENSE.rst,,,,,2026-12-18
-RBniCS,反演、降阶与优化,软件与库,Python,试验有限元投影降阶，注意与经典 FEniCS 环境的兼容性,https://github.com/RBniCS/RBniCS,,仓库,LGPL 系列,https://github.com/RBniCS/RBniCS/blob/master/COPYING,,,,,2026-12-18
-SMT,反演、降阶与优化,软件与库,Python,以有限元样本建立 Kriging 等代理，报告留出点误差,https://github.com/SMTorg/smt,,仓库,BSD 系列,https://github.com/SMTorg/smt/blob/master/LICENSE.txt,,,,,2026-12-18
-GPyTorch,反演、降阶与优化,软件与库,Python,用高斯过程建模温度与响应关系，输出不确定性区间,https://github.com/cornellius-gp/gpytorch,,仓库,MIT,https://github.com/cornellius-gp/gpytorch/blob/main/LICENSE,,,,,2026-12-18
-BoTorch,反演、降阶与优化,软件与库,Python,为高成本结构仿真挑选下一组试算参数,https://github.com/meta-pytorch/botorch,,仓库,MIT,https://github.com/meta-pytorch/botorch/blob/main/LICENSE,,,,,2026-12-18
-pymoo,反演、降阶与优化,软件与库,Python,比较俘能效率、体积和应力约束的 Pareto 前沿,https://github.com/the-dual-space/pymoo,Isight 优化,仓库,Apache 系列,https://github.com/the-dual-space/pymoo/blob/main/LICENSE,pymoo,https://pypi.org/project/pymoo/,,,2026-12-18
-Optuna,反演、降阶与优化,软件与库,Python,管理超参数搜索、重复试验与提前终止，隔离最终测试集,https://github.com/optuna/optuna,,仓库,MIT,https://github.com/optuna/optuna/blob/master/LICENSE,optuna,https://pypi.org/project/optuna/,,,2026-12-18
-CVXPY,反演、降阶与优化,软件与库,Python,表达传感器权重和资源分配中的凸优化问题,https://github.com/cvxpy/cvxpy,CVX,仓库,Apache 系列,https://github.com/cvxpy/cvxpy/blob/master/LICENSE,,,,,2026-12-18
-Pyomo,反演、降阶与优化,软件与库,Python,建立巡检排程与整数优化模型，单独选择求解器,https://github.com/Pyomo/pyomo,,仓库,见原文,https://github.com/Pyomo/pyomo/blob/main/LICENSE.md,,,,,2026-12-18
-HiGHS,反演、降阶与优化,软件与库,Python · 命令行,求解线性和混合整数规划，记录最优性间隙,https://github.com/ERGO-Code/HiGHS,Gurobi 部分模型,仓库,MIT,https://github.com/ERGO-Code/HiGHS/blob/master/LICENSE.txt,,,,,2026-12-18
-CasADi,反演、降阶与优化,软件与库,Python,建立系统辨识和最优控制问题，检查离散化误差,https://github.com/casadi/casadi,,仓库,LGPL 系列,https://github.com/casadi/casadi/blob/main/LICENSE.txt,,,,,2026-12-18
-OpenModelica,反演、降阶与优化,软件与库,图形界面 · 命令行,组合机械、电气与热系统模型，检查功率平衡,https://github.com/OpenModelica/OpenModelica,Dymola / Simulink,仓库,待核,,,,,,2026-12-18
-PySINDy,反演、降阶与优化,软件与库,Python,从响应序列辨识稀疏动力学方程，用留出激励检查外推误差和微分噪声,https://github.com/dynamicslab/pysindy,,仓库,MIT,https://github.com/dynamicslab/pysindy/blob/main/LICENSE,pysindy,https://pypi.org/project/pysindy/,,,2026-12-18
-emcee,反演、降阶与优化,软件与库,Python,用集合采样估计支座刚度、阻尼等参数的联合后验，检查链混合与参数相关性,https://github.com/dfm/emcee,,仓库,MIT,https://github.com/dfm/emcee/blob/main/LICENSE,emcee,https://pypi.org/project/emcee/,,,2026-12-18
-PINTS,反演、降阶与优化,软件与库,Python,把动力响应模型和测量误差模型分开，比较时序反演中不同噪声假设的影响,https://github.com/pints-team/pints,,仓库,BSD-3-Clause,https://github.com/pints-team/pints/blob/main/LICENSE.md,pints,https://pypi.org/project/pints/,,,2026-12-18
-StructuralIdentifiability.jl,反演、降阶与优化,软件与库,开发库,对简化常微分方程模型检查参数的结构可辨识性，再决定是否增加观测量,https://github.com/SciML/StructuralIdentifiability.jl,,仓库,MIT,https://github.com/SciML/StructuralIdentifiability.jl/blob/master/LICENSE.md,,,Julia 工具。理论可辨识性需与噪声、采样约束下的估计精度分开报告,,2026-12-18
-ZZY Paper Review,论文、专利与科研 Skills,技能与连接器,Skills / MCP,复算关键结果、逐处核查引文，对照原稿与回复信复核返修,https://github.com/ethanzaiyu/zzy-paper-review-JCR-1,,仓库,未见总许可,,,,仓库公开，复用和分发需另核授权。,,2026-12-18
-Patent Drafting Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,从方案整理技术交底和权利要求草稿，复核附图编号与实现依据,https://github.com/Xuzhen-Li/patent-drafting-skills,,仓库,MIT,https://github.com/Xuzhen-Li/patent-drafting-skills/blob/main/LICENSE,,,以公开案例试用，未公开交底材料留在授权环境。,,2026-12-18
-RE-paper-writing,论文、专利与科研 Skills,技能与连接器,Skills / MCP,规划论文结构和证据需求，逐条核实生成内容与来源,https://github.com/Research-Equality/RE-paper-writing,,仓库,MIT,https://github.com/Research-Equality/RE-paper-writing/blob/main/LICENSE,,,,,2026-12-18
-Scientific Agent Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,按任务挑选统计、计算与文献模块，逐个核对外部服务和依赖,https://github.com/K-Dense-AI/scientific-agent-skills,,仓库,MIT,https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/LICENSE.md,,,,,2026-12-18
-Scholar Kit,论文、专利与科研 Skills,技能与连接器,Skills / MCP,组织引用、LaTeX 与数学检查，保留人工复核记录,https://github.com/yy/scholar-kit,,仓库,MIT,https://github.com/yy/scholar-kit/blob/main/LICENSE,,,,,2026-12-18
-Nature Paper Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,练习稿件叙事和返修组织，具体稿约以目标期刊为准,https://github.com/Boom5426/Nature-Paper-Skills,,仓库,MIT,https://github.com/Boom5426/Nature-Paper-Skills/blob/main/LICENSE,,,,,2026-12-18
-Academic Paper Writing Skill,论文、专利与科研 Skills,技能与连接器,Skills / MCP,试读写作工作流，用公开片段检查结构和事实保持,https://github.com/nkyeah/academic-paper-writing-skill,,仓库,MIT,https://github.com/nkyeah/academic-paper-writing-skill/blob/main/LICENSE,,,,,2026-12-18
-Awesome Paper Research Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,按研究阶段筛选论文技能，安装前回到原项目,https://github.com/fengmo11/awesome-paper-research-skills,,仓库,MIT,https://github.com/fengmo11/awesome-paper-research-skills/blob/main/LICENSE,,,,,2026-12-18
-Research Agent Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,选择检索与证据整理任务，核对每项技能的输入和输出,https://github.com/KalarisLabs/research-agent-skills,,仓库,MIT,https://github.com/KalarisLabs/research-agent-skills/blob/main/LICENSE,,,,,2026-12-18
-Claude Sciencing,论文、专利与科研 Skills,技能与连接器,Skills / MCP,借鉴文献记录和可追溯工作方式，原项目偏生命科学,https://github.com/dsatory/claude-sciencing,,仓库,MIT,https://github.com/dsatory/claude-sciencing/blob/main/LICENSE,,,,,2026-12-18
-Anthropic Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,参考文档生成与技能组织方式，逐个子目录检查授权,https://github.com/anthropics/skills,,仓库,逐项核对,,,,不同子目录许可可能不同。,,2026-12-18
-OpenAI Plugins,论文、专利与科研 Skills,技能与连接器,Skills / MCP,查阅 Codex 插件与技能示例，原 OpenAI Skills 项目已提示迁移,https://github.com/openai/plugins,,仓库,逐项核对,,,,,,2026-12-18
-Agent Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,查阅技能文件规范与验证工具，便于维护实验室工作流,https://github.com/agentskills/agentskills,,仓库,Apache 系列,https://github.com/agentskills/agentskills/blob/main/LICENSE,,,,,2026-12-18
-Zotero,文献、专利检索与文档解析,软件与库,图形界面,组织文献、附件和引注，按项目维护可追溯条目,https://github.com/zotero/zotero,EndNote,仓库,AGPL 系列,https://www.zotero.org/support/licensing,,,,,2026-12-18
-Better BibTeX,文献、专利检索与文档解析,软件与库,图形界面,为 Zotero 固定引用键，自动导出 BibTeX 文献库,https://github.com/retorquere/zotero-better-bibtex,,仓库,MIT,https://github.com/retorquere/zotero-better-bibtex/blob/master/LICENSE,,,,,2026-12-18
-JabRef,文献、专利检索与文档解析,软件与库,图形界面,检查 BibTeX 字段、重复条目与附件路径,https://github.com/JabRef/jabref,EndNote,仓库,MIT,https://github.com/JabRef/jabref/blob/main/LICENSE,,,,,2026-12-18
-Docling,文献、专利检索与文档解析,软件与库,Python · 命令行,把复杂 PDF 和表格转为结构化文本，保留页码以便回查,https://github.com/docling-project/docling,,仓库,MIT,https://github.com/docling-project/docling/blob/main/LICENSE,docling,https://pypi.org/project/docling/,,,2026-12-18
-MinerU,文献、专利检索与文档解析,软件与库,Python · 命令行,解析多栏论文与公式，抽查图表、上下标和特殊单位,https://github.com/opendatalab/MinerU,,仓库,MinerU 条款,https://github.com/opendatalab/MinerU/blob/master/LICENSE.md,,,含附加条件。,,2026-12-18
-GROBID,文献、专利检索与文档解析,软件与库,服务 / API,从论文中提取标题、作者、参考文献和正文 TEI,https://github.com/grobidOrg/grobid,,仓库,Apache 系列,https://github.com/grobidOrg/grobid/blob/master/LICENSE,,,,,2026-12-18
-MarkItDown,文献、专利检索与文档解析,软件与库,Python · 命令行,将办公文档转换为可检索的 Markdown，原始版式另存,https://github.com/microsoft/markitdown,,仓库,MIT,https://github.com/microsoft/markitdown/blob/main/LICENSE,,,,,2026-12-18
-OCRmyPDF,文献、专利检索与文档解析,软件与库,命令行,为扫描件生成可搜索文本层，保留原始影像,https://github.com/ocrmypdf/OCRmyPDF,,仓库,MPL 系列,https://github.com/ocrmypdf/OCRmyPDF/blob/main/LICENSE,,,,,2026-12-18
-Tesseract,文献、专利检索与文档解析,软件与库,命令行,离线识别标牌与扫描表格，抽查数字和单位,https://github.com/tesseract-ocr/tesseract,,仓库,Apache 系列,https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE,,,,,2026-12-18
-PaddleOCR,文献、专利检索与文档解析,软件与库,Python,处理中文图纸和表格文字，单独评估小字号与旋转标注,https://github.com/PaddlePaddle/PaddleOCR,,仓库,Apache 系列,https://github.com/PaddlePaddle/PaddleOCR/blob/main/LICENSE,,,,,2026-12-18
-pdfplumber,文献、专利检索与文档解析,软件与库,Python,从有文本层的 PDF 按坐标提取表格和字符,https://github.com/jsvine/pdfplumber,,仓库,MIT,https://github.com/jsvine/pdfplumber/blob/stable/LICENSE.txt,,,,,2026-12-18
-OpenAlex,文献、专利检索与文档解析,在线资源,服务 / API,查找相关工作与引文关系，下载和 API 配额按平台说明,https://openalex.org/,,页面,访问条款,,,,,,2026-12-18
-Crossref,文献、专利检索与文档解析,在线资源,服务 / API,核验 DOI、期刊和题录，文献是否支持主张仍须读原文,https://www.crossref.org/,,页面,访问条款,,,,,,2026-12-18
-OpenCitations,文献、专利检索与文档解析,在线资源,服务 / API,按标识符获取可用引用关系，记录覆盖范围,https://opencitations.net/,,页面,访问条款,,,,,,2026-12-18
-Espacenet,文献、专利检索与文档解析,在线资源,图形界面,查阅专利族与分类号，核对权利要求与公开日,https://www.epo.org/en/searching-for-patents/technical/espacenet,,页面,访问条款,,,,,,2026-12-18
-WIPO PATENTSCOPE,文献、专利检索与文档解析,在线资源,图形界面,按关键词、申请人及分类号交叉查阅公开专利文献,https://patentscope.wipo.int/,,页面,访问条款,,,,页面依赖浏览器脚本，可能需要登录。,,2026-12-18
-Matplotlib,学术绘图与成果输出,软件与库,Python,按期刊栏宽绘制载荷、频谱与误差图，导出矢量图,https://github.com/matplotlib/matplotlib,Origin,仓库,待核,,matplotlib,https://pypi.org/project/matplotlib/,,,2026-12-18
-SciencePlots,学术绘图与成果输出,软件与库,Python,统一 Matplotlib 图形样式，检查字体和 LaTeX 依赖,https://github.com/garrettj403/SciencePlots,,仓库,MIT,https://github.com/garrettj403/SciencePlots/blob/master/LICENSE,SciencePlots,https://pypi.org/project/scienceplots/,,,2026-12-18
-Seaborn,学术绘图与成果输出,软件与库,Python,展示温度分组、残差分布和传感器关联,https://github.com/mwaskom/seaborn,Origin,仓库,见原文,https://github.com/mwaskom/seaborn/blob/master/LICENSE.md,seaborn,https://pypi.org/project/seaborn/,,,2026-12-18
-Plotly,学术绘图与成果输出,软件与库,Python,绘制支持缩放与悬浮读数的长时序交互图,https://github.com/plotly/plotly.py,,仓库,MIT,https://github.com/plotly/plotly.py/blob/main/LICENSE.txt,plotly,https://pypi.org/project/plotly/,,,2026-12-18
-Inkscape,学术绘图与成果输出,软件与库,图形界面 · 命令行,编辑论文矢量插图和专利黑白附图，保留文字与图层,https://gitlab.com/inkscape/inkscape,Illustrator,页面,待核,,,,,,2026-12-18
-Graphviz,学术绘图与成果输出,软件与库,命令行,从文本批量生成管网拓扑、计算依赖与关系图,https://graphviz.org/,Visio,页面,待核,,,,,,2026-12-18
-Mermaid,学术绘图与成果输出,软件与库,开发库,在 Markdown 中维护可对照版本的时序和流程图,https://github.com/mermaid-js/mermaid,,仓库,MIT,https://github.com/mermaid-js/mermaid/blob/develop/LICENSE,,,,,2026-12-18
-D2,学术绘图与成果输出,软件与库,命令行,按文本定义导出科研系统架构图与流程图,https://github.com/d2lang/d2,,仓库,MPL 系列,https://github.com/d2lang/d2/blob/master/LICENSE.txt,,,,,2026-12-18
-diagrams.net,学术绘图与成果输出,软件与库,图形界面,绘制监测系统、实验连接和技术交底示意图,https://github.com/jgraph/drawio,Visio,仓库,Apache 系列,https://github.com/jgraph/drawio/blob/dev/LICENSE,,,,,2026-12-18
-CeTZ,学术绘图与成果输出,软件与库,开发库,在 Typst 中编写参数化几何图和尺寸标注,https://github.com/cetz-package/cetz,,仓库,LGPL 系列,https://github.com/cetz-package/cetz/blob/master/LICENSE,,,,,2026-12-18
-Pandoc,学术绘图与成果输出,软件与库,命令行,批量转换 Markdown、DOCX 与 LaTeX，检查引注及公式,https://github.com/jgm/pandoc,,仓库,LGPL 系列,https://github.com/jgm/pandoc/blob/main/COPYING.md,,,,,2026-12-18
-Typst,学术绘图与成果输出,软件与库,命令行,以可复用模板编译公式、技术报告和专利附页,https://github.com/typst/typst,,仓库,Apache 系列,https://github.com/typst/typst/blob/main/LICENSE,,,,,2026-12-18
-Quarto,学术绘图与成果输出,软件与库,命令行,把数据、代码和图表组织为可重新生成的科研报告,https://github.com/quarto-dev/quarto-cli,,仓库,MIT,https://github.com/quarto-dev/quarto-cli/blob/main/COPYING.md,,,,,2026-12-18
-python-docx,学术绘图与成果输出,软件与库,Python,从结构化结果生成 Word 表格与交底文档，校对样式,https://github.com/python-openxml/python-docx,Word 批处理,仓库,MIT,https://github.com/python-openxml/python-docx/blob/master/LICENSE,python-docx,https://pypi.org/project/python-docx/,,,2026-12-18
-openpyxl,学术绘图与成果输出,软件与库,Python,读写 XLSX 监测台账和审稿整改表，公式计算另行验证,https://openpyxl.readthedocs.io/,,页面,待核,,openpyxl,https://pypi.org/project/openpyxl/,,,2026-12-18
-PptxGenJS,学术绘图与成果输出,软件与库,开发库,批量生成可编辑的汇报页与图表，检查母版和文字溢出,https://github.com/gitbrent/PptxGenJS,,仓库,MIT,https://github.com/gitbrent/PptxGenJS/blob/master/LICENSE,,,,,2026-12-18
-LibreOffice,学术绘图与成果输出,软件与库,图形界面 · 命令行,在 Linux 上批量导出办公文档为 PDF，检查缺字与分页,https://www.libreoffice.org/,Microsoft Office,页面,待核,,,,,,2026-12-18
-llama.cpp,本地 AI 与科研应用,软件与库,命令行,运行量化本地模型，记录上下文长度、吞吐与内存占用,https://github.com/ggml-org/llama.cpp,,仓库,MIT,https://github.com/ggml-org/llama.cpp/blob/master/LICENSE,,,,,2026-12-18
-MLX LM,本地 AI 与科研应用,软件与库,Python · 命令行,在 Apple Silicon 运行语言模型，评估统一内存与量化误差,https://github.com/ml-explore/mlx-lm,,仓库,MIT,https://github.com/ml-explore/mlx-lm/blob/main/LICENSE,,,,,2026-12-18
-vLLM,本地 AI 与科研应用,软件与库,服务 / API · 命令行,在兼容 GPU 环境部署模型服务，测并发延迟和显存峰值,https://github.com/vllm-project/vllm,,仓库,Apache 系列,https://github.com/vllm-project/vllm/blob/main/LICENSE,,,,,2026-12-18
-SGLang,本地 AI 与科研应用,软件与库,服务 / API · 命令行,组织推理服务与结构化输出测试，比较不同批次的吞吐,https://github.com/sgl-project/sglang,,仓库,Apache 系列,https://github.com/sgl-project/sglang/blob/main/LICENSE,,,,,2026-12-18
-Ollama,本地 AI 与科研应用,软件与库,服务 / API · 命令行,管理本地推理模型并提供 API，模型权重另核许可,https://github.com/ollama/ollama,,仓库,MIT,https://github.com/ollama/ollama/blob/main/LICENSE,,,,,2026-12-18
-Open WebUI,本地 AI 与科研应用,软件与库,服务 / API · 图形界面,搭建内网对话入口，核查品牌条款与数据出站设置,https://github.com/open-webui/open-webui,,仓库,品牌条款,https://github.com/open-webui/open-webui/blob/main/LICENSE,,,核对品牌与部署条件。,,2026-12-18
-Qdrant,本地 AI 与科研应用,软件与库,服务 / API,存储规范和论文片段向量，按版本与文档类型过滤,https://github.com/qdrant/qdrant,,仓库,Apache 系列,https://github.com/qdrant/qdrant/blob/master/LICENSE,,,,,2026-12-18
-FAISS,本地 AI 与科研应用,软件与库,Python,比较本地相似检索的准确率、内存和召回速度,https://github.com/facebookresearch/faiss,,仓库,MIT,https://github.com/facebookresearch/faiss/blob/main/LICENSE,,,,,2026-12-18
-RAGFlow,本地 AI 与科研应用,软件与库,服务 / API · 图形界面,组织文档分块与检索问答，抽样核对引用原页,https://github.com/infiniflow/ragflow,,仓库,Apache 系列,https://github.com/infiniflow/ragflow/blob/main/LICENSE,,,,,2026-12-18
-LlamaIndex,本地 AI 与科研应用,软件与库,Python,搭建可回查的本地论文索引，记录切分和检索参数,https://github.com/run-llama/llama_index,,仓库,MIT,https://github.com/run-llama/llama_index/blob/main/LICENSE,,,,,2026-12-18
-LangGraph,本地 AI 与科研应用,软件与库,Python,把资料提取、计算、复核编排成有人工确认点的流程,https://github.com/langchain-ai/langgraph,,仓库,MIT,https://github.com/langchain-ai/langgraph/blob/main/LICENSE,,,,,2026-12-18
-DSPy,本地 AI 与科研应用,软件与库,Python,用固定评测集优化问答流程，留独立测试集,https://github.com/stanfordnlp/dspy,,仓库,MIT,https://github.com/stanfordnlp/dspy/blob/main/LICENSE,,,,,2026-12-18
-FastAPI,本地 AI 与科研应用,软件与库,Python,将已验证的频率识别或传感器质检程序封装为接口,https://github.com/fastapi/fastapi,,仓库,MIT,https://github.com/fastapi/fastapi/blob/master/LICENSE,fastapi,https://pypi.org/project/fastapi/,,,2026-12-18
-Streamlit,本地 AI 与科研应用,软件与库,Python,快速搭建科研原型和数据筛选页面,https://github.com/streamlit/streamlit,,仓库,Apache 系列,https://github.com/streamlit/streamlit/blob/develop/LICENSE,streamlit,https://pypi.org/project/streamlit/,,,2026-12-18
-Gradio,本地 AI 与科研应用,软件与库,Python,制作模型输入输出对照界面，私有数据禁用公开分享,https://github.com/gradio-app/gradio,,仓库,Apache 系列,https://github.com/gradio-app/gradio/blob/main/LICENSE,,,,,2026-12-18
-Dash,本地 AI 与科研应用,软件与库,Python,构建桥梁测点联动与多时间窗比较看板,https://github.com/plotly/dash,,仓库,MIT,https://github.com/plotly/dash/blob/dev/LICENSE,dash,https://pypi.org/project/dash/,,,2026-12-18
-Panel,本地 AI 与科研应用,软件与库,Python,将 Python 图表、参数与计算结果组合为交互应用,https://github.com/holoviz/panel,,仓库,见原文,https://github.com/holoviz/panel/blob/main/LICENSE.txt,,,,,2026-12-18
-uv,科研复现与工程交付,软件与库,命令行,锁定每个科研项目的 Python 版本与第三方依赖,https://github.com/astral-sh/uv,,仓库,MIT 等,https://github.com/astral-sh/uv/blob/main/LICENSE-MIT,,,,,2026-12-18
-DVC,科研复现与工程交付,软件与库,命令行,为大规模传感器数据和模型记录版本与校验信息,https://github.com/treeverse/dvc,,仓库,Apache 系列,https://github.com/treeverse/dvc/blob/main/LICENSE,,,,,2026-12-18
-Snakemake,科研复现与工程交付,软件与库,命令行,按文件依赖调度预处理、仿真与出图，支持失败后续跑,https://github.com/snakemake/snakemake,,仓库,见原文,https://github.com/snakemake/snakemake/blob/main/LICENSE.md,,,,,2026-12-18
-MLflow,科研复现与工程交付,软件与库,Python,追踪参数、指标、模型和算例产物，便于对照历史试验,https://github.com/mlflow/mlflow,,仓库,Apache 系列,https://github.com/mlflow/mlflow/blob/master/LICENSE.txt,,,,,2026-12-18
-JupyterLab,科研复现与工程交付,软件与库,图形界面,组织可交互计算笔记，交付前从空内核顺序重跑,https://github.com/jupyterlab/jupyterlab,,仓库,见原文,https://github.com/jupyterlab/jupyterlab/blob/main/LICENSE,,,,,2026-12-18
-Papermill,科研复现与工程交付,软件与库,Python · 命令行,对桥号、时间与工况参数批量执行笔记本,https://github.com/nteract/papermill,,仓库,BSD 系列,https://github.com/nteract/papermill/blob/main/LICENSE,,,,,2026-12-18
-pytest,科研复现与工程交付,软件与库,命令行,将手算梁、标准信号和边界条件写成回归测试,https://github.com/pytest-dev/pytest,,仓库,MIT,https://github.com/pytest-dev/pytest/blob/main/LICENSE,,,,,2026-12-18
-Hypothesis,科研复现与工程交付,软件与库,Python,用属性测试覆盖单位换算、空输入和极端传感器值,https://github.com/HypothesisWorks/hypothesis,,仓库,MPL 系列,https://github.com/HypothesisWorks/hypothesis/blob/master/LICENSE.txt,,,,,2026-12-18
-Playwright,科研复现与工程交付,软件与库,Python · 命令行,自动检查监测平台筛选、导出和图表交互,https://github.com/microsoft/playwright,,仓库,Apache 系列,https://github.com/microsoft/playwright/blob/main/LICENSE,,,,,2026-12-18
-Ruff,科研复现与工程交付,软件与库,命令行,批量检查与格式化科研 Python 脚本,https://github.com/astral-sh/ruff,,仓库,MIT,https://github.com/astral-sh/ruff/blob/main/LICENSE,,,,,2026-12-18
-Podman,科研复现与工程交付,软件与库,命令行,在独立容器内复现实验环境，限制挂载与写入,https://github.com/podman-container-tools/podman,,仓库,Apache 系列,https://github.com/podman-container-tools/podman/blob/main/LICENSE,,,,,2026-12-18
-Apptainer,科研复现与工程交付,软件与库,命令行,在共享 Linux 与高性能计算集群上携带求解器环境,https://github.com/apptainer/apptainer,,仓库,BSD 系列,https://github.com/apptainer/apptainer/blob/main/LICENSE.md,,,,,2026-12-18
-git-annex,科研复现与工程交付,软件与库,命令行,跨工作站跟踪大文件副本和可用性，分开存放代码与原始记录,https://git-annex.branchable.com/,,页面,待核,,,,,,2026-12-18
-KW51 铁路桥监测,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按加固前、施工期与加固后切分，比较环境影响与模态变化,https://zenodo.org/records/3745914,,页面,访问条款,,,,,,2026-12-18
-KW51 有限元模型,桥梁实测与结构基准,数据与算例,数据与算例 · MATLAB 依赖,数值模型。和同桥实测记录配对，先核查求解器格式、测点及坐标,https://zenodo.org/records/17366772,,页面,访问条款,,,,含蓝图、列车准静力与模态示例，原脚本依赖 MATLAB 与 Stabil。仿真和同桥观测须分栏,,2026-12-18
-Hell Bridge 试验场,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。按施加损伤阶段留出，检查损伤识别对工况的敏感性,https://zenodo.org/records/14632942,,页面,访问条款,,,,v4 附 100 Hz HDF5、布点图及结构图。足尺退役试验桥已经迁至新基础,,2026-12-18
-钢纵梁桥静动载试验,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。用静载响应交叉检查环境振动识别出的变化,https://zenodo.org/records/15497673,,页面,访问条款,,,,Route 345 请用 v2。作者已修正 v1 将多个场景应变错误取自同一场景的问题,,2026-12-18
-Bergsøysund 浮桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按风浪条件分层分析环境与结构响应的关系,https://zenodo.org/records/8051201,,页面,访问条款,,,,发布文件为 2 Hz 与 10 Hz，风浪和浮托边界与陆上桥梁不同,,2026-12-18
-Gjemnessund 桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。对齐长期风况与加速度，用不同时期检验稳定性,https://zenodo.org/records/5979695,,页面,访问条款,,,,发布文件为 2 Hz 与 10 Hz，不能替代 200 Hz 原采样记录,,2026-12-18
-瑞典钢桥监测,桥梁实测与结构基准,数据与算例,数据与算例,Vänersborg 铁路开启桥。按 64 次开桥事件比较已确认断裂前、中、后的信号,https://zenodo.org/records/8300495,,页面,访问条款,,,,,,2026-12-18
-混凝土箱梁桥荷载试验,桥梁实测与结构基准,数据与算例,数据与算例,荷载试验与监测。先区分已知荷载和运营事件再作对照,https://zenodo.org/records/18860209,,页面,访问条款,,,,,,2026-12-18
-FHWA NBI,桥梁实测与结构基准,数据与算例,数据与算例,桥梁资产清单。按年度核对字段定义与编码变化，研究桥龄和状态分布,https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm,,页面,访问条款,,,,,,2026-12-18
-Z24 桥试验,桥梁实测与结构基准,数据与算例,数据与算例,瑞士斜交预应力混凝土箱梁桥。对照长期温变与拆除前的分阶段损伤试验,https://bwk.kuleuven.be/bwm/z24,,页面,非商业研究,https://bwk.kuleuven.be/bwm/z24,,,KU Leuven 限非商业研究，需登记、致谢并引用相关论文，不得转交第三方,,2026-12-18
-openLAB 损伤加载,桥梁实测与结构基准,数据与算例,数据与算例,对比不同损伤阶段的激振与振动速度，按轨道车辆位置区分通过事件,https://zenodo.org/records/18546379,,页面,访问条款,,,,,,2026-12-18
-openLAB 混凝土硬化,桥梁实测与结构基准,数据与算例,数据与算例,跟踪施工期温度和加速度，研究早龄期混凝土动力特性演变,https://zenodo.org/records/12735389,,页面,访问条款,,,,公开上传部分为 49 天，不能按整个施工期连续数据使用,,2026-12-18
-FLOOD-SHAB 斜拉桥,桥梁实测与结构基准,数据与算例,数据与算例,对齐水文事件、索力和模态指标，识别环境扰动和缺测,https://zenodo.org/records/20443860,,页面,访问条款,,,,约半小时一条特征记录，不含原始加速度时程。水位是上游代理量,,2026-12-18
-钢桁架缩尺试验,桥梁实测与结构基准,数据与算例,数据与算例,根据缩尺试件的应变与位移比较不同构件缺失后的传力变化,https://zenodo.org/records/15658671,,页面,访问条款,,,,属于实验室数据，外推前核查相似准则、支承和加载条件,,2026-12-18
-桁架桥连续倒塌案例库,桥梁实测与结构基准,数据与算例,数据与算例,按桥型、初始损伤、破坏传播与后果检索历史案例，建立待验证的场景集合,https://zenodo.org/records/8154618,,页面,访问条款,,,,案例字段不提供可直接标定触发阈值的同步传感器波形,,2026-12-18
-6 米钢桁架振动基准,桥梁实测与结构基准,数据与算例,数据与算例,Q235 简支桁架模型。比较激振器与两轴车下 16 个结构状态的加速度或位移,https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset,,仓库,Apache-2.0,https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset/blob/main/LICENSE,,,数据下载位于仓库说明，仓库许可与外部数据使用条件分别核对,,2026-12-18
-Munich 试验桥样例,桥梁实测与结构基准,数据与算例,数据与算例 · Python · MATLAB 依赖,复现一次加载试验的加速度、应变、力和倾角时程，用 Python 或 MATLAB 核对读数,https://github.com/imcs-compsim/munich-bridge-data,,仓库,MIT,https://github.com/imcs-compsim/munich-bridge-data/blob/main/LICENSE,,,仓库只含一组样例，完整数据另向作者申请,,2026-12-18
-CODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,混凝土桥梁多标签病害图像，训练前核对标注粒度与许可,https://zenodo.org/records/2620293,,页面,访问条款,,,,,,2026-12-18
-SegCODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,源于 CODEBRIM 的裂缝分割标注，勿将两者当独立外测,https://zenodo.org/records/10071534,,页面,访问条款,,,,,,2026-12-18
-dacl10k Toolkit,巡检、管网与灾害数据,示例与原型,Python,按上游说明取得桥检数据并复用标注与评估工具,https://github.com/phiyodr/dacl10k-toolkit,,仓库,待核,,,,,,2026-12-18
-Bridge Crack Dataset,巡检、管网与灾害数据,数据与算例,数据与算例,桥梁裂缝图像。按原始来源分组，避免邻近裁片跨集合,https://zenodo.org/records/17905739,,页面,访问条款,,,,,,2026-12-18
-FIND 裂缝融合图像,巡检、管网与灾害数据,数据与算例,数据与算例,比较融合图像对裂缝识别的增益，核查原图与衍生图对应关系,https://zenodo.org/records/6383044,,页面,访问条款,,,,,,2026-12-18
-桥梁无人机激光点云,巡检、管网与灾害数据,数据与算例,数据与算例,航测点云。检查遮挡与密度对构件提取的影响,https://zenodo.org/records/18531104,,页面,访问条款,,,,,,2026-12-18
-桥梁合成三维点云,巡检、管网与灾害数据,数据与算例,数据与算例,合成数据。仅用于预训练或算法测试，单列真实点云上的结果,https://zenodo.org/records/18593422,,页面,访问条款,,,,,,2026-12-18
-BattLeDIM,巡检、管网与灾害数据,数据与算例,数据与算例,供水漏损仿真基准。比较泄漏定位偏差、误报与首次检出延迟,https://zenodo.org/records/4017659,,页面,访问条款,,,,,,2026-12-18
-BattLeDIM 评测程序,巡检、管网与灾害数据,数据与算例,数据与算例,固定版本的评测代码与数据生成器，检查与所选数据的对应关系,https://zenodo.org/records/6962143,,页面,访问条款,,,,,,2026-12-18
-SWMM 排水与入渗池模型,巡检、管网与灾害数据,数据与算例,数据与算例,模型文件。复核降雨、入渗边界和节点积水，勿作本地实测,https://zenodo.org/records/19606749,,页面,访问条款,,,,,,2026-12-18
-USGS 地震目录,巡检、管网与灾害数据,数据与算例,数据与算例,检索地震事件时间、位置与震级，注意目录不提供桥址实测响应,https://earthquake.usgs.gov/earthquakes/search/,,页面,访问条款,,,,,,2026-12-18
-PEER NGA-West2,巡检、管网与灾害数据,数据与算例,数据与算例,按场地和震源参数选强震记录，下载需遵守账户及使用条款,https://ngawest2.berkeley.edu/,,页面,平台条款,,,,,,2026-12-18
-Firemodels EXP,巡检、管网与灾害数据,数据与算例,数据与算例,对照火灾试验测点和 FDS 模拟结果，检查仪器位置与时间对齐,https://github.com/firemodels/exp,,仓库,NIST 声明,https://github.com/firemodels/exp/blob/master/LICENSE.md,,,,,2026-12-18
+﻿名称,方向,类别,入口,研究用途,直达链接,功能对照,核查方式,许可线索,条款入口,安装包,发行页,说明,归档,核对日期,变动,版本或记录号,收录理由,证据
+pyOMA2,结构健康监测与模态,软件与库,Python,从多通道环境振动识别频率、阻尼和振型，比较 FDD 与 SSI 稳定图,https://github.com/dagghe/pyOMA2,ARTeMIS,仓库,MIT,https://github.com/dagghe/pyOMA2/blob/main/LICENSE,pyOMA-2,https://pypi.org/project/pyoma-2/,,,2026-12-18,,,,
+pyOMA,结构健康监测与模态,软件与库,Python,处理多测次环境激励记录，复核参考测点与模态拼接,https://github.com/pyOMA-dev/pyOMA,ARTeMIS,仓库,GPL 系列,https://github.com/pyOMA-dev/pyOMA/blob/master/LICENSE,,,,,2026-12-18,,,,
+pyomac,结构健康监测与模态,软件与库,Python,用协方差驱动子空间辨识交叉核对桥梁模态,https://github.com/ajansen-tub/pyomac,,仓库,MIT,https://github.com/ajansen-tub/pyomac/blob/main/LICENSE,pyomac,https://pypi.org/project/pyomac/,,,2026-12-18,,,,
+pyFRF,结构健康监测与模态,软件与库,Python,从力锤输入与加速度输出估计频响和相干性,https://pypi.org/project/pyFRF/,LMS Test.Lab,页面,待核,,pyFRF,https://pypi.org/project/pyFRF/,,,2026-12-18,,,,
+pyEMA,结构健康监测与模态,软件与库,Python,通过频响函数拟合试验模态，检查与环境激励结果的差别,https://pypi.org/project/pyEMA/,,页面,待核,,pyEMA,https://pypi.org/project/pyEMA/,,,2026-12-18,,,,
+pyFBS,结构健康监测与模态,软件与库,Python,在频域连接试验和数值子结构，复核接口方向与自由度,https://pypi.org/project/pyFBS/,,页面,待核,,pyFBS,https://pypi.org/project/pyFBS/,,,2026-12-18,,,,
+sdynpy,结构健康监测与模态,软件与库,Python,整理振动试验几何、时程和模态，对照 MAC 与频响,https://github.com/sandialabs/sdynpy,,仓库,GPL 系列,https://github.com/sandialabs/sdynpy/blob/main/LICENSE,,,,,2026-12-18,,,,
+SciPy,结构健康监测与模态,软件与库,Python,滤波、Welch 功率谱与峰值识别，复核拉索频峰间距,https://github.com/scipy/scipy,MATLAB Signal Processing,仓库,见原文,https://github.com/scipy/scipy/blob/main/LICENSE.txt,scipy,https://pypi.org/project/scipy/,,,2026-12-18,,,,
+ObsPy,结构健康监测与模态,软件与库,Python,读取 MiniSEED、校对地震事件时间窗与仪器响应,https://github.com/obspy/obspy,,仓库,GPL 系列,https://github.com/obspy/obspy/blob/master/LICENSE.txt,obspy,https://pypi.org/project/obspy/,,,2026-12-18,,,,
+PyWavelets,结构健康监测与模态,软件与库,Python,用连续小波追踪车辆过桥时的瞬态频带,https://github.com/PyWavelets/pywt,MATLAB Wavelet,仓库,见原文,https://github.com/PyWavelets/pywt/blob/main/LICENSE,PyWavelets,https://pypi.org/project/pywavelets/,,,2026-12-18,,,,
+PyEMD,结构健康监测与模态,软件与库,Python,对非平稳信号做经验模态分解，检查端点效应,https://github.com/laszukdawid/PyEMD,,仓库,Apache 系列,https://github.com/laszukdawid/PyEMD/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+librosa,结构健康监测与模态,软件与库,Python,提取冲击声的时频特征，先校对采样率与幅值归一化,https://github.com/librosa/librosa,,仓库,ISC,https://github.com/librosa/librosa/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+python-control,结构健康监测与模态,软件与库,Python,建立状态空间模型，比较阻尼器参数对结构响应的影响,https://github.com/python-control/python-control,Simulink,仓库,见原文,https://github.com/python-control/python-control/blob/main/LICENSE,,,,,2026-12-18,,,,
+FilterPy,结构健康监测与模态,软件与库,Python,用卡尔曼滤波融合低频位移与高频加速度，记录噪声假设,https://github.com/rlabbe/filterpy,,仓库,MIT,https://github.com/rlabbe/filterpy/blob/master/LICENSE,filterpy,https://pypi.org/project/filterpy/,,,2026-12-18,,,,
+pyKalman,结构健康监测与模态,软件与库,Python,对含缺测的状态序列做平滑，区分在线估计与事后平滑,https://github.com/pykalman/pykalman,,仓库,BSD 系列,https://github.com/pykalman/pykalman/blob/main/LICENSE,,,,,2026-12-18,,,,
+RTKLIB,结构健康监测与模态,软件与库,命令行 · 图形界面,处理 GNSS 基线和定位结果，核查桥塔长期位移,https://github.com/tomojitakasu/RTKLIB,Trimble Business Center,仓库,待核,,,,,,2026-12-18,,,,
+pyfar,结构健康监测与模态,软件与库,Python,处理声学扫频与脉冲响应，检查传递函数和反射时延，用于台架声振交叉试验,https://github.com/pyfar/pyfar,,仓库,MIT,https://github.com/pyfar/pyfar/blob/main/LICENSE,pyfar,https://pypi.org/project/pyfar/,,,2026-12-18,,,,
+OpenModal,结构健康监测与模态,软件与库,Python · 图形界面,从几何、量测到振型动画复核实验模态分析流程,https://github.com/openmodal/OpenModal,,仓库,GPL-3.0,https://github.com/openmodal/OpenModal/blob/master/LICENSE,,,作者注明已停止活跃开发，复现旧项目时隔离环境,,2026-12-18,,,,
+CAFDA-SHM,结构健康监测与模态,示例与原型,命令行,用 R 与 Quarto 复算 KW51 桥模态频率的协变量调整与函数型数据分析,https://github.com/wittenberg/CAFDA-SHM_code,,仓库,MIT,https://github.com/wittenberg/CAFDA-SHM_code/blob/main/LICENSE,,,核对 Mode06 对应关系，保留数据提取脚本、包版本和中间结果,,2026-12-18,,,,
+PySensors,布点与同步采集,软件与库,Python,给定通道预算，分别按响应重构和状态分类选点。用未见过的工况比较跨中、支点和算法方案,https://github.com/dynamicslab/pysensors,,仓库,MIT,https://github.com/dynamicslab/pysensors/blob/master/LICENSE,python-sensors,https://pypi.org/project/python-sensors/,安装包名为 python-sensors。仅在训练集选点与建基，不要提前使用测试桥数据,,2026-12-18,,,,
+ETH 模态布点工具,布点与同步采集,示例与原型,MATLAB 依赖,用同一振型矩阵比较模态动能、有效独立和信息熵方法，检查近邻点扎堆与 MAC,https://github.com/ETH-IBK-SMECH/Optimal-Sensor-Placement,,仓库,待核,,,,MATLAB 研究代码，先看引用要求并另核再利用许可,,2026-12-18,,,,
+OptiSens,布点与同步采集,软件与库,Python · MATLAB 依赖,用导波传播模型优化激励器与传感器位置，比较板件的损伤定位不确定性,https://github.com/scanteroch/OptiSens,,仓库,MIT,https://github.com/scanteroch/OptiSens/blob/master/LICENSE,,,适合超声导波研究。换材料、几何和边界后要重新建模,,2026-12-18,,,,
+PyMeasure,布点与同步采集,软件与库,Python · 图形界面,组织台架仪器扫频、负载与重复试验，归档压电输出及仪器量程,https://github.com/pymeasure/pymeasure,,仓库,MIT,https://github.com/pymeasure/pymeasure/blob/master/LICENSE.txt,pymeasure,https://pypi.org/project/pymeasure/,核对具体仪器驱动与校准证书,,2026-12-18,,,,
+liblsl,布点与同步采集,软件与库,开发库,为实验室异构采集设备建立带时间戳的数据流，用同一脉冲检查通道间时差,https://github.com/sccn/liblsl,,仓库,MIT,https://github.com/sccn/liblsl/blob/dev/LICENSE,,,软件时间校正不能证明传感器实际同步精度,,2026-12-18,,,,
+pylsl,布点与同步采集,软件与库,Python,用 Python 对齐采样流和加载事件标记，保留源时间与接收时间,https://github.com/labstreaminglayer/pylsl,,仓库,MIT,https://github.com/labstreaminglayer/pylsl/blob/main/LICENSE,pylsl,https://pypi.org/project/pylsl/,部分平台需单独安装 liblsl,,2026-12-18,,,,
+LabRecorder,布点与同步采集,软件与库,图形界面,将多路 LSL 采样流和试验标记写入同一个 XDF 文件，供离线回放,https://github.com/labstreaminglayer/App-LabRecorder,,仓库,MIT,https://github.com/labstreaminglayer/App-LabRecorder/blob/master/LICENSE,,,,,2026-12-18,,,,
+pyxdf,布点与同步采集,软件与库,Python,读取 XDF 各通道时间戳、测值和元数据，比较校时前后丢帧与漂移,https://github.com/xdf-modules/pyxdf,,仓库,BSD-2-Clause,https://github.com/xdf-modules/pyxdf/blob/main/LICENSE,pyxdf,https://pypi.org/project/pyxdf/,,,2026-12-18,,,,
+h5py,布点与同步采集,软件与库,Python,逐组查看 Hell Bridge 和 Route 345 的 HDF5 通道、属性及维度，分块读取长记录,https://github.com/h5py/h5py,,仓库,BSD-3-Clause,https://github.com/h5py/h5py/blob/master/LICENSE,h5py,https://pypi.org/project/h5py/,,,2026-12-18,,,,
+npTDMS,布点与同步采集,软件与库,Python,读入 NI 采集的 TDMS 文件，核对量程换算、起始时间、采样间隔与组名,https://github.com/adamreeve/npTDMS,,仓库,GPL-3.0,https://github.com/adamreeve/npTDMS/blob/master/COPYING,nptdms,https://pypi.org/project/nptdms/,,,2026-12-18,,,,
+pyuff,布点与同步采集,软件与库,Python,用 UFF 交换模态试验数据，往返核对节点编号、自由度和频响函数,https://github.com/ladisk/pyuff,,仓库,MIT,https://github.com/ladisk/pyuff/blob/main/LICENSE,pyuff,https://pypi.org/project/pyuff/,,,2026-12-18,,,,
+cantools,布点与同步采集,软件与库,Python · 命令行,按 DBC 解码授权试验车辆的 CAN 记录，用轴速等通道与桥上响应配对,https://github.com/cantools/cantools,,仓库,MIT,https://github.com/cantools/cantools/blob/master/LICENSE,cantools,https://pypi.org/project/cantools/,,,2026-12-18,,,,
+rosbag2,布点与同步采集,软件与库,命令行 · 开发库,记录与回放 ROS 2 巡检机器人相机、惯导和位姿消息，复核丢帧及消息顺序,https://github.com/ros2/rosbag2,,仓库,Apache-2.0,https://github.com/ros2/rosbag2/blob/rolling/LICENSE,,,,,2026-12-18,,,,
+MCAP,布点与同步采集,软件与库,Python · 开发库,按时间与主题截取桥检机器人记录，把关键帧和惯导数据定位到同一事件窗口,https://github.com/foxglove/mcap,,仓库,MIT,https://github.com/foxglove/mcap/blob/main/LICENSE,mcap,https://pypi.org/project/mcap/,,,2026-12-18,,,,
+LTBP 现场研究规程,布点与同步采集,在线资源,网页资料,查构件编号、测量局部原点、冲击回波方法。专题附三个章节的 PDF 页码直达链接,https://rosap.ntl.bts.gov/view/dot/35722,,页面,访问条款,,,,FHWA-HRT-16-007，2016 年第 1 版。用于研究设计，实际项目另核适用规范,,2026-12-18,,,,
+康涅狄格州桥梁长期监测,布点与同步采集,在线资源,网页资料,参照监测网络的长期运行经验，编写传感器数据格式、噪声与校验要求,https://rosap.ntl.bts.gov/view/dot/28410,,页面,访问条款,,,,第 7 卷为系统设计与数据规格研究报告,,2026-12-18,,,,
+Galena Creek 监测系统,布点与同步采集,在线资源,网页资料,查阅在役桥梁地震监测、辅助传感与事件报告的实桥布设案例,https://rosap.ntl.bts.gov/view/dot/64360,,页面,访问条款,,,,报告含传感器布置与安装说明，未将其视为可下载的地震实测波形集,,2026-12-18,,,,
+ruptures,传感器质量与异常,软件与库,Python,在历史序列中定位均值、方差或趋势变化，回查设备更换记录,https://github.com/deepcharles/ruptures,,仓库,BSD 系列,https://github.com/deepcharles/ruptures/blob/master/LICENSE,ruptures,https://pypi.org/project/ruptures/,,,2026-12-18,,,,
+River,传感器质量与异常,软件与库,Python,在线跟踪数据分布漂移，比较季节变化与异常偏移,https://github.com/online-ml/river,,仓库,BSD 系列,https://github.com/online-ml/river/blob/main/LICENSE,river,https://pypi.org/project/river/,,,2026-12-18,,,,
+PyOD,传感器质量与异常,软件与库,Python,对跨传感器特征做离群检测，分工况检查误报率,https://github.com/yzhao062/pyod,,仓库,BSD 系列,https://github.com/yzhao062/pyod/blob/master/LICENSE,pyod,https://pypi.org/project/pyod/,,,2026-12-18,,,,
+tsfresh,传感器质量与异常,软件与库,Python,按传感器和时间窗提取振动统计量，筛选前隔离测试桥,https://github.com/blue-yonder/tsfresh,,仓库,见原文,https://github.com/blue-yonder/tsfresh/blob/main/LICENSE.txt,tsfresh,https://pypi.org/project/tsfresh/,,,2026-12-18,,,,
+sktime,传感器质量与异常,软件与库,Python,统一时序分类、预测和滚动验证，避免训练集泄漏,https://github.com/sktime/sktime,,仓库,BSD 系列,https://github.com/sktime/sktime/blob/main/LICENSE,sktime,https://pypi.org/project/sktime/,,,2026-12-18,,,,
+Darts,传感器质量与异常,软件与库,Python,比较多变量预测基线，建立温度与挠度的条件预测区间,https://github.com/unit8co/darts,,仓库,Apache 系列,https://github.com/unit8co/darts/blob/master/LICENSE,darts,https://pypi.org/project/darts/,,,2026-12-18,,,,
+STUMPY,传感器质量与异常,软件与库,Python,用矩阵剖面查找重复车致波形和异常片段,https://github.com/stumpy-dev/stumpy,,仓库,BSD 系列,https://github.com/stumpy-dev/stumpy/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+aeon,传感器质量与异常,软件与库,Python,比较振动序列分类器，按桥梁和监测时段分组验证,https://github.com/aeon-toolkit/aeon,,仓库,BSD 系列,https://github.com/aeon-toolkit/aeon/blob/main/LICENSE,,,,,2026-12-18,,,,
+tslearn,传感器质量与异常,软件与库,Python,用动态时间规整对齐车致响应，核查是否扭曲真实时差,https://github.com/tslearn-team/tslearn,,仓库,BSD 系列,https://github.com/tslearn-team/tslearn/blob/main/LICENSE,,,,,2026-12-18,,,,
+PyPOTS,传感器质量与异常,软件与库,Python,比较多变量缺失值插补，保留原始掩码和人工遮挡测试,https://github.com/WenjieDu/PyPOTS,,仓库,见原文,https://github.com/WenjieDu/PyPOTS/blob/main/LICENSE,,,,,2026-12-18,,,,
+Merlion,传感器质量与异常,软件与库,Python,统一比较预测与异常检测器，关注事件级误报和检测时延,https://github.com/salesforce/Merlion,,仓库,见原文,https://github.com/salesforce/Merlion/blob/main/LICENSE,,,已归档，适合复现实验。,已归档,2026-12-18,,,,
+Pandera,传感器质量与异常,软件与库,Python,验收点位编号、时间戳、量纲与取值范围，隔离异常批次,https://github.com/unionai-oss/pandera,,仓库,MIT,https://github.com/unionai-oss/pandera/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+Great Expectations,传感器质量与异常,软件与库,Python,将采集完整率、重复记录等规则写成可复核的数据检查,https://github.com/fivetran/great_expectations,,仓库,Apache 系列,https://github.com/fivetran/great_expectations/blob/develop/LICENSE,,,,,2026-12-18,,,,
+lifelines,传感器质量与异常,软件与库,Python,对未失效设备保留删失标志，估计传感器服役寿命,https://github.com/CamDavidsonPilon/lifelines,,仓库,MIT,https://github.com/CamDavidsonPilon/lifelines/blob/master/LICENSE,,,,,2026-12-18,,,,
+scikit-survival,传感器质量与异常,软件与库,Python,把设备批次、环境和维修特征纳入生存模型,https://github.com/sebp/scikit-survival,,仓库,GPL 系列,https://github.com/sebp/scikit-survival/blob/main/COPYING,scikit-survival,https://pypi.org/project/scikit-survival/,,,2026-12-18,,,,
+resampy,传感器质量与异常,软件与库,Python,将多采样率信号重采样至统一网格，用已知波形复核滤波衰减与边界误差,https://github.com/bmcfee/resampy,,仓库,ISC,https://github.com/bmcfee/resampy/blob/main/LICENSE.md,resampy,https://pypi.org/project/resampy/,先检查原始时标和缺口。重采样无法还原缺失的高频成分,,2026-12-18,,,,
+rainflow,疲劳与结构耐久,软件与库,Python,将应力或应变历程转成雨流循环，保留幅值与均值,https://github.com/iamlikeme/rainflow,,仓库,MIT,https://github.com/iamlikeme/rainflow/blob/main/LICENSE.txt,rainflow,https://pypi.org/project/rainflow/,,,2026-12-18,,,,
+fatpack,疲劳与结构耐久,软件与库,Python,分级应力循环并结合选定的 S–N 曲线估计疲劳损伤,https://github.com/Gunnstein/fatpack,,仓库,ISC,https://github.com/Gunnstein/fatpack/blob/master/LICENSE,fatpack,https://pypi.org/project/fatpack/,,,2026-12-18,,,,
+pyLife,疲劳与结构耐久,软件与库,Python,复核载荷谱、材料与寿命估算，记录曲线适用范围,https://github.com/boschresearch/pylife,nCode,仓库,Apache 系列,https://github.com/boschresearch/pylife/blob/develop/LICENSE,pylife,https://pypi.org/project/pylife/,,,2026-12-18,,,,
+py-fatigue,疲劳与结构耐久,软件与库,Python,对比疲劳循环计数与裂纹扩展模型，显式标出材料参数,https://github.com/OWI-Lab/py_fatigue,,仓库,GPL 系列,https://github.com/OWI-Lab/py_fatigue/blob/develop/LICENSE,,,,,2026-12-18,,,,
+reliability,疲劳与结构耐久,软件与库,Python,拟合失效时间分布，比较检修数据的删失处理,https://github.com/MatthewReid854/reliability,,仓库,LGPL 系列,https://github.com/MatthewReid854/reliability/blob/master/LICENSE,,,,,2026-12-18,,,,
+OpenTURNS,疲劳与结构耐久,软件与库,Python,计算小失效概率与可靠指标，做输入相关性敏感性分析,https://github.com/openturns/openturns,'@RISK,仓库,BSD 系列,https://github.com/openturns/openturns/blob/master/LICENSE,,,,,2026-12-18,,,,
+UQpy,疲劳与结构耐久,软件与库,Python,用抽样和代理模型传播荷载、材料及模型不确定性,https://github.com/SURGroup/UQpy,,仓库,MIT,https://github.com/SURGroup/UQpy/blob/main/LICENSE,,,,,2026-12-18,,,,
+Chaospy,疲劳与结构耐久,软件与库,Python,用多项式混沌和数值积分估计响应分布,https://github.com/jonathf/chaospy,,仓库,见原文,https://github.com/jonathf/chaospy/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+SALib,疲劳与结构耐久,软件与库,Python,对索力、刚度、阻尼等参数做 Morris 筛选和 Sobol 分解,https://github.com/SALib/SALib,,仓库,MIT,https://github.com/SALib/SALib/blob/main/LICENSE.md,SALib,https://pypi.org/project/SALib/,,,2026-12-18,,,,
+OpenSees,桥梁结构与车桥耦合,软件与库,命令行,用 Tcl 建立纤维截面、支座及桩土非线性模型做时程分析,https://github.com/OpenSees/OpenSees,MIDAS Civil / SAP2000,仓库,UC 条款,https://github.com/OpenSees/OpenSees/blob/master/COPYRIGHT,,,商用再分发和云端集成请先阅读 UC 条款。,,2026-12-18,,,,
+OpenSeesPy,桥梁结构与车桥耦合,软件与库,Python,批量改变桥墩、拉索和支座参数，输出地震响应与包络,https://github.com/zhuminjie/OpenSeesPy,MIDAS Civil / SAP2000,仓库,UC 条款,https://github.com/zhuminjie/OpenSeesPy/blob/openseespy/COPYRIGHT,openseespy,https://pypi.org/project/openseespy/,商用再分发和云端集成请先阅读 UC 条款。,,2026-12-18,,,,
+opstool,桥梁结构与车桥耦合,软件与库,Python,组织 OpenSeesPy 模型、结果存储和响应动画,https://github.com/yexiang92/opstool,,仓库,待核,,opstool,https://pypi.org/project/opstool/,,,2026-12-18,,,,
+opsvis,桥梁结构与车桥耦合,软件与库,Python,快速检查 OpenSeesPy 构件局部轴、变形和内力图,https://github.com/sewkokot/opsvis,,仓库,GPL 系列,https://github.com/sewkokot/opsvis/blob/master/LICENSE,opsvis,https://pypi.org/project/opsvis/,,,2026-12-18,,,,
+ospgrillage,桥梁结构与车桥耦合,软件与库,Python,建立桥面梁格并布置移动车辆，提取横向分布和包络,https://github.com/ssp-research/ospgrillage,MIDAS Civil,仓库,MIT,https://github.com/ssp-research/ospgrillage/blob/main/LICENSE.md,ospgrillage,https://pypi.org/project/ospgrillage/,,,2026-12-18,,,,
+PyCBA,桥梁结构与车桥耦合,软件与库,Python,用连续梁影响线筛选最不利车列位置，复核支反力,https://github.com/ccaprani/pycba,,仓库,AGPL 系列,https://github.com/ccaprani/pycba/blob/main/LICENSE,PyCBA,https://pypi.org/project/pycba/,,,2026-12-18,,,,
+PyNite,桥梁结构与车桥耦合,软件与库,Python,用三维杆系或板单元复核简化桥架和支架的静力响应,https://github.com/JWock82/Pynite,SAP2000,仓库,MIT,https://github.com/JWock82/Pynite/blob/main/LICENSE,PyNiteFEA,https://pypi.org/project/pynitefea/,,,2026-12-18,,,,
+anaStruct,桥梁结构与车桥耦合,软件与库,Python,快速建立平面框架，手算核对支座反力与弯矩,https://github.com/anastruct/anaStruct,,仓库,LGPL 系列,https://github.com/anastruct/anaStruct/blob/master/LICENSE.txt,anastruct,https://pypi.org/project/anastruct/,,,2026-12-18,,,,
+pyFrame3DD,桥梁结构与车桥耦合,软件与库,Python,分析空间梁系的静力和模态结果，检查节点、质量和局部轴,https://github.com/NLRWindSystems/pyFrame3DD,,仓库,GPL 系列,https://github.com/NLRWindSystems/pyFrame3DD/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+XC,桥梁结构与车桥耦合,软件与库,Python,参数化建立土木结构模型并组织构件验算,https://github.com/xcfem/xc,,仓库,待核,,,,,,2026-12-18,,,,
+sectionproperties,桥梁结构与车桥耦合,软件与库,Python,计算异形桥梁截面的面积、惯性矩、扭转常数与应力,https://github.com/robbievanleeuwen/section-properties,,仓库,MIT,https://github.com/robbievanleeuwen/section-properties/blob/master/LICENSE,sectionproperties,https://pypi.org/project/sectionproperties/,,,2026-12-18,,,,
+concreteproperties,桥梁结构与车桥耦合,软件与库,Python,分析钢筋混凝土截面的开裂、弯矩曲率和承载力,https://github.com/robbievanleeuwen/concrete-properties,,仓库,MIT,https://github.com/robbievanleeuwen/concrete-properties/blob/master/LICENSE,concreteproperties,https://pypi.org/project/concreteproperties/,,,2026-12-18,,,,
+structuralcodes,桥梁结构与车桥耦合,软件与库,Python,按实现的设计规范复算混凝土材料与截面响应，核对规范版本,https://github.com/fib-international/structuralcodes,,仓库,Apache 系列,https://github.com/fib-international/structuralcodes/blob/main/LICENSE,,,,,2026-12-18,,,,
+Project Chrono,桥梁结构与车桥耦合,软件与库,命令行 · Python,模拟车辆悬架与轮地接触，向桥面模型传递轮载,https://github.com/projectchrono/chrono,ADAMS,仓库,见原文,https://github.com/projectchrono/chrono/blob/main/LICENSE,,,,,2026-12-18,,,,
+MBDyn,桥梁结构与车桥耦合,软件与库,命令行,构建柔性多体动力系统，比较轮轴和悬架的动态传力,https://www.mbdyn.org/,ADAMS,页面,待核,,,,,,2026-12-18,,,,
+OpenSees VBI,桥梁结构与车桥耦合,示例与原型,Python,对照车桥相互作用的 Python 示例，复查车辆、桥梁和接触自由度,https://github.com/MTalebi/OpenSees-VBI-Simulation,,仓库,MIT,https://github.com/MTalebi/OpenSees-VBI-Simulation/blob/main/LICENSE,,,,,2026-12-18,,,,
+TTB-2D,桥梁结构与车桥耦合,示例与原型,MATLAB 依赖,研究二维列车、轨道与桥梁耦合示例，运行前核对 MATLAB 依赖,https://github.com/DanielCanteroNTNU/TTB-2D,,仓库,GPL 系列,https://github.com/DanielCanteroNTNU/TTB-2D/blob/main/LICENSE,,,,,2026-12-18,,,,
+CalculiX,有限元与多物理场,软件与库,命令行,用实体单元检查支座接触、加劲肋和连接局部应力,https://www.calculix.de/,Abaqus,页面,待核,,,,,,2026-12-18,,,,
+Code_Aster,有限元与多物理场,软件与库,命令行,组织材料非线性、接触和热力耦合算例，对照试验边界,https://code-aster.org/,ANSYS / Abaqus,页面,待核,,,,,,2026-12-18,,,,
+Elmer FEM,有限元与多物理场,软件与库,命令行 · 图形界面,用耦合场求解器分析热、弹性与电场响应,https://github.com/ElmerCSC/elmerfem,COMSOL,仓库,LGPL 系列,https://github.com/ElmerCSC/elmerfem/blob/devel/LICENSE.md,,,,,2026-12-18,,,,
+Kratos Multiphysics,有限元与多物理场,软件与库,Python,组合结构、接触和流体求解模块，构造自定义多物理问题,https://github.com/KratosMultiphysics/Kratos,ANSYS,仓库,待核,,,,,,2026-12-18,,,,
+NGSolve,有限元与多物理场,软件与库,Python,用弱式表达自定义结构和波动方程,https://github.com/NGSolve/ngsolve,COMSOL,仓库,LGPL 系列,https://github.com/NGSolve/ngsolve/blob/master/LICENSE,,,,,2026-12-18,,,,
+FEniCSx,有限元与多物理场,软件与库,Python,用 DOLFINx 开发弱式求解器和损伤反演原型,https://github.com/FEniCS/dolfinx,COMSOL,仓库,GPL 系列,https://github.com/FEniCS/dolfinx/blob/main/COPYING,,,,,2026-12-18,,,,
+MOOSE,有限元与多物理场,软件与库,命令行,用输入文件组合相场、热传导与固体力学模块,https://github.com/idaholab/moose,,仓库,LGPL 系列,https://github.com/idaholab/moose/blob/next/LICENSE,,,,,2026-12-18,,,,
+MFEM,有限元与多物理场,软件与库,开发库,搭建高阶和并行有限元试验，比较网格与阶次误差,https://github.com/mfem/mfem,,仓库,BSD 系列,https://github.com/mfem/mfem/blob/master/LICENSE,,,,,2026-12-18,,,,
+PyMFEM,有限元与多物理场,软件与库,Python,在 Python 中调用 MFEM 的网格和有限元空间,https://github.com/mfem/PyMFEM,,仓库,BSD 系列,https://github.com/mfem/PyMFEM/blob/main/LICENSE,,,,,2026-12-18,,,,
+FreeFEM,有限元与多物理场,软件与库,命令行,用脚本快速验证弱式边界与多场耦合算例,https://github.com/FreeFem/FreeFem-sources,COMSOL,仓库,LGPL 系列,https://github.com/FreeFem/FreeFem-sources/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+SfePy,有限元与多物理场,软件与库,Python,以压电弹性示例为起点核对材料矩阵、极化方向与电极边界,https://github.com/sfepy/sfepy,COMSOL,仓库,见原文,https://github.com/sfepy/sfepy/blob/master/LICENSE,,,,,2026-12-18,,,,
+GetFEM,有限元与多物理场,软件与库,Python,组织多材料接触、摩擦约束和非线性方程组,https://github.com/getfem/getfem,,仓库,LGPL 系列,https://github.com/getfem/getfem/blob/master/COPYING,,,,,2026-12-18,,,,
+Akantu,有限元与多物理场,软件与库,Python · 开发库,研究界面破坏、黏聚单元与裂纹扩展,https://akantu.ch/,,页面,待核,,,,,,2026-12-18,,,,
+deal.II,有限元与多物理场,软件与库,开发库,开发自适应网格和分布式有限元研究程序,https://github.com/dealii/dealii,,仓库,LGPL 系列,https://github.com/dealii/dealii/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+JAX-FEM,有限元与多物理场,软件与库,Python,用自动微分求材料或刚度参数的灵敏度，先核对有限差分,https://github.com/deepmodeling/jax-fem,,仓库,GPL 系列,https://github.com/deepmodeling/jax-fem/blob/main/LICENSE,,,,,2026-12-18,,,,
+Gmsh,网格与仿真后处理,软件与库,Python · 命令行 · 图形界面,网格剖分并标记支座、荷载面和材料分组,https://gmsh.info/,HyperMesh,页面,待核,,gmsh,https://pypi.org/project/gmsh/,,,2026-12-18,,,,
+pygmsh,网格与仿真后处理,软件与库,Python,按桥梁几何参数批量生成 Gmsh 几何与网格,https://github.com/nschloe/pygmsh,,仓库,GPL 系列,https://github.com/nschloe/pygmsh/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+meshio,网格与仿真后处理,软件与库,Python · 命令行,转换网格格式，在往返测试中检查物理组、单元序与单位,https://github.com/nschloe/meshio,,仓库,MIT,https://github.com/nschloe/meshio/blob/main/LICENSE.txt,meshio,https://pypi.org/project/meshio/,,,2026-12-18,,,,
+Netgen,网格与仿真后处理,软件与库,Python · 图形界面,从实体几何生成四面体网格，向 NGSolve 传递区域边界,https://github.com/NGSolve/netgen,,仓库,LGPL 系列,https://github.com/NGSolve/netgen/blob/master/LICENSE,,,,,2026-12-18,,,,
+TetGen,网格与仿真后处理,软件与库,命令行,从闭合表面生成四面体，核查标记与狭缝质量,https://wias-berlin.de/software/tetgen/,,页面,待核,,,,,,2026-12-18,,,,
+PyVista,网格与仿真后处理,软件与库,Python,绘制应力云图、切片与变形动画，标明放大倍数,https://github.com/pyvista/pyvista,Tecplot,仓库,MIT,https://github.com/pyvista/pyvista/blob/main/LICENSE,pyvista,https://pypi.org/project/pyvista/,,,2026-12-18,,,,
+ParaView,网格与仿真后处理,软件与库,Python · 图形界面 · 命令行,用 pvpython 批量导出大规模流场、温度和位移图,https://www.paraview.org/,Tecplot / EnSight,页面,待核,,,,,,2026-12-18,,,,
+VTK,网格与仿真后处理,软件与库,Python · 开发库,构建等值面、流线和三维剖切处理管线,https://vtk.org/,,页面,待核,,,,,,2026-12-18,,,,
+PyMeshLab,网格与仿真后处理,软件与库,Python,批量清洗扫描表面网格，记录简化对裂纹细节的损失,https://github.com/cnr-isti-vclab/PyMeshLab,,仓库,GPL 系列,https://github.com/cnr-isti-vclab/PyMeshLab/blob/main/LICENSE,,,,,2026-12-18,,,,
+OpenFOAM,风工程与流固耦合,软件与库,命令行,计算桥梁断面绕流和风压，做域尺寸与时间步检查,https://openfoam.org/,Fluent / STAR-CCM+,页面,待核,,,,,,2026-12-18,,,,
+SU2,风工程与流固耦合,软件与库,命令行,计算外流场与气动形状灵敏度，复核阻力与升力系数,https://github.com/su2code/SU2,Fluent,仓库,LGPL 系列,https://github.com/su2code/SU2/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+code_saturne,风工程与流固耦合,软件与库,命令行,模拟复杂几何的湍流与热传递，对比局部通风方案,https://github.com/code-saturne/code_saturne,CFX,仓库,LGPL 系列,https://github.com/code-saturne/code_saturne/blob/master/COPYING,,,,,2026-12-18,,,,
+PyFR,风工程与流固耦合,软件与库,命令行,用高阶离散研究非定常流动和旋涡结构,https://github.com/PyFR/PyFR,,仓库,见原文,https://github.com/PyFR/PyFR/blob/develop/LICENSE,,,,,2026-12-18,,,,
+Nektar++,风工程与流固耦合,软件与库,命令行,以谱元法研究绕流稳定性和流动转捩,https://www.nektar.info/,,页面,待核,,,,,,2026-12-18,,,,
+Basilisk,风工程与流固耦合,软件与库,开发库,用自适应网格研究自由液面及波浪作用,https://basilisk.fr/,,页面,待核,,,,,,2026-12-18,,,,
+preCICE,风工程与流固耦合,软件与库,Python · 开发库,在流体和结构网格间传递力与位移，检查界面守恒,https://github.com/precice/precice,,仓库,LGPL 系列,https://github.com/precice/precice/blob/develop/LICENSE,,,,,2026-12-18,,,,
+OpenMDAO,风工程与流固耦合,软件与库,Python,联合调度气动、结构和成本子模型，做多学科优化,https://github.com/OpenMDAO/OpenMDAO,,仓库,Apache 系列,https://github.com/OpenMDAO/OpenMDAO/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+fluidfoam,风工程与流固耦合,软件与库,Python,读取 OpenFOAM 结果，提取测线和断面时程,https://github.com/fluiddyn/fluidfoam,,仓库,GPL 系列,https://github.com/fluiddyn/fluidfoam/blob/master/LICENSE,,,,,2026-12-18,,,,
+OpenCV,双目视觉与位移测量,软件与库,Python · 开发库,双目标定、立体校正与光流追踪，用固定点核查相机漂移,https://github.com/opencv/opencv,MATLAB Computer Vision,仓库,Apache 系列,https://github.com/opencv/opencv/blob/5.x/LICENSE,opencv-python,https://pypi.org/project/opencv-python/,,,2026-12-18,,,,
+OpenCorr,双目视觉与位移测量,软件与库,开发库,用二维或立体数字图像相关追踪散斑与全场位移,https://github.com/vincentjzy/OpenCorr,VIC-3D,仓库,MPL 系列,https://github.com/vincentjzy/OpenCorr/blob/main/LICENSE,,,,,2026-12-18,,,,
+DICe,双目视觉与位移测量,软件与库,命令行 · 图形界面,从图像序列估计全场位移与应变，检查子区大小与刚体误差,https://github.com/dicengine/dice,VIC-2D,仓库,见原文,https://github.com/dicengine/dice/blob/master/LICENSE,,,,,2026-12-18,,,,
+muDIC,双目视觉与位移测量,软件与库,Python,用可控变形图像验证 DIC 位移误差和空间分辨率,https://github.com/PolymerGuy/muDIC,,仓库,MIT,https://github.com/PolymerGuy/muDIC/blob/master/LICENSE,,,,,2026-12-18,,,,
+py2DIC,双目视觉与位移测量,软件与库,Python · 图形界面,评估二维相关窗口与位移场，核对离面运动的影响,https://github.com/Geod-Geom/py2DIC,,仓库,待核,,,,,,2026-12-18,,,,
+pyIDI,双目视觉与位移测量,软件与库,Python,从高速摄影测量亚像素振动，和同步加速度谱比较,https://github.com/ladisk/pyidi,,仓库,MIT,https://github.com/ladisk/pyidi/blob/master/LICENSE,,,,,2026-12-18,,,,
+Kalibr,双目视觉与位移测量,软件与库,命令行,估计多相机与惯性单元的空间和时间标定参数,https://github.com/ethz-asl/kalibr,,仓库,见原文,https://github.com/ethz-asl/kalibr/blob/master/LICENSE,,,,,2026-12-18,,,,
+AprilTag,双目视觉与位移测量,软件与库,开发库,以人工标靶追踪参考点姿态，布设前评估远距可见性,https://github.com/AprilRobotics/apriltag,,仓库,BSD 系列,https://github.com/AprilRobotics/apriltag/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+ArUco 标记教程,双目视觉与位移测量,在线资源,Python,用 OpenCV 方形标记辅助定位和位姿核查,https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html,,页面,示例条款,,,,,,2026-12-18,,,,
+RAFT,双目视觉与位移测量,示例与原型,Python,比较稠密光流与传统特征跟踪，像素运动须标定后转位移,https://github.com/princeton-vl/RAFT,,仓库,BSD 系列,https://github.com/princeton-vl/RAFT/blob/master/LICENSE,,,,,2026-12-18,,,,
+FFmpeg,双目视觉与位移测量,软件与库,命令行,保留视频时间戳和原始帧序，制作事故调查逐帧副本,https://ffmpeg.org/,Premiere 批处理,页面,待核,,,,,,2026-12-18,,,,
+PyAV,双目视觉与位移测量,软件与库,Python,按显示时间戳解码变帧率视频，建立多机位事件时间轴,https://github.com/PyAV-Org/PyAV,,仓库,见原文,https://github.com/PyAV-Org/PyAV/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+PySceneDetect,双目视觉与位移测量,软件与库,Python · 命令行,定位剪辑切换点，避免把切镜误作结构突变,https://github.com/Breakthrough/PySceneDetect,,仓库,BSD 系列,https://github.com/Breakthrough/PySceneDetect/blob/main/LICENSE,,,,,2026-12-18,,,,
+scikit-image,无人机巡检与无损检测,软件与库,Python,对裂缝掩膜做骨架化和连通域分析，标定后估计宽度,https://github.com/scikit-image/scikit-image,,仓库,见原文,https://github.com/scikit-image/scikit-image/blob/main/LICENSE.txt,scikit-image,https://pypi.org/project/scikit-image/,,,2026-12-18,,,,
+Ultralytics YOLO,无人机巡检与无损检测,软件与库,Python · 命令行,训练病害检测和分割基线，按桥和巡检批次拆分数据,https://github.com/ultralytics/ultralytics,,仓库,AGPL 系列,https://github.com/ultralytics/ultralytics/blob/main/LICENSE,,,部署时分别核查代码与权重。,,2026-12-18,,,,
+MMSegmentation,无人机巡检与无损检测,软件与库,Python,在统一协议下比较桥面病害语义分割模型,https://github.com/open-mmlab/mmsegmentation,,仓库,Apache 系列,https://github.com/open-mmlab/mmsegmentation/blob/main/LICENSE,,,,,2026-12-18,,,,
+segmentation-models-pytorch,无人机巡检与无损检测,软件与库,Python,用 U-Net 等网络建立小样本裂缝分割对照,https://github.com/qubvel-org/segmentation_models.pytorch,,仓库,MIT,https://github.com/qubvel-org/segmentation_models.pytorch/blob/main/LICENSE,,,,,2026-12-18,,,,
+Segment Anything,无人机巡检与无损检测,软件与库,Python,交互生成候选掩膜，保留专家修订记录与误分样本,https://github.com/facebookresearch/segment-anything,,仓库,Apache 系列,https://github.com/facebookresearch/segment-anything/blob/main/LICENSE,,,,,2026-12-18,,,,
+SAM 2,无人机巡检与无损检测,软件与库,Python,在巡检视频中传播提示掩膜，核查遮挡后的目标漂移,https://github.com/facebookresearch/sam2,,仓库,Apache 系列,https://github.com/facebookresearch/sam2/blob/main/LICENSE,,,,,2026-12-18,,,,
+Albumentations,无人机巡检与无损检测,软件与库,Python,同步增强训练图像和标注，避免改变裂缝几何量测尺度,https://github.com/albumentations-team/albumentations,,仓库,归档版许可,https://github.com/albumentations-team/albumentations/blob/main/LICENSE,,,当前链接为归档仓库，升级前另核许可。,已归档,2026-12-18,,,,
+CVAT,无人机巡检与无损检测,软件与库,服务 / API · 图形界面,管理检测框、分割和视频轨迹标注，组织双人复核,https://github.com/cvat-ai/cvat,Labelbox,仓库,MIT,https://github.com/cvat-ai/cvat/blob/develop/LICENSE,,,,,2026-12-18,,,,
+Label Studio,无人机巡检与无损检测,软件与库,服务 / API · 图形界面,统一图像、文本与时序事件标注，沉淀异常原因标签,https://github.com/HumanSignal/label-studio,,仓库,Apache 系列,https://github.com/HumanSignal/label-studio/blob/develop/LICENSE,,,,,2026-12-18,,,,
+FiftyOne,无人机巡检与无损检测,软件与库,Python · 图形界面,审查近重复图片、类别缺口和热点误检样本,https://github.com/voxel51/fiftyone,,仓库,Apache 系列,https://github.com/voxel51/fiftyone/blob/main/LICENSE,,,,,2026-12-18,,,,
+Anomalib,无人机巡检与无损检测,软件与库,Python,用正常外观样本建立异常热图，复核光照和锈迹干扰,https://github.com/open-edge-platform/anomalib,,仓库,Apache 系列,https://github.com/open-edge-platform/anomalib/blob/main/LICENSE,,,,,2026-12-18,,,,
+FLIR Image Extractor,无人机巡检与无损检测,示例与原型,Python,提取兼容热像中的辐射信息，核对发射率与反射温度,https://github.com/Nervengift/read_thermal.py,,仓库,CC0,https://github.com/Nervengift/read_thermal.py/blob/master/LICENSE,,,,,2026-12-18,,,,
+gprMax,无人机巡检与无损检测,软件与库,Python · 命令行,正演探地雷达回波，对比桥面板脱空、钢筋和介质变化,https://github.com/gprMax/gprMax,GPR-SLICE 建模,仓库,GPL 系列,https://github.com/gprMax/gprMax/blob/master/LICENSE,,,,,2026-12-18,,,,
+pyGIMLi,无人机巡检与无损检测,软件与库,Python,联合分析电阻率与地球物理剖面，评估地下空洞解释的非唯一性,https://github.com/gimli-org/pyGIMLi,,仓库,Apache 系列,https://github.com/gimli-org/pyGIMLi/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+加铺层桥面板无损检测,无人机巡检与无损检测,在线资源,网页资料,比较有加铺层的混凝土桥面板在实验室与现场条件下的检测方法适用性,https://rosap.ntl.bts.gov/view/dot/54794,,页面,访问条款,,,,FHWA-HRT-21-023,,2026-12-18,,,,
+无损检测与桥面板性能,无人机巡检与无损检测,在线资源,网页资料,用加速试验中的多期检测结果考察病害指标与桥面板性能变化的对应关系,https://rosap.ntl.bts.gov/view/dot/79833,,页面,访问条款,,,,FHWA-HRT-25-029，试件研究须与实桥验证区分,,2026-12-18,,,,
+桥面养护与检测方法选择,无人机巡检与无损检测,在线资源,网页资料,按桥面、铺装和劣化类型选择无损检测技术，梳理检测结果对养护判断的支持程度,https://rosap.ntl.bts.gov/view/dot/79051,,页面,访问条款,,,,FHWA-HRT-25-009,,2026-12-18,,,,
+SDNET2021,无人机巡检与无损检测,数据与算例,数据与算例,五座在役桥面板的红外、探地雷达与冲击回波标注，用于跨桥脱层识别和多模态对照,https://commons.und.edu/data/19/,,页面,访问条款,,,,保留桥号、空间分区与真值地图，避免同一位置的不同模态落入训练和测试两侧,,2026-12-18,,,,
+CHARISMA,无人机巡检与无损检测,示例与原型,Python,查找桥面冲击回波、超声等无损检测示例，评估多源传感结果与基础设施模型的关联,https://github.com/TFHRCFASTNDElab/CHARISMA,,仓库,CC0-1.0,https://github.com/TFHRCFASTNDElab/CHARISMA/blob/main/LICENSE,,,各研究子项目的数据、脚本和依赖需分别核对,,2026-12-18,,,,
+冲击回波预处理数据,无人机巡检与无损检测,数据与算例,数据与算例,比较 CCNY 未标注信号与 SDNET2021 预处理样本，检查裁剪和上采样对频谱的影响,https://github.com/ehoxha91/impact_echo_datasets,,仓库,待核,,,,CCNY 子集不带真值。不要把处理后的 SDNET2021 和原始样本当作独立外部验证集,,2026-12-18,,,,
+COLMAP,摄影测量与点云,软件与库,命令行 · 图形界面,重建多视图相机位姿与稠密点云，留独立控制点验收,https://github.com/colmap/colmap,Metashape,仓库,BSD 系列,https://github.com/colmap/colmap/blob/main/LICENSE,,,,,2026-12-18,,,,
+PyCOLMAP,摄影测量与点云,软件与库,Python,批量读取重建模型并统计重投影残差和观测轨迹,https://colmap.github.io/pycolmap/,,页面,待核,,,,,,2026-12-18,,,,
+GLOMAP,摄影测量与点云,软件与库,命令行,复现全局运动恢复试验，对照 COLMAP 的全局重建流程,https://github.com/colmap/glomap,,仓库,见原文,https://github.com/colmap/glomap/blob/main/LICENSE,,,独立仓库已归档，现行功能请看 COLMAP。,已归档,2026-12-18,,,,
+AliceVision,摄影测量与点云,软件与库,命令行,调度相机求解、深度图和网格重建各阶段,https://github.com/alicevision/AliceVision,,仓库,MPL 系列,https://github.com/alicevision/AliceVision/blob/develop/COPYING.md,,,,,2026-12-18,,,,
+Meshroom,摄影测量与点云,软件与库,图形界面 · 命令行,图形化组织多视重建管线，固定每个节点的参数,https://github.com/alicevision/Meshroom,Metashape,仓库,MPL 系列,https://github.com/alicevision/Meshroom/blob/develop/COPYING.md,,,,,2026-12-18,,,,
+OpenMVG,摄影测量与点云,软件与库,命令行,实验特征匹配、几何验证和稀疏重建策略,https://github.com/openMVG/openMVG,,仓库,MPL 系列,https://github.com/openMVG/openMVG/blob/develop/LICENSE,,,,,2026-12-18,,,,
+OpenMVS,摄影测量与点云,软件与库,命令行,在已知相机位姿上稠密化点云，生成网格和纹理,https://github.com/cdcseacave/openMVS,,仓库,AGPL 系列,https://github.com/cdcseacave/openMVS/blob/develop/LICENSE,,,,,2026-12-18,,,,
+OpenDroneMap,摄影测量与点云,软件与库,命令行,生成航测正射影像、地表模型与点云，检查航线覆盖,https://github.com/OpenDroneMap/ODM,Pix4D,仓库,AGPL 系列,https://github.com/OpenDroneMap/ODM/blob/master/LICENSE,,,,,2026-12-18,,,,
+WebODM,摄影测量与点云,软件与库,服务 / API · 图形界面,用网页管理航测批次、控制点和结果产品,https://github.com/WebODM/WebODM,Pix4D,仓库,AGPL 系列,https://github.com/WebODM/WebODM/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+MicMac,摄影测量与点云,软件与库,命令行,进行摄影测量空三和稠密匹配，复核像控点与坐标系,https://github.com/micmacIGN/micmac,,仓库,CeCILL 系列,https://github.com/micmacIGN/micmac/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+Open3D,摄影测量与点云,软件与库,Python,多期扫描去噪与 ICP 配准，留稳定构件量化对齐误差,https://github.com/isl-org/Open3D,Geomagic,仓库,MIT,https://github.com/isl-org/Open3D/blob/main/LICENSE,open3d,https://pypi.org/project/open3d/,,,2026-12-18,,,,
+PDAL,摄影测量与点云,软件与库,命令行,按区域裁切、筛选和转换大规模 LAS 或 LAZ 点云,https://github.com/PDAL/PDAL,,仓库,见原文,https://github.com/PDAL/PDAL/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+laspy,摄影测量与点云,软件与库,Python,按块读取激光点属性与坐标尺度，保留点分类码,https://github.com/laspy/laspy,,仓库,见原文,https://github.com/laspy/laspy/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+PCL,摄影测量与点云,软件与库,开发库,开发实时点云滤波、几何分割与特征匹配,https://github.com/PointCloudLibrary/pcl,,仓库,BSD 系列,https://github.com/PointCloudLibrary/pcl/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+CloudCompare,摄影测量与点云,软件与库,图形界面 · 命令行,开展断面提取与多期点云距离对比，报告配准不确定性,https://github.com/CloudCompare/CloudCompare,Geomagic,仓库,待核,,,,,,2026-12-18,,,,
+PyntCloud,摄影测量与点云,软件与库,Python,将小型点云按属性表分组，计算邻域与体素特征,https://github.com/daavoo/pyntcloud,,仓库,MIT,https://github.com/daavoo/pyntcloud/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+build123d,参数化 CAD 与工程制图,软件与库,Python,用 Python 生成支座和压电梁参数族，批量导出 STEP,https://github.com/build123d/build123d,SolidWorks,仓库,Apache 系列,https://github.com/build123d/build123d/blob/main/LICENSE,build123d,https://pypi.org/project/build123d/,,,2026-12-18,,,,
+CadQuery,参数化 CAD 与工程制图,软件与库,Python,参数化设计支架、螺孔和装配体，检查尺寸约束,https://github.com/CadQuery/cadquery,SolidWorks,仓库,Apache 系列,https://github.com/CadQuery/cadquery/blob/master/LICENSE,cadquery,https://pypi.org/project/cadquery/,,,2026-12-18,,,,
+FreeCAD,参数化 CAD 与工程制图,软件与库,Python · 图形界面,组织装配、工程图和 BIM 构件，以宏复用建模步骤,https://github.com/FreeCAD/FreeCAD,Inventor / SolidWorks / Revit,仓库,LGPL 系列,https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE,,,,,2026-12-18,,,,
+pythonOCC,参数化 CAD 与工程制图,软件与库,Python,直接访问 Open CASCADE 实体拓扑，检查曲面和边界,https://github.com/tpaviot/pythonocc-core,,仓库,LGPL 系列,https://github.com/tpaviot/pythonocc-core/blob/master/LICENSE,,,,,2026-12-18,,,,
+OpenSCAD,参数化 CAD 与工程制图,软件与库,命令行 · 图形界面,用可版本管理的脚本生成传感器外壳和安装夹具,https://github.com/openscad/openscad,,仓库,GPL 系列,https://github.com/openscad/openscad/blob/master/COPYING,,,,,2026-12-18,,,,
+SALOME GEOM,参数化 CAD 与工程制图,软件与库,Python · 图形界面,在 SALOME 平台为实体分区、创建边界组并衔接有限元前处理,https://github.com/SalomePlatform/geom,SpaceClaim,仓库,LGPL 系列,https://github.com/SalomePlatform/geom/blob/master/COPYING,,,,,2026-12-18,,,,
+COMPAS,参数化 CAD 与工程制图,软件与库,Python,以网络和网格组织参数化桥梁几何与结构数据,https://github.com/compas-dev/compas,,仓库,MIT,https://github.com/compas-dev/compas/blob/main/LICENSE,,,,,2026-12-18,,,,
+compas_fea,参数化 CAD 与工程制图,软件与库,Python,在 COMPAS 模型与多种求解器之间映射结构对象,https://github.com/compas-dev/compas_fea,,仓库,MIT,https://github.com/compas-dev/compas_fea/blob/main/LICENSE,,,已归档，锁定依赖后复现。,已归档,2026-12-18,,,,
+ezdxf,参数化 CAD 与工程制图,软件与库,Python,从 DXF 图层读取轴线、编号与尺寸，校对竣工图信息,https://github.com/mozman/ezdxf,AutoCAD 批处理,仓库,MIT,https://github.com/mozman/ezdxf/blob/master/LICENSE,ezdxf,https://pypi.org/project/ezdxf/,,,2026-12-18,,,,
+LibreCAD,参数化 CAD 与工程制图,软件与库,图形界面,编辑二维构造图和专利附图，逐层检查线型与比例,https://github.com/LibreCAD/LibreCAD,AutoCAD 二维,仓库,GPL 系列,https://github.com/LibreCAD/LibreCAD/blob/master/LICENSE,,,,,2026-12-18,,,,
+Blender,参数化 CAD 与工程制图,软件与库,Python · 图形界面 · 命令行,用 bpy 生成桥梁构件分解图和工况动画，标明模拟结果,https://github.com/blender/blender,3ds Max,仓库,GPL 系列,https://github.com/blender/blender/blob/main/COPYING,,,,,2026-12-18,,,,
+build123d-mcp,参数化 CAD 与工程制图,技能与连接器,Skills / MCP,让编程助手调用参数化建模工具，先核对导出路径与几何尺寸,https://github.com/pzfreo/build123d-mcp,,仓库,Apache 系列,https://github.com/pzfreo/build123d-mcp/blob/main/LICENSE,,,,,2026-12-18,,,,
+FreeCAD MCP,参数化 CAD 与工程制图,技能与连接器,Skills / MCP,在隔离副本上试用对话式建模，限制脚本执行权限,https://github.com/neka-nat/freecad-mcp,,仓库,MIT,https://github.com/neka-nat/freecad-mcp/blob/main/LICENSE,,,,,2026-12-18,,,,
+SfePy 压电示例,压电俘能与低功耗硬件,示例与原型,Python,从动态机电耦合方程出发，对照短路和开路电极边界,https://sfepy.org/doc/examples/multi_physics-piezo_elastodynamic.html,,页面,示例条款,,,,,,2026-12-18,,,,
+KiCad,压电俘能与低功耗硬件,软件与库,命令行 · 图形界面,绘制整流、储能和采集节点 PCB，做电气与布线规则检查,https://gitlab.com/kicad/code/kicad,Altium Designer,页面,待核,,,,,,2026-12-18,,,,
+ngspice,压电俘能与低功耗硬件,软件与库,命令行,模拟压电等效源带整流和储能负载时的瞬态能量收支,https://ngspice.sourceforge.io/,PSpice,页面,待核,,,,,,2026-12-18,,,,
+PySpice,压电俘能与低功耗硬件,软件与库,Python,批量改变等效电容、负载和激励频率，对比输出功率曲线,https://github.com/PySpice-org/PySpice,,仓库,GPL 系列,https://github.com/PySpice-org/PySpice/blob/master/LICENSE.txt,PySpice,https://pypi.org/project/pyspice/,,,2026-12-18,,,,
+Qucs-S,压电俘能与低功耗硬件,软件与库,图形界面,图形化搭建电路并调用 SPICE 后端，核对启动瞬态,https://github.com/ra3xdh/qucs_s,Multisim,仓库,LGPL 系列,https://github.com/ra3xdh/qucs_s/blob/current/COPYING,,,,,2026-12-18,,,,
+Xyce,压电俘能与低功耗硬件,软件与库,命令行,并行求解电路参数扫描，比较不同整流拓扑,https://github.com/Xyce/Xyce,,仓库,GPL 系列,https://github.com/Xyce/Xyce/blob/master/COPYING,,,,,2026-12-18,,,,
+PyBaMM,压电俘能与低功耗硬件,软件与库,Python,用电池模型追踪循环工况下的电压和荷电状态，需实测标定,https://github.com/pybamm-team/PyBaMM,,仓库,见原文,https://github.com/pybamm-team/PyBaMM/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+Zephyr,压电俘能与低功耗硬件,软件与库,命令行,构建低功耗传感节点固件，明确睡眠与唤醒阶段,https://github.com/zephyrproject-rtos/zephyr,,仓库,Apache 系列,https://github.com/zephyrproject-rtos/zephyr/blob/main/LICENSE,,,,,2026-12-18,,,,
+PlatformIO Core,压电俘能与低功耗硬件,软件与库,命令行,固定嵌入式编译配置，批量构建不同节点固件,https://github.com/platformio/platformio-core,,仓库,Apache 系列,https://github.com/platformio/platformio-core/blob/develop/LICENSE,,,,,2026-12-18,,,,
+sigrok,压电俘能与低功耗硬件,软件与库,命令行 · 图形界面,对兼容设备采集数字时序并解码通信协议,https://sigrok.org/,,页面,待核,,,,,,2026-12-18,,,,
+pySerial,压电俘能与低功耗硬件,软件与库,Python,记录串口数据和接收时刻，区分采样时钟与到达时刻,https://github.com/pyserial/pyserial,,仓库,见原文,https://github.com/pyserial/pyserial/blob/master/LICENSE.txt,pyserial,https://pypi.org/project/pyserial/,,,2026-12-18,,,,
+PyVISA,压电俘能与低功耗硬件,软件与库,Python,自动采集示波器与台式仪表读数，核对仪器和后端支持,https://github.com/pyvisa/pyvisa,,仓库,MIT,https://github.com/pyvisa/pyvisa/blob/main/LICENSE,PyVISA,https://pypi.org/project/pyvisa/,,,2026-12-18,,,,
+IfcOpenShell,BIM 与数字孪生,软件与库,Python,读取桥梁 IFC 构件、几何和属性，建立构件与传感器关联,https://github.com/IfcOpenShell/IfcOpenShell,,仓库,GPL 系列,https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/COPYING,,,,,2026-12-18,,,,
+IfcConvert,BIM 与数字孪生,软件与库,命令行,将 IFC 批量转换到轻量几何格式，核对单位和坐标,https://docs.ifcopenshell.org/ifcconvert.html,,页面,待核,,,,,,2026-12-18,,,,
+IfcTester,BIM 与数字孪生,软件与库,Python · 命令行,用 IDS 核查构件编码、必填属性和交付要求,https://docs.ifcopenshell.org/ifctester.html,,页面,待核,,,,,,2026-12-18,,,,
+IfcCSV,BIM 与数字孪生,软件与库,Python · 命令行,导出 IFC 属性表，在副本上测试批量回填,https://docs.ifcopenshell.org/ifccsv.html,,页面,待核,,,,,,2026-12-18,,,,
+IfcClash,BIM 与数字孪生,软件与库,Python · 命令行,对指定构件组做碰撞检查，复核容差和净空,https://docs.ifcopenshell.org/ifcclash.html,,页面,待核,,,,,,2026-12-18,,,,
+Bonsai,BIM 与数字孪生,软件与库,图形界面,在 Blender 中编辑原生 IFC，检查构件层级与属性,https://bonsaibim.org/,Revit,页面,待核,,,,,,2026-12-18,,,,
+Speckle,BIM 与数字孪生,软件与库,服务 / API,组织跨应用模型交换和版本协作，保留对象映射,https://github.com/specklesystems/speckle-server,,仓库,Apache 系列,https://github.com/specklesystems/speckle-server/blob/main/LICENSE,,,,,2026-12-18,,,,
+web-ifc,BIM 与数字孪生,软件与库,开发库,在浏览器中读取 IFC 几何与属性,https://github.com/ThatOpen/engine_web-ifc,,仓库,MPL 系列,https://github.com/ThatOpen/engine_web-ifc/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+That Open Components,BIM 与数字孪生,软件与库,开发库,组合构件选择、剖切和属性查询等 BIM 浏览功能,https://github.com/ThatOpen/engine_components,,仓库,见原文,https://github.com/ThatOpen/engine_components/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+xeokit SDK,BIM 与数字孪生,软件与库,开发库,构建网页轻量化 BIM 模型浏览与批注，交付前核对授权,https://github.com/xeokit/xeokit-sdk,,仓库,AGPL 系列,https://github.com/xeokit/xeokit-sdk/blob/master/LICENSE,,,,,2026-12-18,,,,
+BIMserver,BIM 与数字孪生,软件与库,服务 / API,管理 IFC 模型版本和服务端查询,https://github.com/opensourceBIM/BIMserver,,仓库,AGPL 系列,https://github.com/opensourceBIM/BIMserver/blob/master/LICENSE,,,,,2026-12-18,,,,
+Eclipse Ditto,BIM 与数字孪生,软件与库,服务 / API,用数字孪生状态映射设备属性、最新值和控制接口,https://github.com/eclipse-ditto/ditto,Azure Digital Twins,仓库,EPL 系列,https://github.com/eclipse-ditto/ditto/blob/main/LICENSE,,,,,2026-12-18,,,,
+Eclipse Hono,BIM 与数字孪生,软件与库,服务 / API,通过协议适配接入设备并向后端传递遥测,https://github.com/eclipse-hono/hono,,仓库,EPL 系列,https://github.com/eclipse-hono/hono/blob/master/LICENSE,,,,,2026-12-18,,,,
+OpenTwins,BIM 与数字孪生,软件与库,服务 / API,参考设备孪生与仿真服务的集成结构，核对所依赖组件版本,https://github.com/ertis-research/opentwins,,仓库,Apache 系列,https://github.com/ertis-research/opentwins/blob/main/LICENSE,,,,,2026-12-18,,,,
+iTwin.js,BIM 与数字孪生,软件与库,开发库,开发工程模型查看与交互，区分 SDK 代码和云服务条款,https://github.com/iTwin/itwinjs-core,,仓库,MIT,https://github.com/iTwin/itwinjs-core/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+Orion-LD,BIM 与数字孪生,软件与库,服务 / API,用 NGSI-LD 管理桥梁、道路、传感器和事件的上下文关系,https://github.com/FIWARE/context.Orion-LD,,仓库,AGPL 系列,https://github.com/FIWARE/context.Orion-LD/blob/develop/LICENSE,,,,,2026-12-18,,,,
+Three.js,BIM 与数字孪生,软件与库,开发库,开发浏览器三维构件交互与传感器状态叠加,https://github.com/mrdoob/three.js,,仓库,MIT,https://github.com/mrdoob/three.js/blob/dev/LICENSE,,,,,2026-12-18,,,,
+Potree,BIM 与数字孪生,软件与库,开发库,分层加载大规模实景点云，支持现场断面与距离查看,https://github.com/potree/potree,,仓库,见原文,https://github.com/potree/potree/blob/develop/LICENSE,,,,,2026-12-18,,,,
+OpenUSD,BIM 与数字孪生,软件与库,Python · 开发库,以分层场景组合桥体、设备和事件动画，保留坐标变换,https://github.com/PixarAnimationStudios/OpenUSD,,仓库,Apache 系列,https://github.com/PixarAnimationStudios/OpenUSD/blob/dev/LICENSE.txt,,,,,2026-12-18,,,,
+OpenQuake,地震、岩土与区域韧性,软件与库,Python · 命令行,构造区域地震危险性与风险分析，明确暴露和易损性模型,https://github.com/gem/oq-engine,,仓库,AGPL 系列,https://github.com/gem/oq-engine/blob/master/LICENSE,,,,,2026-12-18,,,,
+eqsig,地震、岩土与区域韧性,软件与库,Python,从强震动记录计算反应谱、强度指标与持续时间,https://github.com/eng-tools/eqsig,,仓库,MIT,https://github.com/eng-tools/eqsig/blob/master/LICENSE,,,,,2026-12-18,,,,
+gmprocess,地震、岩土与区域韧性,软件与库,Python · 命令行,整理强震记录并跟踪处理步骤，旧 GitHub 仓库已转移，现指向发行包,https://pypi.org/project/gmprocess/,,页面,待核,,gmprocess,https://pypi.org/project/gmprocess/,,,2026-12-18,,,,
+Pyrocko,地震、岩土与区域韧性,软件与库,Python,浏览和处理地震波形，关联台站、事件与时间窗,https://github.com/pyrocko/pyrocko,,仓库,GPL 系列,https://github.com/pyrocko/pyrocko/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+SeisBench,地震、岩土与区域韧性,软件与库,Python,比较地震波到时拾取模型，复核台站和噪声域差异,https://github.com/seisbench/seisbench,,仓库,GPL 系列,https://github.com/seisbench/seisbench/blob/main/LICENSE,,,,,2026-12-18,,,,
+PySeismoSoil,地震、岩土与区域韧性,软件与库,Python,模拟一维场地反应，比较基岩输入与地表响应,https://github.com/Caltech-geoquake/PySeismoSoil,,仓库,BSD 系列,https://github.com/Caltech-geoquake/PySeismoSoil/blob/main/LICENSE,,,,,2026-12-18,,,,
+liquepy,地震、岩土与区域韧性,软件与库,Python,整理 CPT 和地震动信息，研究液化评价参数的敏感性,https://github.com/eng-tools/liquepy,,仓库,MIT,https://github.com/eng-tools/liquepy/blob/master/LICENSE,,,,,2026-12-18,,,,
+geotecha,地震、岩土与区域韧性,软件与库,Python,复核土层固结及排水边界，评估沉降时程,https://github.com/rtrwalker/geotecha,,仓库,GPL 系列,https://github.com/rtrwalker/geotecha/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+Pelicun,地震、岩土与区域韧性,软件与库,Python,把工程需求参数映射到损伤与后果，分开记录自定义桥梁易损性,https://github.com/NHERI-SimCenter/pelicun,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/pelicun/blob/master/LICENSE,,,,,2026-12-18,,,,
+BRAILS,地震、岩土与区域韧性,软件与库,Python,从公开数据组织区域资产清单，核查建筑模型与桥梁的差异,https://github.com/NHERI-SimCenter/BRAILS,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/BRAILS/blob/master/LICENSE,,,,,2026-12-18,,,,
+EE-UQ,地震、岩土与区域韧性,软件与库,图形界面,试验地震输入和结构参数不确定性，组织批次响应,https://github.com/NHERI-SimCenter/EE-UQ,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/EE-UQ/blob/master/LICENSE,,,,,2026-12-18,,,,
+R2D,地震、岩土与区域韧性,软件与库,图形界面,组织区域灾害情景、资产响应与损失空间分布,https://github.com/NHERI-SimCenter/R2DTool,,仓库,BSD 系列,https://github.com/NHERI-SimCenter/R2DTool/blob/master/LICENSE,,,,,2026-12-18,,,,
+quoFEM,地震、岩土与区域韧性,软件与库,图形界面,为已有有限元程序配置参数校准、可靠度和不确定性分析,https://github.com/NHERI-SimCenter/quoFEM,,仓库,见原文,https://github.com/NHERI-SimCenter/quoFEM/blob/master/LICENSE,,,,,2026-12-18,,,,
+pyIncore,地震、岩土与区域韧性,软件与库,Python · 服务 / API,研究多基础设施损伤与恢复，使用平台数据前核对授权,https://github.com/IN-CORE/pyincore,,仓库,MPL 系列,https://github.com/IN-CORE/pyincore/blob/develop/LICENSE,,,,,2026-12-18,,,,
+CLIMADA,地震、岩土与区域韧性,软件与库,Python,组合气象灾害、暴露和影响函数，比较适应措施,https://github.com/CLIMADA-project/climada_python,,仓库,GPL 系列,https://github.com/CLIMADA-project/climada_python/blob/main/LICENSE,,,,,2026-12-18,,,,
+WNTR,供排水与内涝,软件与库,Python,生成供水管网破损与供水不足情景，比较节点服务恢复,https://github.com/USEPA/WNTR,,仓库,BSD 系列,https://github.com/USEPA/WNTR/blob/main/LICENSE.md,wntr,https://pypi.org/project/wntr/,水力情景无法单独预测路面塌陷。,,2026-12-18,,,,
+EPANET,供排水与内涝,软件与库,命令行 · 开发库,计算有压供水管网压力、流量与水质演化,https://github.com/OpenWaterAnalytics/EPANET,WaterGEMS,仓库,MIT,https://github.com/OpenWaterAnalytics/EPANET/blob/dev/LICENSE,,,有压供水，勿直接套作重力排水。,,2026-12-18,,,,
+EPyT,供排水与内涝,软件与库,Python,在 Python 中批量操作 EPANET 输入和输出,https://github.com/OpenWaterAnalytics/EPyT,,仓库,EUPL,https://github.com/OpenWaterAnalytics/EPyT/blob/dev/LICENSE.md,,,,,2026-12-18,,,,
+SWMM,供排水与内涝,软件与库,命令行 · 开发库,建立子汇水区、雨水管渠和节点模型，核算超载与溢流,https://github.com/USEPA/Stormwater-Management-Model,InfoWorks ICM 管网,仓库,待核,,,,,,2026-12-18,,,,
+PySWMM,供排水与内涝,软件与库,Python,按时间步采集管段流量与节点水位，比较泵闸调度情景,https://github.com/pyswmm/pyswmm,,仓库,见原文,https://github.com/pyswmm/pyswmm/blob/main/LICENSE.txt,pyswmm,https://pypi.org/project/pyswmm/,,,2026-12-18,,,,
+swmmio,供排水与内涝,软件与库,Python,检查 SWMM 输入文件、制图并比较管网方案,https://github.com/pyswmm/swmmio,,仓库,MIT,https://github.com/pyswmm/swmmio/blob/master/LICENSE,,,,,2026-12-18,,,,
+swmm-api,供排水与内涝,软件与库,Python,读写 SWMM 的 INP、报告和二进制结果文件,https://pypi.org/project/swmm-api/,,页面,待核,,swmm-api,https://pypi.org/project/swmm-api/,,,2026-12-18,,,,
+SWMManywhere,供排水与内涝,软件与库,Python,在资料不足时试建合成排水网络，单独标记推断参数,https://github.com/ImperialCollegeLondon/SWMManywhere,,仓库,BSD 系列,https://github.com/ImperialCollegeLondon/SWMManywhere/blob/main/LICENSE,,,,,2026-12-18,,,,
+pandapipes,供排水与内涝,软件与库,Python,模拟燃气和热力等管网稳态工况，核对介质模型,https://github.com/e2nIEE/pandapipes,,仓库,见原文,https://github.com/e2nIEE/pandapipes/blob/develop/LICENSE,,,,,2026-12-18,,,,
+pandapower,供排水与内涝,软件与库,Python,计算供电拓扑与潮流，联动研究泵站失电情景,https://github.com/e2nIEE/pandapower,,仓库,BSD 系列,https://github.com/e2nIEE/pandapower/blob/develop/LICENSE,,,,,2026-12-18,,,,
+HydroMT,供排水与内涝,软件与库,Python · 命令行,将高程、河网、降雨等整理到水文计算网格,https://github.com/Deltares/hydromt,,仓库,MIT,https://github.com/Deltares/hydromt/blob/main/LICENSE,,,,,2026-12-18,,,,
+SFINCS,供排水与内涝,软件与库,命令行,模拟地表洪水淹没范围，核查高程基准与边界水位,https://github.com/Deltares/SFINCS,MIKE 21,仓库,GPL 系列,https://github.com/Deltares/SFINCS/blob/main/LICENSE,,,,,2026-12-18,,,,
+ANUGA,供排水与内涝,软件与库,Python,用浅水模型研究漫流路径和局地淹没深度,https://github.com/anuga-community/anuga_core,,仓库,Apache 系列,https://github.com/anuga-community/anuga_core/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+TELEMAC-MASCARET,供排水与内涝,软件与库,命令行,研究桥位河段二维或三维水流与输沙，校核糙率和断面,https://www.opentelemac.org/,,页面,待核,,,,,,2026-12-18,,,,
+xarray,供排水与内涝,软件与库,Python,按时间与网格坐标管理降雨、水深、温度等多维数据,https://github.com/pydata/xarray,,仓库,Apache 系列,https://github.com/pydata/xarray/blob/main/LICENSE,,,,,2026-12-18,,,,
+pysheds,供排水与内涝,软件与库,Python,从高程栅格提取汇流方向与集水区，核查涵洞和人工排水,https://github.com/pysheds/pysheds,,仓库,GPL 系列,https://github.com/pysheds/pysheds/blob/master/LICENSE,,,,,2026-12-18,,,,
+WhiteboxTools,供排水与内涝,软件与库,命令行,处理激光高程和地形水文指标，复核洼地填平的影响,https://github.com/jblindsay/whitebox-tools,,仓库,MIT,https://github.com/jblindsay/whitebox-tools/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+FDS,隧道火灾与疏散,软件与库,命令行,组织隧道热释放率和通风工况，检查网格与测点定义,https://github.com/firemodels/fds,PyroSim 求解环节,仓库,NIST 声明,https://github.com/firemodels/fds/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+Smokeview,隧道火灾与疏散,软件与库,图形界面,读取 FDS 切片、等值面和烟气动画，核对物理量和色标,https://github.com/firemodels/smv,,仓库,NIST 声明,https://github.com/firemodels/smv/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+FDSReader,隧道火灾与疏散,软件与库,Python,从 FDS 输出抽取温度、能见度与探头时程，先查版本兼容,https://github.com/FireDynamics/fdsreader,,仓库,GPL 系列,https://github.com/FireDynamics/fdsreader/blob/master/LICENSE,fdsreader,https://pypi.org/project/fdsreader/,,,2026-12-18,,,,
+CFAST,隧道火灾与疏散,软件与库,命令行,以分区火灾模型筛选隔室工况，评估长隧道应用边界,https://github.com/firemodels/cfast,,仓库,NIST 声明,https://github.com/firemodels/cfast/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+JuPedSim,隧道火灾与疏散,软件与库,Python,仿真人员轨迹和出口通行，比较瓶颈与可用路径,https://github.com/PedestrianDynamics/jupedsim,Pathfinder 行人运动,仓库,LGPL 系列,https://github.com/PedestrianDynamics/jupedsim/blob/master/LICENSE,,,,,2026-12-18,,,,
+PedPy,隧道火灾与疏散,软件与库,Python,按统一测量区从轨迹计算人群速度、密度和流率,https://github.com/PedestrianDynamics/PedPy,,仓库,MIT,https://github.com/PedestrianDynamics/PedPy/blob/main/LICENSE,,,,,2026-12-18,,,,
+pyFDS-Evac,隧道火灾与疏散,示例与原型,Python,评估疏散计算与验证算例，核对人员轨迹和出口时间定义,https://github.com/PedestrianDynamics/pyFDS-Evac,,仓库,MIT,https://github.com/PedestrianDynamics/pyFDS-Evac/blob/main/LICENSE,,,,,2026-12-18,,,,
+QGIS,空间分析与遥感,软件与库,Python · 图形界面,叠加井点、管线、桥梁和事件，使用 PyQGIS 批量制图,https://github.com/qgis/QGIS,ArcGIS,仓库,LGPL 系列,https://github.com/qgis/QGIS/blob/master/COPYING,,,,,2026-12-18,,,,
+GDAL,空间分析与遥感,软件与库,命令行 · Python,转换栅格和矢量格式，统一裁切范围与空间参考,https://github.com/OSGeo/gdal,ArcGIS 批处理,仓库,见原文,https://gdal.org/en/stable/license.html,,,,,2026-12-18,,,,
+GeoPandas,空间分析与遥感,软件与库,Python,将桥梁、监测点与事件做空间连接，统计影响范围,https://github.com/geopandas/geopandas,,仓库,见原文,https://github.com/geopandas/geopandas/blob/main/LICENSE.txt,geopandas,https://pypi.org/project/geopandas/,,,2026-12-18,,,,
+Shapely,空间分析与遥感,软件与库,Python,检查管线相交、自交、邻近关系与二维几何合法性,https://github.com/shapely/shapely,,仓库,BSD 系列,https://github.com/shapely/shapely/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+Fiona,空间分析与遥感,软件与库,Python,按要素读写矢量文件，保留字段编码和坐标参考,https://github.com/Toblerity/Fiona,,仓库,见原文,https://github.com/Toblerity/Fiona/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+pyproj,空间分析与遥感,软件与库,Python,显式转换坐标轴顺序和参考系，保留原坐标,https://github.com/pyproj4/pyproj,,仓库,见原文,https://github.com/pyproj4/pyproj/blob/main/LICENSE,pyproj,https://pypi.org/project/pyproj/,,,2026-12-18,,,,
+Rasterio,空间分析与遥感,软件与库,Python,按窗口抽取地面高程和淹没深度，识别无效值,https://github.com/rasterio/rasterio,,仓库,见原文,https://github.com/rasterio/rasterio/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+PostGIS,空间分析与遥感,软件与库,服务 / API,为空间资产建立索引，查询事件周边的桥梁、管线和道路,https://github.com/postgis/postgis,,仓库,LGPL 系列,https://github.com/postgis/postgis/blob/master/COPYING,,,,,2026-12-18,,,,
+GRASS GIS,空间分析与遥感,软件与库,命令行 · Python · 图形界面,开展栅格地形、水文和视域批处理,https://github.com/OSGeo/grass,ArcGIS Spatial Analyst,仓库,GPL 系列,https://github.com/OSGeo/grass/blob/main/COPYING,,,,,2026-12-18,,,,
+CesiumJS,空间分析与遥感,软件与库,开发库,在三维地球上组织桥梁、地形、灾害和时间变化图层,https://github.com/CesiumGS/cesium,,仓库,Apache 系列,https://github.com/CesiumGS/cesium/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+MapLibre GL JS,空间分析与遥感,软件与库,开发库,用矢量瓦片显示设施状态、道路事件和分区统计,https://github.com/maplibre/maplibre-gl-js,,仓库,见原文,https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+iTowns,空间分析与遥感,软件与库,开发库,展示多源地理数据、三维城市模型和地形,https://github.com/iTowns/itowns,,仓库,CeCILL 系列,https://github.com/iTowns/itowns/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+MintPy,空间分析与遥感,软件与库,Python,处理 InSAR 时间序列，区分视线向位移与竖向沉降,https://github.com/insarlab/MintPy,,仓库,GPL 系列,https://github.com/insarlab/MintPy/blob/main/LICENSE,,,,,2026-12-18,,,,
+ISCE2,空间分析与遥感,软件与库,Python · 命令行,处理雷达干涉影像，核对轨道、地形和相干性,https://github.com/isce-framework/isce2,,仓库,Apache 系列,https://github.com/isce-framework/isce2/blob/main/LICENSE,,,,,2026-12-18,,,,
+GeoServer,空间分析与遥感,软件与库,服务 / API,发布 WMS 与 WFS 图层，为内网地图提供统一入口,https://github.com/geoserver/geoserver,,仓库,GPL 系列,https://github.com/geoserver/geoserver/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+SUMO,交通荷载与应急调度,软件与库,命令行 · Python,仿真交通流与过桥车队，提取车速、间距和到达时刻,https://github.com/eclipse-sumo/sumo,VISSIM,仓库,EPL 系列,https://github.com/eclipse-sumo/sumo/blob/main/LICENSE,,,,,2026-12-18,,,,
+MATSim,交通荷载与应急调度,软件与库,开发库,评估网络中断后出行选择与区域交通需求重分配,https://github.com/matsim-org/matsim-libs,,仓库,待核,,,,,,2026-12-18,,,,
+NetworkX,交通荷载与应急调度,软件与库,Python,计算桥梁中断对路网连通和绕行距离的影响,https://github.com/networkx/networkx,,仓库,BSD 系列,https://github.com/networkx/networkx/blob/main/LICENSE.txt,networkx,https://pypi.org/project/networkx/,,,2026-12-18,,,,
+OSMnx,交通荷载与应急调度,软件与库,Python,构建道路有向图，检查桥隧分层、单向和道路等级,https://github.com/gboeing/osmnx,,仓库,MIT,https://github.com/gboeing/osmnx/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+OSRM,交通荷载与应急调度,软件与库,命令行 · 服务 / API,在本地计算路径和时间矩阵，比较抢修队到场时间,https://github.com/Project-OSRM/osrm-backend,,仓库,见原文,https://github.com/Project-OSRM/osrm-backend/blob/master/LICENSE.TXT,,,,,2026-12-18,,,,
+Valhalla,交通荷载与应急调度,软件与库,命令行 · 服务 / API,构建多模式路线与可达圈，比较断路前后的服务范围,https://github.com/valhalla/valhalla,,仓库,MIT,https://github.com/valhalla/valhalla/blob/master/COPYING,,,,,2026-12-18,,,,
+OR-Tools,交通荷载与应急调度,软件与库,Python,为抢修车辆和巡检任务建立容量、时窗与路径约束,https://github.com/google/or-tools,CPLEX 部分优化,仓库,Apache 系列,https://github.com/google/or-tools/blob/main/LICENSE,,,,,2026-12-18,,,,
+SimPy,交通荷载与应急调度,软件与库,Python,模拟抢修排队、备件到货与作业资源占用过程,https://simpy.readthedocs.io/,,页面,待核,,,,,,2026-12-18,,,,
+TrackEval,交通荷载与应急调度,软件与库,Python,量化车辆追踪漏检和身份切换，为车流统计验收,https://github.com/JonathonLuiten/TrackEval,,仓库,MIT,https://github.com/JonathonLuiten/TrackEval/blob/master/LICENSE,,,,,2026-12-18,,,,
+Mosquitto,物联网、告警与设备管理,软件与库,服务 / API · 命令行,搭建本地 MQTT 消息代理，按站点规划主题和访问边界,https://github.com/eclipse-mosquitto/mosquitto,,仓库,EPL 系列,https://github.com/eclipse-mosquitto/mosquitto/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+Paho MQTT,物联网、告警与设备管理,软件与库,Python,接收传感器消息，记录设备序号、重传与到达时间,https://github.com/eclipse-paho/paho.mqtt.python,,仓库,EPL 系列,https://github.com/eclipse-paho/paho.mqtt.python/blob/master/LICENSE.txt,paho-mqtt,https://pypi.org/project/paho-mqtt/,,,2026-12-18,,,,
+PyModbus,物联网、告警与设备管理,软件与库,Python,在授权试验台读取寄存器，核对字节序与换算系数,https://github.com/pymodbus-dev/pymodbus,,仓库,见原文,https://github.com/pymodbus-dev/pymodbus/blob/dev/LICENSE,pymodbus,https://pypi.org/project/pymodbus/,,,2026-12-18,,,,
+asyncua,物联网、告警与设备管理,软件与库,Python,通过 OPC UA 接入授权设备，保留质量码与源时间戳,https://github.com/FreeOpcUa/opcua-asyncio,,仓库,LGPL 系列,https://github.com/FreeOpcUa/opcua-asyncio/blob/master/COPYING,,,,,2026-12-18,,,,
+ThingsBoard CE,物联网、告警与设备管理,软件与库,服务 / API · 图形界面,管理设备档案、规则链和监测看板，选用前核对当前许可条件,https://github.com/thingsboard/thingsboard,,仓库,BSL 条款,https://github.com/thingsboard/thingsboard/blob/master/LICENSE,,,上游已列使用条件，部署前按版本核对规模和用途。,,2026-12-18,,,,
+Node-RED,物联网、告警与设备管理,软件与库,服务 / API · 图形界面,搭建采集、清洗和告警原型，分开原始与修正数据,https://github.com/node-red/node-red,,仓库,Apache 系列,https://github.com/node-red/node-red/blob/main/LICENSE,,,,,2026-12-18,,,,
+Apache Kafka,物联网、告警与设备管理,软件与库,服务 / API,为高频采集提供分区日志与回放，按设备规划有序性,https://github.com/apache/kafka,,仓库,Apache 系列,https://github.com/apache/kafka/blob/trunk/LICENSE,,,,,2026-12-18,,,,
+Apache Flink,物联网、告警与设备管理,软件与库,服务 / API,按事件时间开窗处理迟到数据，记录补算规则,https://github.com/apache/flink,,仓库,Apache 系列,https://github.com/apache/flink/blob/master/LICENSE,,,,,2026-12-18,,,,
+Telegraf,物联网、告警与设备管理,软件与库,命令行,汇集主机与设备指标，转换成统一采集字段,https://github.com/influxdata/telegraf,,仓库,MIT,https://github.com/influxdata/telegraf/blob/master/LICENSE,,,,,2026-12-18,,,,
+InfluxDB,物联网、告警与设备管理,软件与库,服务 / API,存储传感器时间序列，选型时核对不同版本的查询接口,https://github.com/influxdata/influxdb,,仓库,MIT 等,https://github.com/influxdata/influxdb/blob/main/LICENSE-MIT,,,,,2026-12-18,,,,
+TimescaleDB,物联网、告警与设备管理,软件与库,服务 / API,用 PostgreSQL 组织时序分区和聚合，区分扩展许可,https://github.com/timescale/timescaledb,,仓库,分组件授权,https://github.com/timescale/timescaledb/blob/main/LICENSE,,,,,2026-12-18,,,,
+Apache IoTDB,物联网、告警与设备管理,软件与库,服务 / API,按设备层次管理高频测点，评估压缩与降采样,https://github.com/apache/iotdb,,仓库,Apache 系列,https://github.com/apache/iotdb/blob/master/LICENSE,,,,,2026-12-18,,,,
+TDengine,物联网、告警与设备管理,软件与库,服务 / API,按设备标签组织时序记录，核查部署版本与企业功能,https://github.com/taosdata/TDengine,,仓库,AGPL 系列,https://github.com/taosdata/TDengine/blob/main/LICENSE,,,,,2026-12-18,,,,
+VictoriaMetrics,物联网、告警与设备管理,软件与库,服务 / API,汇总系统健康指标，观察写入延迟和积压,https://github.com/VictoriaMetrics/VictoriaMetrics,,仓库,Apache 系列,https://github.com/VictoriaMetrics/VictoriaMetrics/blob/master/LICENSE,,,,,2026-12-18,,,,
+Prometheus,物联网、告警与设备管理,软件与库,服务 / API,采集服务可用率、丢包等运行指标并定义报警条件,https://github.com/prometheus/prometheus,,仓库,Apache 系列,https://github.com/prometheus/prometheus/blob/main/LICENSE,,,,,2026-12-18,,,,
+Alertmanager,物联网、告警与设备管理,软件与库,服务 / API,配置报警分组、抑制与静默，复核恢复通知,https://github.com/prometheus/alertmanager,,仓库,Apache 系列,https://github.com/prometheus/alertmanager/blob/main/LICENSE,,,,,2026-12-18,,,,
+Grafana,物联网、告警与设备管理,软件与库,服务 / API · 图形界面,把实测、标记值与维修记录放到同一时间轴，核查告警依据,https://github.com/grafana/grafana,Power BI 看板,仓库,AGPL 系列,https://github.com/grafana/grafana/blob/main/LICENSE,,,,,2026-12-18,,,,
+Camber,物联网、告警与设备管理,软件与库,图形界面 · 服务 / API,导入桥梁多通道 CSV，管理资产与传感器，查看时频图、阈值状态和地图,https://github.com/vukovicvl/camber,,仓库,AGPL-3.0,https://github.com/vukovicvl/camber/blob/main/LICENSE,,,原名 BridgeQ。先用内置样例测试，平台阈值功能不代表工程预警已经验证,,2026-12-18,,,,
+NumPy,数值计算与统计,软件与库,Python,统一振动矩阵维度、精度和线性代数求解,https://github.com/numpy/numpy,MATLAB 数组计算,仓库,见原文,https://github.com/numpy/numpy/blob/main/LICENSE.txt,numpy,https://pypi.org/project/numpy/,,,2026-12-18,,,,
+pandas,数值计算与统计,软件与库,Python,按时间戳对齐多源观测，追踪重采样前后的缺测率,https://github.com/pandas-dev/pandas,Excel 数据整理,仓库,BSD 系列,https://github.com/pandas-dev/pandas/blob/main/LICENSE,pandas,https://pypi.org/project/pandas/,,,2026-12-18,,,,
+Polars,数值计算与统计,软件与库,Python,对大批传感器文件延迟扫描和分组聚合,https://github.com/pola-rs/polars,,仓库,见原文,https://github.com/pola-rs/polars/blob/main/LICENSE,polars,https://pypi.org/project/polars/,,,2026-12-18,,,,
+DuckDB,数值计算与统计,软件与库,Python · 命令行,直接用 SQL 联查 Parquet、CSV 与运维事件台账,https://github.com/duckdb/duckdb,,仓库,见原文,https://github.com/duckdb/duckdb/blob/main/LICENSE,duckdb,https://pypi.org/project/duckdb/,,,2026-12-18,,,,
+Apache Arrow,数值计算与统计,软件与库,Python · 开发库,用列式结构交换多语言监测数据，保留时间与类型元数据,https://github.com/apache/arrow,,仓库,Apache 系列,https://github.com/apache/arrow/blob/main/LICENSE.txt,pyarrow,https://pypi.org/project/pyarrow/,,,2026-12-18,,,,
+Dask,数值计算与统计,软件与库,Python,分块处理超出内存的传感器阵列，测试任务切分开销,https://github.com/dask/dask,,仓库,BSD 系列,https://github.com/dask/dask/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+SymPy,数值计算与统计,软件与库,Python,符号推导振动方程、求导和边界极限,https://github.com/sympy/sympy,Mathematica,仓库,见原文,https://github.com/sympy/sympy/blob/master/LICENSE,,,,,2026-12-18,,,,
+statsmodels,数值计算与统计,软件与库,Python,拟合含季节项的回归，检查残差自相关与置信区间,https://github.com/statsmodels/statsmodels,SPSS / Stata,仓库,见原文,https://github.com/statsmodels/statsmodels/blob/main/LICENSE.txt,statsmodels,https://pypi.org/project/statsmodels/,,,2026-12-18,,,,
+scikit-learn,数值计算与统计,软件与库,Python,建立回归和分类基线，按设备或桥梁分组交叉验证,https://github.com/scikit-learn/scikit-learn,,仓库,BSD 系列,https://github.com/scikit-learn/scikit-learn/blob/main/COPYING,scikit-learn,https://pypi.org/project/scikit-learn/,,,2026-12-18,,,,
+PyMC,数值计算与统计,软件与库,Python,用分层贝叶斯模型估计桥间差异和参数后验,https://github.com/pymc-devs/pymc,,仓库,Apache 系列,https://github.com/pymc-devs/pymc/blob/main/LICENSE,pymc,https://pypi.org/project/pymc/,,,2026-12-18,,,,
+NumPyro,数值计算与统计,软件与库,Python,用 JAX 加速概率推断，检查多链收敛与有效样本量,https://github.com/pyro-ppl/numpyro,,仓库,Apache 系列,https://github.com/pyro-ppl/numpyro/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+ArviZ,数值计算与统计,软件与库,Python,比较后验分布、预测检验与采样诊断,https://github.com/arviz-devs/arviz,,仓库,Apache 系列,https://github.com/arviz-devs/arviz/blob/main/LICENSE,,,,,2026-12-18,,,,
+GNU Octave,数值计算与统计,软件与库,命令行 · 图形界面,迁移矩阵与数值脚本，逐项检查专有函数和工具箱依赖,https://octave.org/,MATLAB,页面,待核,,,,,,2026-12-18,,,,
+R,数值计算与统计,软件与库,命令行 · 图形界面,复核统计检验、回归和生存分析，固定包版本,https://www.r-project.org/,SPSS / SAS,页面,待核,,,,,,2026-12-18,,,,
+Julia,数值计算与统计,软件与库,命令行,编写高性能科学计算与微分方程原型，保留环境清单,https://github.com/JuliaLang/julia,MATLAB,仓库,MIT,https://github.com/JuliaLang/julia/blob/master/LICENSE.md,,,,,2026-12-18,,,,
+JAX,反演、降阶与优化,软件与库,Python,对可微物理方程求导，比较自动微分与数值差分,https://github.com/jax-ml/jax,,仓库,Apache 系列,https://github.com/jax-ml/jax/blob/main/LICENSE,,,,,2026-12-18,,,,
+PyTorch,反演、降阶与优化,软件与库,Python,训练病害识别和序列模型，按桥梁与时间分离数据,https://github.com/pytorch/pytorch,,仓库,分组件核对,https://github.com/pytorch/pytorch/blob/main/LICENSE,,,,,2026-12-18,,,,
+TensorFlow,反演、降阶与优化,软件与库,Python,训练并转换边缘推理所需的神经网络,https://github.com/tensorflow/tensorflow,,仓库,Apache 系列,https://github.com/tensorflow/tensorflow/blob/master/LICENSE,,,,,2026-12-18,,,,
+PyTorch Geometric,反演、降阶与优化,软件与库,Python,用桥梁拓扑或管网连接构建图学习任务，保留方向和边权,https://github.com/pyg-team/pytorch_geometric,,仓库,见原文,https://github.com/pyg-team/pytorch_geometric/blob/master/LICENSE,,,,,2026-12-18,,,,
+DeepXDE,反演、降阶与优化,软件与库,Python,验证物理信息神经网络的方程残差、边界和观测误差,https://github.com/lululxvi/deepxde,,仓库,LGPL 系列,https://github.com/lululxvi/deepxde/blob/master/LICENSE,,,,,2026-12-18,,,,
+PhysicsNeMo,反演、降阶与优化,软件与库,Python,训练物理场代理模型，用独立工况检验外推误差,https://github.com/NVIDIA/physicsnemo,,仓库,Apache 系列,https://github.com/NVIDIA/physicsnemo/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+pyMOR,反演、降阶与优化,软件与库,Python,对重复求解的参数化方程构造降阶基底,https://github.com/pymor/pymor,,仓库,见原文,https://github.com/pymor/pymor/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+PyDMD,反演、降阶与优化,软件与库,Python,从时空快照提取动态模态，对照试验频率和衰减率,https://github.com/PyDMD/PyDMD,,仓库,MIT,https://github.com/PyDMD/PyDMD/blob/master/LICENSE,PyDMD,https://pypi.org/project/pydmd/,,,2026-12-18,,,,
+EZyRB,反演、降阶与优化,软件与库,Python,以高保真快照训练非侵入式降阶模型,https://github.com/mathLab/EZyRB,,仓库,MIT,https://github.com/mathLab/EZyRB/blob/master/LICENSE.rst,,,,,2026-12-18,,,,
+RBniCS,反演、降阶与优化,软件与库,Python,试验有限元投影降阶，注意与经典 FEniCS 环境的兼容性,https://github.com/RBniCS/RBniCS,,仓库,LGPL 系列,https://github.com/RBniCS/RBniCS/blob/master/COPYING,,,,,2026-12-18,,,,
+SMT,反演、降阶与优化,软件与库,Python,以有限元样本建立 Kriging 等代理，报告留出点误差,https://github.com/SMTorg/smt,,仓库,BSD 系列,https://github.com/SMTorg/smt/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+GPyTorch,反演、降阶与优化,软件与库,Python,用高斯过程建模温度与响应关系，输出不确定性区间,https://github.com/cornellius-gp/gpytorch,,仓库,MIT,https://github.com/cornellius-gp/gpytorch/blob/main/LICENSE,,,,,2026-12-18,,,,
+BoTorch,反演、降阶与优化,软件与库,Python,为高成本结构仿真挑选下一组试算参数,https://github.com/meta-pytorch/botorch,,仓库,MIT,https://github.com/meta-pytorch/botorch/blob/main/LICENSE,,,,,2026-12-18,,,,
+pymoo,反演、降阶与优化,软件与库,Python,比较俘能效率、体积和应力约束的 Pareto 前沿,https://github.com/the-dual-space/pymoo,Isight 优化,仓库,Apache 系列,https://github.com/the-dual-space/pymoo/blob/main/LICENSE,pymoo,https://pypi.org/project/pymoo/,,,2026-12-18,,,,
+Optuna,反演、降阶与优化,软件与库,Python,管理超参数搜索、重复试验与提前终止，隔离最终测试集,https://github.com/optuna/optuna,,仓库,MIT,https://github.com/optuna/optuna/blob/master/LICENSE,optuna,https://pypi.org/project/optuna/,,,2026-12-18,,,,
+CVXPY,反演、降阶与优化,软件与库,Python,表达传感器权重和资源分配中的凸优化问题,https://github.com/cvxpy/cvxpy,CVX,仓库,Apache 系列,https://github.com/cvxpy/cvxpy/blob/master/LICENSE,,,,,2026-12-18,,,,
+Pyomo,反演、降阶与优化,软件与库,Python,建立巡检排程与整数优化模型，单独选择求解器,https://github.com/Pyomo/pyomo,,仓库,见原文,https://github.com/Pyomo/pyomo/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+HiGHS,反演、降阶与优化,软件与库,Python · 命令行,求解线性和混合整数规划，记录最优性间隙,https://github.com/ERGO-Code/HiGHS,Gurobi 部分模型,仓库,MIT,https://github.com/ERGO-Code/HiGHS/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+CasADi,反演、降阶与优化,软件与库,Python,建立系统辨识和最优控制问题，检查离散化误差,https://github.com/casadi/casadi,,仓库,LGPL 系列,https://github.com/casadi/casadi/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+OpenModelica,反演、降阶与优化,软件与库,图形界面 · 命令行,组合机械、电气与热系统模型，检查功率平衡,https://github.com/OpenModelica/OpenModelica,Dymola / Simulink,仓库,待核,,,,,,2026-12-18,,,,
+PySINDy,反演、降阶与优化,软件与库,Python,从响应序列辨识稀疏动力学方程，用留出激励检查外推误差和微分噪声,https://github.com/dynamicslab/pysindy,,仓库,MIT,https://github.com/dynamicslab/pysindy/blob/main/LICENSE,pysindy,https://pypi.org/project/pysindy/,,,2026-12-18,,,,
+emcee,反演、降阶与优化,软件与库,Python,用集合采样估计支座刚度、阻尼等参数的联合后验，检查链混合与参数相关性,https://github.com/dfm/emcee,,仓库,MIT,https://github.com/dfm/emcee/blob/main/LICENSE,emcee,https://pypi.org/project/emcee/,,,2026-12-18,,,,
+PINTS,反演、降阶与优化,软件与库,Python,把动力响应模型和测量误差模型分开，比较时序反演中不同噪声假设的影响,https://github.com/pints-team/pints,,仓库,BSD-3-Clause,https://github.com/pints-team/pints/blob/main/LICENSE.md,pints,https://pypi.org/project/pints/,,,2026-12-18,,,,
+StructuralIdentifiability.jl,反演、降阶与优化,软件与库,开发库,对简化常微分方程模型检查参数的结构可辨识性，再决定是否增加观测量,https://github.com/SciML/StructuralIdentifiability.jl,,仓库,MIT,https://github.com/SciML/StructuralIdentifiability.jl/blob/master/LICENSE.md,,,Julia 工具。理论可辨识性需与噪声、采样约束下的估计精度分开报告,,2026-12-18,,,,
+ZZY Paper Review,论文、专利与科研 Skills,技能与连接器,Skills / MCP,复算关键结果、逐处核查引文，对照原稿与回复信复核返修,https://github.com/ethanzaiyu/zzy-paper-review-JCR-1,,仓库,未见总许可,,,,仓库公开，复用和分发需另核授权。,,2026-12-18,,,,
+Patent Drafting Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,从方案整理技术交底和权利要求草稿，复核附图编号与实现依据,https://github.com/Xuzhen-Li/patent-drafting-skills,,仓库,MIT,https://github.com/Xuzhen-Li/patent-drafting-skills/blob/main/LICENSE,,,以公开案例试用，未公开交底材料留在授权环境。,,2026-12-18,,,,
+RE-paper-writing,论文、专利与科研 Skills,技能与连接器,Skills / MCP,规划论文结构和证据需求，逐条核实生成内容与来源,https://github.com/Research-Equality/RE-paper-writing,,仓库,MIT,https://github.com/Research-Equality/RE-paper-writing/blob/main/LICENSE,,,,,2026-12-18,,,,
+Scientific Agent Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,按任务挑选统计、计算与文献模块，逐个核对外部服务和依赖,https://github.com/K-Dense-AI/scientific-agent-skills,,仓库,MIT,https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+Scholar Kit,论文、专利与科研 Skills,技能与连接器,Skills / MCP,组织引用、LaTeX 与数学检查，保留人工复核记录,https://github.com/yy/scholar-kit,,仓库,MIT,https://github.com/yy/scholar-kit/blob/main/LICENSE,,,,,2026-12-18,,,,
+Nature Paper Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,练习稿件叙事和返修组织，具体稿约以目标期刊为准,https://github.com/Boom5426/Nature-Paper-Skills,,仓库,MIT,https://github.com/Boom5426/Nature-Paper-Skills/blob/main/LICENSE,,,,,2026-12-18,,,,
+Academic Paper Writing Skill,论文、专利与科研 Skills,技能与连接器,Skills / MCP,试读写作工作流，用公开片段检查结构和事实保持,https://github.com/nkyeah/academic-paper-writing-skill,,仓库,MIT,https://github.com/nkyeah/academic-paper-writing-skill/blob/main/LICENSE,,,,,2026-12-18,,,,
+Awesome Paper Research Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,按研究阶段筛选论文技能，安装前回到原项目,https://github.com/fengmo11/awesome-paper-research-skills,,仓库,MIT,https://github.com/fengmo11/awesome-paper-research-skills/blob/main/LICENSE,,,,,2026-12-18,,,,
+Research Agent Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,选择检索与证据整理任务，核对每项技能的输入和输出,https://github.com/KalarisLabs/research-agent-skills,,仓库,MIT,https://github.com/KalarisLabs/research-agent-skills/blob/main/LICENSE,,,,,2026-12-18,,,,
+Claude Sciencing,论文、专利与科研 Skills,技能与连接器,Skills / MCP,借鉴文献记录和可追溯工作方式，原项目偏生命科学,https://github.com/dsatory/claude-sciencing,,仓库,MIT,https://github.com/dsatory/claude-sciencing/blob/main/LICENSE,,,,,2026-12-18,,,,
+Anthropic Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,参考文档生成与技能组织方式，逐个子目录检查授权,https://github.com/anthropics/skills,,仓库,逐项核对,,,,不同子目录许可可能不同。,,2026-12-18,,,,
+OpenAI Plugins,论文、专利与科研 Skills,技能与连接器,Skills / MCP,查阅 Codex 插件与技能示例，原 OpenAI Skills 项目已提示迁移,https://github.com/openai/plugins,,仓库,逐项核对,,,,,,2026-12-18,,,,
+Agent Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,查阅技能文件规范与验证工具，便于维护实验室工作流,https://github.com/agentskills/agentskills,,仓库,Apache 系列,https://github.com/agentskills/agentskills/blob/main/LICENSE,,,,,2026-12-18,,,,
+Zotero,文献、专利检索与文档解析,软件与库,图形界面,组织文献、附件和引注，按项目维护可追溯条目,https://github.com/zotero/zotero,EndNote,仓库,AGPL 系列,https://www.zotero.org/support/licensing,,,,,2026-12-18,,,,
+Better BibTeX,文献、专利检索与文档解析,软件与库,图形界面,为 Zotero 固定引用键，自动导出 BibTeX 文献库,https://github.com/retorquere/zotero-better-bibtex,,仓库,MIT,https://github.com/retorquere/zotero-better-bibtex/blob/master/LICENSE,,,,,2026-12-18,,,,
+JabRef,文献、专利检索与文档解析,软件与库,图形界面,检查 BibTeX 字段、重复条目与附件路径,https://github.com/JabRef/jabref,EndNote,仓库,MIT,https://github.com/JabRef/jabref/blob/main/LICENSE,,,,,2026-12-18,,,,
+Docling,文献、专利检索与文档解析,软件与库,Python · 命令行,把复杂 PDF 和表格转为结构化文本，保留页码以便回查,https://github.com/docling-project/docling,,仓库,MIT,https://github.com/docling-project/docling/blob/main/LICENSE,docling,https://pypi.org/project/docling/,,,2026-12-18,,,,
+MinerU,文献、专利检索与文档解析,软件与库,Python · 命令行,解析多栏论文与公式，抽查图表、上下标和特殊单位,https://github.com/opendatalab/MinerU,,仓库,MinerU 条款,https://github.com/opendatalab/MinerU/blob/master/LICENSE.md,,,含附加条件。,,2026-12-18,,,,
+GROBID,文献、专利检索与文档解析,软件与库,服务 / API,从论文中提取标题、作者、参考文献和正文 TEI,https://github.com/grobidOrg/grobid,,仓库,Apache 系列,https://github.com/grobidOrg/grobid/blob/master/LICENSE,,,,,2026-12-18,,,,
+MarkItDown,文献、专利检索与文档解析,软件与库,Python · 命令行,将办公文档转换为可检索的 Markdown，原始版式另存,https://github.com/microsoft/markitdown,,仓库,MIT,https://github.com/microsoft/markitdown/blob/main/LICENSE,,,,,2026-12-18,,,,
+OCRmyPDF,文献、专利检索与文档解析,软件与库,命令行,为扫描件生成可搜索文本层，保留原始影像,https://github.com/ocrmypdf/OCRmyPDF,,仓库,MPL 系列,https://github.com/ocrmypdf/OCRmyPDF/blob/main/LICENSE,,,,,2026-12-18,,,,
+Tesseract,文献、专利检索与文档解析,软件与库,命令行,离线识别标牌与扫描表格，抽查数字和单位,https://github.com/tesseract-ocr/tesseract,,仓库,Apache 系列,https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE,,,,,2026-12-18,,,,
+PaddleOCR,文献、专利检索与文档解析,软件与库,Python,处理中文图纸和表格文字，单独评估小字号与旋转标注,https://github.com/PaddlePaddle/PaddleOCR,,仓库,Apache 系列,https://github.com/PaddlePaddle/PaddleOCR/blob/main/LICENSE,,,,,2026-12-18,,,,
+pdfplumber,文献、专利检索与文档解析,软件与库,Python,从有文本层的 PDF 按坐标提取表格和字符,https://github.com/jsvine/pdfplumber,,仓库,MIT,https://github.com/jsvine/pdfplumber/blob/stable/LICENSE.txt,,,,,2026-12-18,,,,
+OpenAlex,文献、专利检索与文档解析,在线资源,服务 / API,查找相关工作与引文关系，下载和 API 配额按平台说明,https://openalex.org/,,页面,访问条款,,,,,,2026-12-18,,,,
+Crossref,文献、专利检索与文档解析,在线资源,服务 / API,核验 DOI、期刊和题录，文献是否支持主张仍须读原文,https://www.crossref.org/,,页面,访问条款,,,,,,2026-12-18,,,,
+OpenCitations,文献、专利检索与文档解析,在线资源,服务 / API,按标识符获取可用引用关系，记录覆盖范围,https://opencitations.net/,,页面,访问条款,,,,,,2026-12-18,,,,
+Espacenet,文献、专利检索与文档解析,在线资源,图形界面,查阅专利族与分类号，核对权利要求与公开日,https://www.epo.org/en/searching-for-patents/technical/espacenet,,页面,访问条款,,,,,,2026-12-18,,,,
+WIPO PATENTSCOPE,文献、专利检索与文档解析,在线资源,图形界面,按关键词、申请人及分类号交叉查阅公开专利文献,https://patentscope.wipo.int/,,页面,访问条款,,,,页面依赖浏览器脚本，可能需要登录。,,2026-12-18,,,,
+Matplotlib,学术绘图与成果输出,软件与库,Python,按期刊栏宽绘制载荷、频谱与误差图，导出矢量图,https://github.com/matplotlib/matplotlib,Origin,仓库,待核,,matplotlib,https://pypi.org/project/matplotlib/,,,2026-12-18,,,,
+SciencePlots,学术绘图与成果输出,软件与库,Python,统一 Matplotlib 图形样式，检查字体和 LaTeX 依赖,https://github.com/garrettj403/SciencePlots,,仓库,MIT,https://github.com/garrettj403/SciencePlots/blob/master/LICENSE,SciencePlots,https://pypi.org/project/scienceplots/,,,2026-12-18,,,,
+Seaborn,学术绘图与成果输出,软件与库,Python,展示温度分组、残差分布和传感器关联,https://github.com/mwaskom/seaborn,Origin,仓库,见原文,https://github.com/mwaskom/seaborn/blob/master/LICENSE.md,seaborn,https://pypi.org/project/seaborn/,,,2026-12-18,,,,
+Plotly,学术绘图与成果输出,软件与库,Python,绘制支持缩放与悬浮读数的长时序交互图,https://github.com/plotly/plotly.py,,仓库,MIT,https://github.com/plotly/plotly.py/blob/main/LICENSE.txt,plotly,https://pypi.org/project/plotly/,,,2026-12-18,,,,
+Inkscape,学术绘图与成果输出,软件与库,图形界面 · 命令行,编辑论文矢量插图和专利黑白附图，保留文字与图层,https://gitlab.com/inkscape/inkscape,Illustrator,页面,待核,,,,,,2026-12-18,,,,
+Graphviz,学术绘图与成果输出,软件与库,命令行,从文本批量生成管网拓扑、计算依赖与关系图,https://graphviz.org/,Visio,页面,待核,,,,,,2026-12-18,,,,
+Mermaid,学术绘图与成果输出,软件与库,开发库,在 Markdown 中维护可对照版本的时序和流程图,https://github.com/mermaid-js/mermaid,,仓库,MIT,https://github.com/mermaid-js/mermaid/blob/develop/LICENSE,,,,,2026-12-18,,,,
+D2,学术绘图与成果输出,软件与库,命令行,按文本定义导出科研系统架构图与流程图,https://github.com/d2lang/d2,,仓库,MPL 系列,https://github.com/d2lang/d2/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+diagrams.net,学术绘图与成果输出,软件与库,图形界面,绘制监测系统、实验连接和技术交底示意图,https://github.com/jgraph/drawio,Visio,仓库,Apache 系列,https://github.com/jgraph/drawio/blob/dev/LICENSE,,,,,2026-12-18,,,,
+CeTZ,学术绘图与成果输出,软件与库,开发库,在 Typst 中编写参数化几何图和尺寸标注,https://github.com/cetz-package/cetz,,仓库,LGPL 系列,https://github.com/cetz-package/cetz/blob/master/LICENSE,,,,,2026-12-18,,,,
+Pandoc,学术绘图与成果输出,软件与库,命令行,批量转换 Markdown、DOCX 与 LaTeX，检查引注及公式,https://github.com/jgm/pandoc,,仓库,LGPL 系列,https://github.com/jgm/pandoc/blob/main/COPYING.md,,,,,2026-12-18,,,,
+Typst,学术绘图与成果输出,软件与库,命令行,以可复用模板编译公式、技术报告和专利附页,https://github.com/typst/typst,,仓库,Apache 系列,https://github.com/typst/typst/blob/main/LICENSE,,,,,2026-12-18,,,,
+Quarto,学术绘图与成果输出,软件与库,命令行,把数据、代码和图表组织为可重新生成的科研报告,https://github.com/quarto-dev/quarto-cli,,仓库,MIT,https://github.com/quarto-dev/quarto-cli/blob/main/COPYING.md,,,,,2026-12-18,,,,
+python-docx,学术绘图与成果输出,软件与库,Python,从结构化结果生成 Word 表格与交底文档，校对样式,https://github.com/python-openxml/python-docx,Word 批处理,仓库,MIT,https://github.com/python-openxml/python-docx/blob/master/LICENSE,python-docx,https://pypi.org/project/python-docx/,,,2026-12-18,,,,
+openpyxl,学术绘图与成果输出,软件与库,Python,读写 XLSX 监测台账和审稿整改表，公式计算另行验证,https://openpyxl.readthedocs.io/,,页面,待核,,openpyxl,https://pypi.org/project/openpyxl/,,,2026-12-18,,,,
+PptxGenJS,学术绘图与成果输出,软件与库,开发库,批量生成可编辑的汇报页与图表，检查母版和文字溢出,https://github.com/gitbrent/PptxGenJS,,仓库,MIT,https://github.com/gitbrent/PptxGenJS/blob/master/LICENSE,,,,,2026-12-18,,,,
+LibreOffice,学术绘图与成果输出,软件与库,图形界面 · 命令行,在 Linux 上批量导出办公文档为 PDF，检查缺字与分页,https://www.libreoffice.org/,Microsoft Office,页面,待核,,,,,,2026-12-18,,,,
+llama.cpp,本地 AI 与科研应用,软件与库,命令行,运行量化本地模型，记录上下文长度、吞吐与内存占用,https://github.com/ggml-org/llama.cpp,,仓库,MIT,https://github.com/ggml-org/llama.cpp/blob/master/LICENSE,,,,,2026-12-18,,,,
+MLX LM,本地 AI 与科研应用,软件与库,Python · 命令行,在 Apple Silicon 运行语言模型，评估统一内存与量化误差,https://github.com/ml-explore/mlx-lm,,仓库,MIT,https://github.com/ml-explore/mlx-lm/blob/main/LICENSE,,,,,2026-12-18,,,,
+vLLM,本地 AI 与科研应用,软件与库,服务 / API · 命令行,在兼容 GPU 环境部署模型服务，测并发延迟和显存峰值,https://github.com/vllm-project/vllm,,仓库,Apache 系列,https://github.com/vllm-project/vllm/blob/main/LICENSE,,,,,2026-12-18,,,,
+SGLang,本地 AI 与科研应用,软件与库,服务 / API · 命令行,组织推理服务与结构化输出测试，比较不同批次的吞吐,https://github.com/sgl-project/sglang,,仓库,Apache 系列,https://github.com/sgl-project/sglang/blob/main/LICENSE,,,,,2026-12-18,,,,
+Ollama,本地 AI 与科研应用,软件与库,服务 / API · 命令行,管理本地推理模型并提供 API，模型权重另核许可,https://github.com/ollama/ollama,,仓库,MIT,https://github.com/ollama/ollama/blob/main/LICENSE,,,,,2026-12-18,,,,
+Open WebUI,本地 AI 与科研应用,软件与库,服务 / API · 图形界面,搭建内网对话入口，核查品牌条款与数据出站设置,https://github.com/open-webui/open-webui,,仓库,品牌条款,https://github.com/open-webui/open-webui/blob/main/LICENSE,,,核对品牌与部署条件。,,2026-12-18,,,,
+Qdrant,本地 AI 与科研应用,软件与库,服务 / API,存储规范和论文片段向量，按版本与文档类型过滤,https://github.com/qdrant/qdrant,,仓库,Apache 系列,https://github.com/qdrant/qdrant/blob/master/LICENSE,,,,,2026-12-18,,,,
+FAISS,本地 AI 与科研应用,软件与库,Python,比较本地相似检索的准确率、内存和召回速度,https://github.com/facebookresearch/faiss,,仓库,MIT,https://github.com/facebookresearch/faiss/blob/main/LICENSE,,,,,2026-12-18,,,,
+RAGFlow,本地 AI 与科研应用,软件与库,服务 / API · 图形界面,组织文档分块与检索问答，抽样核对引用原页,https://github.com/infiniflow/ragflow,,仓库,Apache 系列,https://github.com/infiniflow/ragflow/blob/main/LICENSE,,,,,2026-12-18,,,,
+LlamaIndex,本地 AI 与科研应用,软件与库,Python,搭建可回查的本地论文索引，记录切分和检索参数,https://github.com/run-llama/llama_index,,仓库,MIT,https://github.com/run-llama/llama_index/blob/main/LICENSE,,,,,2026-12-18,,,,
+LangGraph,本地 AI 与科研应用,软件与库,Python,把资料提取、计算、复核编排成有人工确认点的流程,https://github.com/langchain-ai/langgraph,,仓库,MIT,https://github.com/langchain-ai/langgraph/blob/main/LICENSE,,,,,2026-12-18,,,,
+DSPy,本地 AI 与科研应用,软件与库,Python,用固定评测集优化问答流程，留独立测试集,https://github.com/stanfordnlp/dspy,,仓库,MIT,https://github.com/stanfordnlp/dspy/blob/main/LICENSE,,,,,2026-12-18,,,,
+FastAPI,本地 AI 与科研应用,软件与库,Python,将已验证的频率识别或传感器质检程序封装为接口,https://github.com/fastapi/fastapi,,仓库,MIT,https://github.com/fastapi/fastapi/blob/master/LICENSE,fastapi,https://pypi.org/project/fastapi/,,,2026-12-18,,,,
+Streamlit,本地 AI 与科研应用,软件与库,Python,快速搭建科研原型和数据筛选页面,https://github.com/streamlit/streamlit,,仓库,Apache 系列,https://github.com/streamlit/streamlit/blob/develop/LICENSE,streamlit,https://pypi.org/project/streamlit/,,,2026-12-18,,,,
+Gradio,本地 AI 与科研应用,软件与库,Python,制作模型输入输出对照界面，私有数据禁用公开分享,https://github.com/gradio-app/gradio,,仓库,Apache 系列,https://github.com/gradio-app/gradio/blob/main/LICENSE,,,,,2026-12-18,,,,
+Dash,本地 AI 与科研应用,软件与库,Python,构建桥梁测点联动与多时间窗比较看板,https://github.com/plotly/dash,,仓库,MIT,https://github.com/plotly/dash/blob/dev/LICENSE,dash,https://pypi.org/project/dash/,,,2026-12-18,,,,
+Panel,本地 AI 与科研应用,软件与库,Python,将 Python 图表、参数与计算结果组合为交互应用,https://github.com/holoviz/panel,,仓库,见原文,https://github.com/holoviz/panel/blob/main/LICENSE.txt,,,,,2026-12-18,,,,
+uv,科研复现与工程交付,软件与库,命令行,锁定每个科研项目的 Python 版本与第三方依赖,https://github.com/astral-sh/uv,,仓库,MIT 等,https://github.com/astral-sh/uv/blob/main/LICENSE-MIT,,,,,2026-12-18,,,,
+DVC,科研复现与工程交付,软件与库,命令行,为大规模传感器数据和模型记录版本与校验信息,https://github.com/treeverse/dvc,,仓库,Apache 系列,https://github.com/treeverse/dvc/blob/main/LICENSE,,,,,2026-12-18,,,,
+Snakemake,科研复现与工程交付,软件与库,命令行,按文件依赖调度预处理、仿真与出图，支持失败后续跑,https://github.com/snakemake/snakemake,,仓库,见原文,https://github.com/snakemake/snakemake/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+MLflow,科研复现与工程交付,软件与库,Python,追踪参数、指标、模型和算例产物，便于对照历史试验,https://github.com/mlflow/mlflow,,仓库,Apache 系列,https://github.com/mlflow/mlflow/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+JupyterLab,科研复现与工程交付,软件与库,图形界面,组织可交互计算笔记，交付前从空内核顺序重跑,https://github.com/jupyterlab/jupyterlab,,仓库,见原文,https://github.com/jupyterlab/jupyterlab/blob/main/LICENSE,,,,,2026-12-18,,,,
+Papermill,科研复现与工程交付,软件与库,Python · 命令行,对桥号、时间与工况参数批量执行笔记本,https://github.com/nteract/papermill,,仓库,BSD 系列,https://github.com/nteract/papermill/blob/main/LICENSE,,,,,2026-12-18,,,,
+pytest,科研复现与工程交付,软件与库,命令行,将手算梁、标准信号和边界条件写成回归测试,https://github.com/pytest-dev/pytest,,仓库,MIT,https://github.com/pytest-dev/pytest/blob/main/LICENSE,,,,,2026-12-18,,,,
+Hypothesis,科研复现与工程交付,软件与库,Python,用属性测试覆盖单位换算、空输入和极端传感器值,https://github.com/HypothesisWorks/hypothesis,,仓库,MPL 系列,https://github.com/HypothesisWorks/hypothesis/blob/master/LICENSE.txt,,,,,2026-12-18,,,,
+Playwright,科研复现与工程交付,软件与库,Python · 命令行,自动检查监测平台筛选、导出和图表交互,https://github.com/microsoft/playwright,,仓库,Apache 系列,https://github.com/microsoft/playwright/blob/main/LICENSE,,,,,2026-12-18,,,,
+Ruff,科研复现与工程交付,软件与库,命令行,批量检查与格式化科研 Python 脚本,https://github.com/astral-sh/ruff,,仓库,MIT,https://github.com/astral-sh/ruff/blob/main/LICENSE,,,,,2026-12-18,,,,
+Podman,科研复现与工程交付,软件与库,命令行,在独立容器内复现实验环境，限制挂载与写入,https://github.com/podman-container-tools/podman,,仓库,Apache 系列,https://github.com/podman-container-tools/podman/blob/main/LICENSE,,,,,2026-12-18,,,,
+Apptainer,科研复现与工程交付,软件与库,命令行,在共享 Linux 与高性能计算集群上携带求解器环境,https://github.com/apptainer/apptainer,,仓库,BSD 系列,https://github.com/apptainer/apptainer/blob/main/LICENSE.md,,,,,2026-12-18,,,,
+git-annex,科研复现与工程交付,软件与库,命令行,跨工作站跟踪大文件副本和可用性，分开存放代码与原始记录,https://git-annex.branchable.com/,,页面,待核,,,,,,2026-12-18,,,,
+KW51 铁路桥监测,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按加固前、施工期与加固后切分，比较环境影响与模态变化,https://zenodo.org/records/3745914,,页面,访问条款,,,,,,2026-12-18,,,,
+KW51 有限元模型,桥梁实测与结构基准,数据与算例,数据与算例 · MATLAB 依赖,数值模型。和同桥实测记录配对，先核查求解器格式、测点及坐标,https://zenodo.org/records/17366772,,页面,访问条款,,,,含蓝图、列车准静力与模态示例，原脚本依赖 MATLAB 与 Stabil。仿真和同桥观测须分栏,,2026-12-18,,,,
+Hell Bridge 试验场,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。按施加损伤阶段留出，检查损伤识别对工况的敏感性,https://zenodo.org/records/14632942,,页面,访问条款,,,,v4 附 100 Hz HDF5、布点图及结构图。足尺退役试验桥已经迁至新基础,,2026-12-18,,,,
+钢纵梁桥静动载试验,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。用静载响应交叉检查环境振动识别出的变化,https://zenodo.org/records/15497673,,页面,访问条款,,,,Route 345 请用 v2。作者已修正 v1 将多个场景应变错误取自同一场景的问题,,2026-12-18,,,,
+Bergsøysund 浮桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按风浪条件分层分析环境与结构响应的关系,https://zenodo.org/records/8051201,,页面,访问条款,,,,发布文件为 2 Hz 与 10 Hz，风浪和浮托边界与陆上桥梁不同,,2026-12-18,,,,
+Gjemnessund 桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。对齐长期风况与加速度，用不同时期检验稳定性,https://zenodo.org/records/5979695,,页面,访问条款,,,,发布文件为 2 Hz 与 10 Hz，不能替代 200 Hz 原采样记录,,2026-12-18,,,,
+瑞典钢桥监测,桥梁实测与结构基准,数据与算例,数据与算例,Vänersborg 铁路开启桥。按 64 次开桥事件比较已确认断裂前、中、后的信号,https://zenodo.org/records/8300495,,页面,访问条款,,,,,,2026-12-18,,,,
+混凝土箱梁桥荷载试验,桥梁实测与结构基准,数据与算例,数据与算例,荷载试验与监测。先区分已知荷载和运营事件再作对照,https://zenodo.org/records/18860209,,页面,访问条款,,,,,,2026-12-18,,,,
+FHWA NBI,桥梁实测与结构基准,数据与算例,数据与算例,桥梁资产清单。按年度核对字段定义与编码变化，研究桥龄和状态分布,https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm,,页面,访问条款,,,,,,2026-12-18,,,,
+Z24 桥试验,桥梁实测与结构基准,数据与算例,数据与算例,瑞士斜交预应力混凝土箱梁桥。对照长期温变与拆除前的分阶段损伤试验,https://bwk.kuleuven.be/bwm/z24,,页面,非商业研究,https://bwk.kuleuven.be/bwm/z24,,,KU Leuven 限非商业研究，需登记、致谢并引用相关论文，不得转交第三方,,2026-12-18,,,,
+openLAB 损伤加载,桥梁实测与结构基准,数据与算例,数据与算例,对比不同损伤阶段的激振与振动速度，按轨道车辆位置区分通过事件,https://zenodo.org/records/18546379,,页面,访问条款,,,,,,2026-12-18,,,,
+openLAB 混凝土硬化,桥梁实测与结构基准,数据与算例,数据与算例,跟踪施工期温度和加速度，研究早龄期混凝土动力特性演变,https://zenodo.org/records/12735389,,页面,访问条款,,,,公开上传部分为 49 天，不能按整个施工期连续数据使用,,2026-12-18,,,,
+FLOOD-SHAB 斜拉桥,桥梁实测与结构基准,数据与算例,数据与算例,对齐水文事件、索力和模态指标，识别环境扰动和缺测,https://zenodo.org/records/20443860,,页面,访问条款,,,,约半小时一条特征记录，不含原始加速度时程。水位是上游代理量,,2026-12-18,,,,
+钢桁架缩尺试验,桥梁实测与结构基准,数据与算例,数据与算例,根据缩尺试件的应变与位移比较不同构件缺失后的传力变化,https://zenodo.org/records/15658671,,页面,访问条款,,,,属于实验室数据，外推前核查相似准则、支承和加载条件,,2026-12-18,,,,
+桁架桥连续倒塌案例库,桥梁实测与结构基准,数据与算例,数据与算例,按桥型、初始损伤、破坏传播与后果检索历史案例，建立待验证的场景集合,https://zenodo.org/records/8154618,,页面,访问条款,,,,案例字段不提供可直接标定触发阈值的同步传感器波形,,2026-12-18,,,,
+6 米钢桁架振动基准,桥梁实测与结构基准,数据与算例,数据与算例,Q235 简支桁架模型。比较激振器与两轴车下 16 个结构状态的加速度或位移,https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset,,仓库,Apache-2.0,https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset/blob/main/LICENSE,,,数据下载位于仓库说明，仓库许可与外部数据使用条件分别核对,,2026-12-18,,,,
+Munich 试验桥样例,桥梁实测与结构基准,数据与算例,数据与算例 · Python · MATLAB 依赖,复现一次加载试验的加速度、应变、力和倾角时程，用 Python 或 MATLAB 核对读数,https://github.com/imcs-compsim/munich-bridge-data,,仓库,MIT,https://github.com/imcs-compsim/munich-bridge-data/blob/main/LICENSE,,,仓库只含一组样例，完整数据另向作者申请,,2026-12-18,,,,
+CODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,混凝土桥梁多标签病害图像，训练前核对标注粒度与许可,https://zenodo.org/records/2620293,,页面,访问条款,,,,,,2026-12-18,,,,
+SegCODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,源于 CODEBRIM 的裂缝分割标注，勿将两者当独立外测,https://zenodo.org/records/10071534,,页面,访问条款,,,,,,2026-12-18,,,,
+dacl10k Toolkit,巡检、管网与灾害数据,示例与原型,Python,按上游说明取得桥检数据并复用标注与评估工具,https://github.com/phiyodr/dacl10k-toolkit,,仓库,待核,,,,,,2026-12-18,,,,
+Bridge Crack Dataset,巡检、管网与灾害数据,数据与算例,数据与算例,桥梁裂缝图像。按原始来源分组，避免邻近裁片跨集合,https://zenodo.org/records/17905739,,页面,访问条款,,,,,,2026-12-18,,,,
+FIND 裂缝融合图像,巡检、管网与灾害数据,数据与算例,数据与算例,比较融合图像对裂缝识别的增益，核查原图与衍生图对应关系,https://zenodo.org/records/6383044,,页面,访问条款,,,,,,2026-12-18,,,,
+桥梁无人机激光点云,巡检、管网与灾害数据,数据与算例,数据与算例,航测点云。检查遮挡与密度对构件提取的影响,https://zenodo.org/records/18531104,,页面,访问条款,,,,,,2026-12-18,,,,
+桥梁合成三维点云,巡检、管网与灾害数据,数据与算例,数据与算例,合成数据。仅用于预训练或算法测试，单列真实点云上的结果,https://zenodo.org/records/18593422,,页面,访问条款,,,,,,2026-12-18,,,,
+BattLeDIM,巡检、管网与灾害数据,数据与算例,数据与算例,供水漏损仿真基准。比较泄漏定位偏差、误报与首次检出延迟,https://zenodo.org/records/4017659,,页面,访问条款,,,,,,2026-12-18,,,,
+BattLeDIM 评测程序,巡检、管网与灾害数据,数据与算例,数据与算例,固定版本的评测代码与数据生成器，检查与所选数据的对应关系,https://zenodo.org/records/6962143,,页面,访问条款,,,,,,2026-12-18,,,,
+SWMM 排水与入渗池模型,巡检、管网与灾害数据,数据与算例,数据与算例,模型文件。复核降雨、入渗边界和节点积水，勿作本地实测,https://zenodo.org/records/19606749,,页面,访问条款,,,,,,2026-12-18,,,,
+USGS 地震目录,巡检、管网与灾害数据,数据与算例,数据与算例,检索地震事件时间、位置与震级，注意目录不提供桥址实测响应,https://earthquake.usgs.gov/earthquakes/search/,,页面,访问条款,,,,,,2026-12-18,,,,
+PEER NGA-West2,巡检、管网与灾害数据,数据与算例,数据与算例,按场地和震源参数选强震记录，下载需遵守账户及使用条款,https://ngawest2.berkeley.edu/,,页面,平台条款,,,,,,2026-12-18,,,,
+Firemodels EXP,巡检、管网与灾害数据,数据与算例,数据与算例,对照火灾试验测点和 FDS 模拟结果，检查仪器位置与时间对齐,https://github.com/firemodels/exp,,仓库,NIST 声明,https://github.com/firemodels/exp/blob/master/LICENSE.md,,,,,2026-12-18,,,,

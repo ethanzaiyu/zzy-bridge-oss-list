@@ -73,6 +73,17 @@ with (R/"data/tools.csv").open(encoding="utf-8-sig",newline="") as f:
     assert len(values)==len(data)+1 and {v[5] for v in values[1:]}==urls
     assert {len(v) for v in values}=={len(values[0])}
     assert all(not re.match('^[+=@-]',c) for v in values for c in v)
+news=sorted([x for x in data if x.get('radar')],key=lambda t:t['radar']['date'],reverse=True)
+assert '#view=updates' in home and 'data-feed="updates"' in web
+log=read('UPDATES.md')
+for x in news[:20]:
+    meta=x['radar']
+    assert all(v in log for v in [x['url'],meta['date'],meta['version'],meta['why'],meta['source']])
+for t,row in zip(data,values[1:]):
+    assert row[5]==t['url']
+    assert row[14]==t.get('radar',{}).get('date',d['asof'])
+    if 'radar' in t:
+        assert t['radar']['source']==row[-1] and t['radar']['source'] in topics[t['group']]
 study=d['studies']
 refs=read('BRIDGES.md')
 all_ids={x['id'] for x in study}
