@@ -11,7 +11,19 @@ data=d["items"]
 urls={x["url"] for x in data}
 assert len(urls)==len(data)==len({x["name"].casefold() for x in data})
 assert len({x["id"] for x in d["groups"]})==len(d["groups"])
-md=read("README.md")
+home=read("README.md")
+topics={g['id']:read("topics/"+g['id']+".md") for g in d['groups']}
+md="\n".join(topics.values())
+assert len(home.encode()) < 10000 and home.count('<details>')==len(d['sections'])
+for key,body in topics.items():
+    assert '(topics/'+key+'.md)' in home
+    assert '<a name="'+key+'">' in home
+    assert body.count('| **[')==sum(t['group']==key for t in data),key
+assert {t['url'] for t in data}==set(re.findall(r'\| \*\*\[[^\]]+\]\((https://[^)]+)\)\*\*',md))
+def anchors(body):
+    names=set(re.findall('<a name="([^"]+)"',body))
+    names.update(h.strip().lower().replace(' ','-') for h in re.findall(r'^#+ (.+)$',body,flags=re.M))
+    return names
 class Scan(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -35,21 +47,21 @@ assert '@@' not in web
 assert json.loads(web.split('id="dataset" type="application/json">')[1].split('</script>')[0])==d
 assert set(re.findall(r'url\(#([^)]+)\)',web))<=doc.ids
 for t in data:
-    assert ']('+t['url']+')' in md,t['name']
+    assert ']('+t['url']+')' in topics[t['group']],t['name']
     assert not any(ord(k)<32 for k in t['url'])
     for field in ('guide','package','terms','url'):
         if field not in t:continue
         u=urlsplit(t[field])
         assert not u.username and u.scheme=='https' and u.netloc and not u.query,t
-    assert '<a name="'+t['group']+'">' in md
-for path in R.glob('*.md'):
+for path in R.rglob("*.md"):
     s=path.read_text(encoding='utf-8')
-    names=set(re.findall('<a name="([^"]+)"',s))
-    names.update(h.strip().lower().replace(' ','-') for h in re.findall(r'^#+ (.+)$',s,flags=re.M))
-    for a in re.findall(r'\]\(([^)]+)\)',s)+re.findall(r'(?:src|srcset)="([^"]+)"',s):
+    assert s.count('<details>')==s.count('</details>'),path
+    for a in re.findall(r'\]\(([^)]+)\)',s)+re.findall(r'(?:src|href|srcset)="([^"]+)"',s):
         if a.startswith('https://'):continue
-        if a.startswith('#'):assert a[1:] in names,(a,path)
-        else:assert (R/a.split('#')[0]).is_file(),(a,path)
+        dest,_,fragment=a.partition('#')
+        p=(path.parent/dest).resolve() if dest else path
+        assert p.is_file() and R in p.parents,(a,path)
+        if fragment:assert fragment in anchors(p.read_text(encoding='utf-8')),(a,path)
 for path in (R/'assets').glob('*.svg'):
     ET.parse(path)
     assert not re.search(r'<script|<foreignObject|href=|onload=',path.read_text(encoding="utf-8"),re.I)
@@ -63,10 +75,15 @@ refs=read('BRIDGES.md')
 all_ids={x['id'] for x in study}
 source={x['name']:x['url'] for x in data}
 assert len(all_ids)==len(study)>=2
-assert 'data-view="bridges"' in web
+assert 'id="comparison"' in web and 'id="pager"' in web
+assert doc.urls.issuperset(urls)
+assert read('assets/app.js') in web and read('assets/theme.css') in web
+assert read('ROUTES.md').count('<details>')==len(d['routes'])
+assert refs.count('<details>')==len(study)+1
+assert 'plans' not in d
 for x in study:
     assert '<a name="'+x['id']+'"></a>' in refs
-    assert '(BRIDGES.md#'+x['id']+')' in md
+    assert '(../BRIDGES.md#'+x['id']+')' in md
     assert ']('+source[x['name']]+')' in refs
     assert all(x[k].strip() and x[k] in refs for k in d['studyFields'])
     for label,url in x['refs']:

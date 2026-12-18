@@ -4,291 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="description" content="桥梁监测、结构分析、城市生命线与防灾减灾的科研工具和数据目录。按研究问题搜索，逐项访问原始来源。">
 <title>桥梁科研工具图谱 · Bridge Atlas</title>
-<style>
-:root{--bg:#f3f6f7;--panel:#fff;--ink:#142f43;--muted:#526879;--rule:#dae4e6;--teal:#006d65;--tint:#e2f5f1;--sub:#f2f6f7;--orange:#9c4b10;--sand:#fff0dd;--bar:#0b2b40;--nav:#fff;--shadow:0 8px 24px #173a4610;--mono:ui-monospace,Consolas,'Liberation Mono',monospace}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1823;--panel:#122736;--ink:#e4f0f4;--muted:#a8bfcc;--rule:#2d4555;--teal:#83e1d3;--tint:#153e43;--sub:#1b3444;--orange:#ffc185;--sand:#503625;--nav:#102433;--bar:#091d2d}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0b1823;--panel:#122736;--ink:#e4f0f4;--muted:#a8bfcc;--rule:#2d4555;--teal:#83e1d3;--tint:#153e43;--sub:#1b3444;--orange:#ffc185;--sand:#503625;--nav:#102433;--bar:#091d2d}
-:root[data-theme=light]{color-scheme:light}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif}button,a,input,select{font:inherit;color:inherit}button,a,summary,select{cursor:pointer;touch-action:manipulation}a{text-decoration:none;color:var(--teal)}a:hover{text-decoration:underline;text-underline-offset:4px}button,select,input{border:1px solid var(--rule);border-radius:9px;background:var(--panel);padding:9px 14px;line-height:1.4;min-height:40px}button:hover,select:hover{border-color:var(--teal);color:var(--teal)}button:disabled{opacity:.46;cursor:default}button.on,button.primary{background:var(--teal);color:var(--panel);border-color:var(--teal)}:focus-visible{outline:3px solid #de8d36;outline-offset:3px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38}h2{font-size:22px;letter-spacing:-.4px}h3{font-size:18px}svg{vertical-align:middle}small,.note{font-size:13px;color:var(--muted)}.wrap{width:min(1392px,94%);margin:auto}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.top{background:var(--nav);border-bottom:1px solid var(--rule)}.top .wrap{min-height:66px}.brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800;letter-spacing:-.35px;color:var(--ink)}.brand svg{background:#0d3146;border-radius:9px;width:36px;height:36px}.brand small{color:var(--muted);font:12px var(--mono);letter-spacing:.3px;padding:4px 8px;border-left:1px solid var(--rule)}.actions{font-size:14px;font-weight:600}.actions button{padding:7px 11px;min-height:36px}.intro{margin:23px auto;display:grid;grid-template-columns:minmax(0,2.45fr) minmax(290px,1fr);gap:18px}.banner{min-width:0;display:flex;align-items:center;overflow:hidden;border-radius:16px;background:#0c2638}.banner svg{display:block;width:100%;height:auto}.sm{display:none}.summary{padding:22px 24px;border:1px solid var(--rule);border-radius:16px;background:var(--panel);display:flex;flex-direction:column;justify-content:center;gap:12px}.kicker{font:600 11px/1.35 var(--mono);color:var(--teal);letter-spacing:1.8px;text-transform:uppercase}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-bottom:14px;border-bottom:1px solid var(--rule)}.metrics b{display:block;letter-spacing:-1.5px;font-size:clamp(27px,2.8vw,40px);line-height:1.23;font-variant-numeric:tabular-nums}.metrics span,.summary p{font-size:13px;color:var(--muted)}.line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.link{padding:0;min-height:26px;border:none;font-weight:650;font-size:14px;color:var(--teal);background:none}.tabs{display:flex;gap:clamp(11px,2vw,36px);align-items:center;flex-wrap:nowrap;overflow:auto;border-bottom:1px solid var(--rule);scrollbar-width:thin}.tabs button{background:none;position:relative;flex:none;font-size:15px;font-weight:600;color:var(--muted);border:none;border-radius:0;padding:12px 2px 17px}.tabs button[aria-selected=true]{color:var(--teal)}.tabs button[aria-selected=true]:after{content:"";height:3px;background:var(--teal);position:absolute;bottom:0;left:0;right:0;border-radius:3px}.count{font:12px var(--mono);background:var(--tint);padding:4px 7px;color:var(--teal);border-radius:6px}.main{display:grid;grid-template-columns:240px minmax(0,1fr);gap:26px;margin-top:24px;align-items:start}.rail{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--rule) transparent;padding-right:6px}.rail p{margin:17px 0 6px 10px;font-size:12px;letter-spacing:1px;color:var(--muted);font-weight:600}.rail button{width:100%;font-size:14px;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:8px 10px;min-height:36px;background:transparent;border:0}.rail button span{font:12px var(--mono);color:var(--muted)}.rail button:hover,.rail button.active{background:var(--tint);font-weight:650;color:var(--teal)}.rail button.active span{color:inherit}.content{min-width:0}.controls{display:flex;align-items:stretch;gap:9px;flex-wrap:wrap}.find{min-width:230px;position:relative;flex:1}.find input{width:100%;height:100%;padding-left:39px;font-size:16px}.find svg{position:absolute;top:50%;left:13px;transform:translateY(-50%);color:var(--muted)}.controls select{max-width:100%;font-size:14px;padding-right:7px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}.chips button{font-size:13px;padding:6px 12px;min-height:32px;border-radius:17px;background:var(--panel)}.chips button.active{color:var(--teal);background:var(--tint);border-color:var(--teal);font-weight:600}.chips .reset{background:none;border-color:transparent;color:var(--muted)}.titlebar{margin:18px 0 14px}.titlebar small{display:block;margin-top:4px}.titlebar button{font-size:13px;padding:6px 10px;min-height:34px}.grid{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}.tile,.way,.policy{display:flex;flex-direction:column;gap:11px;min-width:0;padding:18px;border-radius:14px;border:1px solid var(--rule);background:var(--panel);transition:border-color .16s,box-shadow .16s}.tile:hover,.way:hover{border-color:var(--teal);box-shadow:var(--shadow)}.tile .source{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);font-weight:550}.source i{color:var(--teal);font:600 12px var(--mono);letter-spacing:.1px}.tile h3 a{color:var(--ink);word-break:break-word}.tile h3 a span{color:var(--teal);font-size:16px}.tile h3 a:hover{color:var(--teal)}.tile p{font-size:14px;color:var(--muted)}.chip{display:inline-block;background:var(--sub);padding:3px 8px;font:12px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;color:var(--muted);border-radius:6px}.hot{color:var(--orange);background:var(--sand)}.mint{color:var(--teal);background:var(--tint)}.tags{gap:6px;margin-top:auto;padding-top:4px}.save{display:grid;place-items:center;min-height:33px;height:33px;padding:5px;width:33px;flex-shrink:0;color:var(--muted);background:var(--sub);border:none}.save.sel{background:var(--tint);color:var(--teal)}.tile details{border-top:1px solid var(--rule);padding-top:10px;font-size:13px}.tile summary,.policy summary{color:var(--teal);font-weight:600}.tile details p{margin:9px 0;font-size:13px}.tile details a{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}.tile details code{display:block;background:var(--sub);padding:9px;border-radius:6px;overflow-wrap:anywhere;user-select:all;font-size:12px;margin:10px 0}.tile .hint{color:var(--orange)}.tile .mini{font-size:12px;padding:6px 9px;min-height:30px}.grid.list{grid-template-columns:1fr;gap:9px}.list .tile{display:grid;grid-template-columns:1fr 2.1fr 1fr;gap:8px 18px;padding:12px 16px;align-items:center}.list .tile h3{grid-column:1;grid-row:2;font-size:16px}.list .tile>p{grid-column:2;grid-row:1/3}.list .tags{grid-column:3;grid-row:2;margin:0}.list .tile>details{grid-column:1/-1}.list .save{height:28px;min-height:28px}.list .tile>.line{grid-column:1/4}.empty{border:1px dashed var(--rule);grid-column:1/-1;padding:50px 20px;text-align:center;border-radius:14px}.empty p{color:var(--muted);margin:9px auto 15px}.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.way{padding:22px;gap:14px}.way h3{font-size:20px}.way .row a{padding:4px 10px;background:var(--tint);border-radius:7px;font-size:13px;overflow-wrap:anywhere}.way p{font-size:14px}.way p b{display:block;margin-bottom:2px;color:var(--muted);font-size:12px;letter-spacing:1px}.way footer{padding-top:12px;margin-top:auto;border-top:1px solid var(--rule)}.policy{max-width:960px;padding:26px;gap:16px}.policy h3{color:var(--teal);margin-top:8px}.policy ul{margin:0;padding-left:20px}.policy a{text-decoration:underline}.foot{margin:32px auto 0;border-top:1px solid var(--rule);padding:20px 0 38px;font-size:13px;color:var(--muted)}#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:30px;background:var(--bar);color:white;padding:10px 20px;border-radius:10px;z-index:9;max-width:90vw;box-shadow:0 8px 23px #07131f40}dialog{width:min(630px,93vw);border:1px solid var(--rule);border-radius:18px;background:var(--panel);color:var(--ink);padding:24px}dialog::backdrop{background:#071d3080}textarea{margin-top:12px;line-height:1.6;width:100%;background:var(--sub);border-radius:8px;padding:12px;border:none;color:var(--ink);height:38vh}.onlymobile{display:none}[hidden]{display:none!important}
-@media(max-width:1220px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.main{gap:18px;grid-template-columns:215px minmax(0,1fr)}.intro{grid-template-columns:minmax(0,1fr) 280px}.summary{padding:15px;gap:8px}.metrics{gap:5px;padding-bottom:9px}.summary p{font-size:12px}.banner{position:relative}.banner svg{height:auto;width:100%}.actions{gap:8px}}
-@media(max-width:1090px){.wrap{width:94%}.main{display:block;margin-top:15px}.rail{display:none}.onlymobile{display:block}.intro{display:block;margin:16px auto}.banner{border-radius:14px}.summary{display:flex;flex-direction:row;justify-content:space-between;align-items:center;padding:13px 18px;margin-top:10px}.metrics{gap:25px;display:flex;border:none;padding:0}.metrics b{font-size:23px;display:inline;margin-right:5px}.summary p,.summary .kicker{display:none}.summary .line{gap:12px}.controls .find{flex-basis:100%}.controls select{flex:1;min-width:0}.brand small{display:none}}
-@media(max-width:680px){.wrap{width:calc(100% - 30px)}.wide{display:none}.sm{display:block}.top .wrap{min-height:56px}.brand{font-size:16px;gap:7px}.brand svg{width:30px;height:30px}.actions a{font-size:13px}.actions button{min-height:33px;font-size:12px;padding:5px 8px}.intro{margin:14px auto 6px}.summary{padding:10px 14px}.metrics{gap:13px;justify-content:space-between;width:100%}.metrics b{font-size:22px}.metrics span{font-size:12px}.summary .line{display:none}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:14px;padding:12px 0}.tabs .count{font-size:11px;padding:2px 4px}.controls{gap:7px}.controls select{padding:9px 4px 9px 7px;font-size:13px}.controls .onlymobile{flex:1.3}.chips{margin:12px 0;gap:6px}.chips button{padding:5px 9px;font-size:12px;min-height:30px}.ways,.grid{grid-template-columns:1fr;gap:12px}.way,.tile,.policy{padding:16px}.way h3{font-size:18px}.tile{gap:8px}.tile h3{font-size:19px}.tags{padding:3px 0}.titlebar{margin-top:15px;gap:7px}.titlebar h2{font-size:19px}.titlebar small{font-size:12px}.titlebar button{font-size:12px}.list .tile{display:flex;align-items:stretch;gap:4px}.list .tile .tags{display:none}.list .tile details{padding-top:5px}.save{height:36px;min-height:36px;width:36px}.list .tile .source{font-size:11px}.foot{font-size:12px}#toast{width:max-content;font-size:13px}button{padding:8px 10px}}
-@media(max-width:370px){.tabs button{font-size:12px}.metrics b{display:block}.top .wrap{gap:5px}.brand{font-size:14px}.intro{margin-top:10px}.actions{gap:6px}}
-@media print{body{font-size:11pt;color:black;--bg:#fff;--ink:#111;--teal:#064b67;--panel:#fff;--muted:#323232}.actions,.tabs,.controls,.rail,.chips,button,.foot,.summary,dialog,#toast,.tile details{display:none!important}.main,.intro,.grid,.ways{display:block}.tile,.way{break-inside:avoid;padding:8px;margin:6px 0}.tile h3,.way h3{font-size:12pt}.tile h3 a:after,.way a:after{content:'  ' attr(href);font:9pt var(--mono);word-break:break-all}.banner{width:72%}}
-
-/* Evidence comparison */
-body.reading .intro{display:none}
-body.reading .tabs{margin-top:14px}
-body.reading .main{display:block;margin-top:18px}
-body.reading .rail{display:none}
-body.reading .titlebar{margin-top:0}
-.pairs{border:1px solid var(--rule);background:var(--panel);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-.pair{display:grid;grid-template-columns:125px repeat(2,minmax(0,1fr));line-height:1.75}
-.pair+.pair{border-top:1px solid var(--rule)}
-.pair>*{padding:13px 19px;min-width:0;overflow-wrap:anywhere}
-.pair>*+*{border-left:1px solid var(--rule)}
-.pair>dt{font-size:14px;font-weight:650;color:var(--muted);background:var(--sub)}
-.pair>dd{margin:0}
-.pair.task>dd{background:var(--tint);color:var(--teal)}
-.pair.limit>dd{background:var(--sand);color:var(--orange)}
-.pairs dl{margin:0}
-.pair.head{background:#0d3349;color:#fff;align-items:stretch}
-.pair.head>*{padding-top:17px;padding-bottom:17px;border-color:#ffffff25}
-.pair.head .key{display:flex;align-items:center;font:bold 12px/1.55 var(--mono);letter-spacing:1.8px;color:#9cddcf}
-.pair.head label{display:flex;align-items:center;gap:10px;min-width:0}
-.pair.head label>strong{font:600 13px var(--mono);color:#ffd09a}
-.pair.head select{min-width:0;width:100%;font-size:17px;font-weight:650;line-height:1.4;color:#fff;background:#20475e;border:1px solid #a6c4d344;color-scheme:dark}
-.pair.head select:hover{border-color:#9cddcf}
-.pair.sources a{display:inline-block;font-size:14px;margin:0 12px 3px 0}
-.pair.sources a:first-child{font-weight:700}
-.pair.sources .chip{display:table;margin-bottom:5px}
-.brow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;align-items:center}
-.brow button,.atlasStudy{font-size:13px;min-height:35px;padding:6px 11px}
-.brow .tail{margin-left:auto}
-.brow .keyaction{background:var(--teal);border-color:var(--teal);color:var(--panel)}
-.brow .keyaction:hover{filter:brightness(1.12)}
-.atlasStudy{color:var(--teal);background:var(--tint);border:0;justify-self:start;align-self:start}
-.bsmall{font-size:13px;color:var(--muted);margin:12px 0 22px;max-width:84em}
-.bank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.bcard{display:flex;flex-direction:column;gap:9px;background:var(--panel);border:1px solid var(--rule);border-radius:13px;padding:17px}
-.bcard h3{font-size:17px;display:flex;align-items:center;gap:8px;justify-content:space-between}
-.bcard p{font-size:14px;color:var(--muted);margin-bottom:auto}
-.bcard .brow{margin:3px 0 0}
-.bcard .brow button{font-size:12px;min-height:32px}
-.bcard .brow button[aria-pressed=true]{background:var(--tint);color:var(--teal);border-color:transparent}
-.bcard .brow small{margin-left:auto}
-.blib{margin-bottom:13px;gap:10px}
-.blib input,.blib select{min-width:0;max-width:100%;font-size:14px}
-.blib .row{flex-wrap:wrap}
-.sheet{padding:14px 0;border-bottom:1px solid var(--rule);margin-top:16px}
-.sheet summary{color:var(--teal);font-weight:600}
-.sheet p{font-size:14px;line-height:1.8;margin:7px 0}
-.sheet strong{margin-right:10px}
-@media(max-width:1050px){.bank{grid-template-columns:repeat(2,minmax(0,1fr))}.pair{grid-template-columns:109px repeat(2,minmax(0,1fr))}.pair>*{padding:11px 14px}}
-@media(max-width:700px){.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px;overflow:visible}.tabs button{padding:10px 0}.bank{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:repeat(2,minmax(0,1fr));font-size:13px}.pair.head .key{display:none}.pair>dt{grid-column:1/-1;padding:5px 10px;font-size:12px}.pair>dd:first-of-type{border:none}.pair>*{padding:10px}.pair.head>*{padding:10px 7px}.pair.head label{gap:5px}.pair.head select{font-size:14px;padding:5px 3px;min-height:36px}.pair.sources a{font-size:13px}.brow{gap:6px}.brow button{font-size:12px;padding:6px 9px}.brow .tail{margin-left:0}.blib .row{width:100%;gap:6px}.blib input{flex:1;width:54%}.blib select{width:40%}.blib h2{font-size:18px}.bcard h3{font-size:16px}.pairs{border-radius:11px}.sheet summary{font-size:14px}.bsmall{font-size:12px}body.reading .tabs{margin-top:6px}}
-@media print{.bank,.blib,.brow,.sheet,.bsmall{display:none}.pair{break-inside:avoid}.pair.head select{color:#000;background:white;border:none}.pair.head .key{color:black}.pair.sources a{font-size:9pt}.pair.sources a:after{content:' ' attr(href);word-break:break-all}}
-</style>
+<style>@@THEME@@</style>
 </head>
 <body>
-<header class="top"><div class="wrap row between"><a href="#all" class="brand" data-view="all"><svg viewBox="0 0 42 42" aria-hidden="true"><path fill="#ffc67e" d="M6 31 13 11h5l-7 20zm9 0 7-20h5l-7 20zm9 0 7-20h5l-7 20z"/></svg>Bridge Atlas <small>@@TOP@@</small></a>
-<div class="row actions"><a href="@@GIT@@" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button id="theme" title="切换深浅配色" aria-label="切换浅色或深色">明暗</button><button id="saveTab" data-view="saved">收藏 <b id="nSaved">0</b></button></div></div></header>
-<main class="wrap">
-<div class="intro">
-<div class="banner wide">@@COVER@@</div><div class="banner sm">@@SMALL@@</div>
-<div class="summary"><div class="kicker">RESEARCH DIRECTORY　/　@@YEAR@@</div>
-<div class="metrics"><div><b>@@N@@</b><span>资源入口</span></div><div><b>@@G@@</b><span>研究方向</span></div><div><b>@@R@@</b><span>实战路线</span></div></div>
-<p>@@LEAD@@</p><div class="line"><button class="link" data-view="ways">从研究任务开始 →</button><small>@@DATE@@</small></div></div>
-</div>
-<noscript>@@PLAIN@@</noscript>
+<noscript><section class="wrap plain">@@PLAIN@@</section></noscript>
 <div id="app" hidden>
-<nav class="tabs" aria-label="目录视图" id="tabs">
-<button data-view="all">全部资源</button><button data-view="focus">优先试用 <span class="count">@@F@@</span></button><button data-view="ways">实战路线</button><button data-view="bridges">桥梁档案 <span class="count">@@B@@</span></button><button data-view="datasets">数据基准</button><button data-view="notes">收录说明</button></nav>
-<div class="main">
-<aside class="rail" id="sidebar" aria-label="研究方向"></aside>
-<section class="content">
-<div id="filters"><div class="controls">
-<label class="find"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" autocomplete="off" placeholder="搜名称、任务、软件替代或接口" aria-label="搜索资源"></label>
-<select class="onlymobile" id="cat" aria-label="研究方向"></select>
-<select id="mode" aria-label="使用方式"></select>
-<select id="kind" aria-label="资源类型"></select></div>
-<div class="chips" id="chips"></div></div>
-<div class="line titlebar"><div><h2 id="pageTitle"></h2><small id="info" role="status"></small></div>
-<div class="row"><button id="density">紧凑列表</button><button id="audit">复制试用任务</button><button id="csv">导出 CSV</button></div></div>
+<header class="bar">
+<div class="wrap head">
+<button class="brand" data-view="home" aria-label="Bridge Atlas 首页">
+<svg class="logo" viewBox="0 0 44 40" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 29h38M12 33V8m18 25V4" stroke-width="3.2"/><path d="M3 27 12 11l8 16 10-20 11 20M8 27l4-8 4 8m9 0 5-11 6 11"/></g><circle cx="21.5" cy="9" r="4.1" fill="#f79c50"/></svg>
+<span>Bridge Atlas</span></button>
+<nav class="desk" aria-label="主导航" id="desktop"></nav>
+<div class="controls">
+<button data-view="saved" id="savedTop" title="我的收藏"></button>
+<button id="theme" title="切换浅色或深色" aria-label="切换浅色或深色"></button>
+<a href="@@GIT@@" id="git" title="GitHub 仓库" aria-label="GitHub 仓库" target="_blank" rel="noopener noreferrer"></a>
+<button id="more" data-popup="more" title="更多" aria-label="更多"></button>
+</div>
+</div></header>
+<main class="wrap" id="main" tabindex="-1">
+<section id="landing" hidden>
+<div class="hero">
+<div class="sky" aria-hidden="true">@@COVER@@</div>
+<div class="sky phone" aria-hidden="true">@@SMALL@@</div>
+<div class="heroCopy">
+<h1>桥梁科研工具图谱</h1>
+<p><span>@@N@@ 项资源</span><i></i><span>@@G@@ 个方向</span><i></i><span>@@R@@ 条实战路线</span></p>
+</div>
+<form class="heroSearch" id="homeForm" role="search">
+<span id="glass"></span><input type="search" id="homeQuery" aria-label="搜索所有科研资源" placeholder="搜工具、研究任务或商业软件替代" autocomplete="off" enterkeyhint="search"><kbd>/</kbd>
+<button type="submit" aria-label="开始搜索" id="heroGo"></button>
+</form></div>
+<div class="sectionhead"><h2>常用方向</h2><div class="row"><button class="low" data-popup="edit">自定义</button><span class="vline"></span><button class="textlink" data-popup="topics">全部 @@G@@ 个方向 <span>→</span></button></div></div>
+<div class="directions" id="directions"></div>
+<section class="board">
+<div class="sectionhead"><div class="switch" id="homeTabs"><button data-feed="focus">精选工具</button><button data-feed="recent">最近打开</button></div>
+<div class="row" id="homeActions"></div></div>
+<div class="picks" id="picks"></div></section>
+</section>
+<section id="catalog" hidden>
+<div class="sectionhead heading"><div class="row"><h1 id="sectionName"></h1><span id="itemCount" role="status"></span></div><div id="catTools" class="row"></div></div>
+<div class="searchbar"><label class="query" id="filterBox"><span id="queryGlass"></span><input id="q" type="search" enterkeyhint="search" aria-label="搜索资源" autocomplete="off"><kbd>/</kbd></label>
+<div class="selectors" id="selectors"></div></div>
+<div id="activeFilters" class="row"></div>
 <div id="results"></div>
-</section></div></div>
+<div id="pager" class="pager" aria-label="分页"></div>
+</section>
+<section id="comparison" hidden></section>
 </main>
-<footer class="wrap foot line"><span>BRIDGE ATLAS　/　@@DATE@@　·　目录可离线使用，访问上游需要联网。</span><span>收藏保存在本机 · <a href="@@GIT@@/blob/main/METHOD.md" target="_blank" rel="noopener noreferrer">核验说明 ↗</a></span></footer>
-<dialog id="copydlg"><h3>复制内容</h3><p class="note">可选中下面的内容手动复制。</p><textarea readonly id="manual"></textarea><form method="dialog"><button>关闭</button></form></dialog><div id="toast" role="status" hidden></div>
+<footer class="foot wrap"><span>Bridge Atlas　·　@@DATE@@</span><div class="row"><button data-popup="notes">收录说明</button><button data-popup="more">更多功能</button></div></footer>
+<nav id="dock" aria-label="快捷导航"></nav>
+<button type="button" id="toTop" hidden aria-label="回到顶部"></button>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button class="icon" data-close aria-label="关闭"></button></div><div class="sheet" id="sheet"></div></dialog>
+<dialog id="copydlg"><div class="dialoghead"><h2>手动复制</h2><form method="dialog"><button>关闭</button></form></div><textarea id="manual" readonly></textarea></dialog>
+<div id="toast" role="status" hidden></div>
+</div>
 <template id="policy">@@POLICY@@</template>
 <script id="dataset" type="application/json">@@DATA@@</script>
-<script>
-'use strict'
-const $=id=>document.getElementById(id),data=JSON.parse($('dataset').textContent)
-const {groups,modes,items,routes,focus,sections}=data,byName=new Map(items.map(t=>[t.name,t])),byGroup=new Map(groups.map((g,i)=>[g.id,{...g,i,num:items.filter(t=>t.group===g.id).length}]))
-const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
-const link=(u,t)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+' <span>↗</span></a>'
-const store=(k,v)=>{try{localStorage.setItem('bridge-atlas-1-'+k,JSON.stringify(v));return true}catch{return false}}
-const restore=(k,f)=>{try{return JSON.parse(localStorage.getItem('bridge-atlas-1-'+k))??f}catch{return f}}
-const idx=n=>String(n).padStart(2,'0'),modeText=t=>[...t.mode].map(m=>modes[m]).join(' · ')
-const opts=(a,t)=>'<option value="">'+t+'</option>'+a.map(([v,n])=>'<option value="'+esc(v)+'">'+esc(n)+'</option>').join('')
-const lit=(x,on=false)=>on?'<span class="chip mint">'+esc(x)+'</span>':'<span class="chip">'+esc(x)+'</span>'
-const warn=x=>'<span class="chip hot">'+esc(x)+'</span>'
-const tags={bridges:'桥梁监测与试验档案',all:'全部资源',focus:'优先试用',saved:'我的收藏',ways:'实战路线',notes:'收录说明',datasets:'数据与算例'}
-const chips={pip:'有安装命令',compare:'商业软件替代',terms:'有条款原文',special:'许可提醒',archive:'已归档'}
-const statusName={'仓库':'公开仓库已核对','页面':'网页入口已核对','索引':'已查到原始记录，未实开'}
-let state={view:'all',group:'',query:'',mode:'',kind:'',flag:''},compact=!!restore('compact',false),current=[],toastTimer
-let cache=restore('saved',[]),saved=new Set((Array.isArray(cache)?cache:[]).filter(n=>byName.has(n)))
-function theme(n){document.documentElement.dataset.theme=n;$('theme').textContent=n==='dark'?'浅色':'深色'}
-theme(restore('theme',window.matchMedia?.('(prefers-color-scheme: dark)').matches?'dark':'light'))
-$('theme').onclick=()=>{let n=document.documentElement.dataset.theme==='light'?'dark':'light';store('theme',n);theme(n)}
-function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,2800)}
-async function copy(s){try{await navigator.clipboard.writeText(s);toast('已复制')}catch{$('manual').value=s;$('copydlg').showModal();$('manual').select()}}
-function updateSaved(){ $('nSaved').textContent=saved.size;$('saveTab').classList.toggle('on',state.view==='saved') }
-const folded=s=>String(s).normalize('NFKC').toLowerCase().replace(/[\s._-]/g,'')
-const searchIndex=new Map(items.map(t=>[t.name,folded([t.name,t.alias,t.use,t.note,t.kind,t.pip,modeText(t),t.compare,t.license,byGroup.get(t.group).name,t.url].join(' '))]))
-
-const studies=data.studies, studyMap=new Map(studies.map(b=>[b.id,b])), studyByName=new Map(studies.map(b=>[b.name,b]))
-studyByName.set('KW51 有限元模型',studyMap.get('kw51'))
-for(let [name,b] of studyByName)searchIndex.set(name,searchIndex.get(name)+folded(Object.values(b).join(' ')))
-const fields=Object.entries(data.studyFields)
-let pairIDs=['van','hell'],studyQuery='',studyTag=''
-function chooseIDs(a,b){
- let left=studyMap.has(a)?a:studies[0].id
- let right=studyMap.has(b)&&b!==left?b:studies.find(s=>s.id!==left).id
- pairIDs=[left,right]
-}
-function changePair(i,id){
- if(!studyMap.has(id))return
- if(id===pairIDs[1-i])pairIDs.reverse()
- else pairIDs[i]=id
- setURL();paintPairs();paintBank()
-}
-const chapterLinks=()=>data.chapters.map(c=>link(c.url,c.name+' · PDF '+c.page+' 页')).join('　')
-const sources=b=>lit(b.tag,true)+link(byName.get(b.name).url,'主记录')+b.refs.map(([label,u])=>link(u,label)).join('')
-function selector(i){
- return '<label><strong>'+(i?'B':'A')+'</strong><select id="side'+i+'" aria-label="选择档案 '+(i?'B':'A')+'">'+studies.map(b=>'<option value="'+b.id+'"'+(b.id===pairIDs[i]?' selected':'')+'>'+esc(b.title)+'</option>').join('')+'</select></label>'
-}
-function paintPairs(){
- const pair=pairIDs.map(id=>studyMap.get(id))
- const line=(k,title,render)=>'<div class="pair '+k+'"><dt>'+esc(title)+'</dt>'+pair.map(b=>'<dd>'+render(b)+'</dd>').join('')+'</div>'
- $('pairs').innerHTML='<div class="pair head"><div class="key">BRIDGE<br>ATLAS</div>'+selector(0)+selector(1)+'</div><dl>'+line('sources','证据与来源',sources)+fields.map(([k,v])=>line(k,v,b=>esc(b[k]))).join('')+'</dl>'
- for(let i of [0,1])$('side'+i).onchange=e=>{changePair(i,e.target.value);$('side'+i).focus()}
-}
-function filterStudies(){
- return studies.filter(b=>(!studyTag||b.tag===studyTag)&&studyQuery.trim().split(/\s+/).every(q=>searchIndex.get(b.name).includes(folded(q))))
-}
-function paintBank(){
- const list=filterStudies()
- $('libraryCount').textContent='档案检索 · '+list.length+' / '+studies.length
- $('bank').innerHTML=list.map(b=>'<article class="bcard"><h3>'+link(byName.get(b.name).url,b.title)+star(b.name)+'</h3><p>'+esc(b.task)+'</p><div class="brow">'+[0,1].map(i=>'<button data-side="'+i+'" data-study="'+b.id+'" aria-pressed="'+(pairIDs[i]===b.id)+'" aria-label="'+esc(b.title)+' 放到 '+(i?'B':'A')+'">'+(pairIDs[i]===b.id?'已选 ':'放到 ')+(i?'B':'A')+'</button>').join('')+'<small>'+esc(b.tag)+'</small></div></article>').join('')||'<p class="note">无匹配档案。试试“加速度”“应变”或清除筛选。</p>'
-}
-function showStudies(out){
- $('info').textContent=studies.length+' 份档案 · 选择两份并排比较，点击主记录查看原始来源。'
- out.innerHTML='<div class="brow"><button class="keyaction" data-sheet>布点核查表 ↓</button><button data-paircsv>导出本组 CSV</button><button data-pairshare>复制对比链接</button><button class="tail" data-caseall>全部档案 ↓</button><button data-group="placement">布点与采集工具 →</button></div>'+
- '<div class="pairs" id="pairs" aria-live="polite"></div>'+
- '<div class="bsmall">'+esc(data.studyNotes[1])+' '+esc(data.studyNotes[3])+'</div>'+
- '<div class="line blib"><h2 id="libraryCount" aria-live="polite"></h2><div class="row"><input id="studyQuery" type="search" placeholder="搜桥型、测点或工况" aria-label="搜索档案"><select id="studyTag" aria-label="按证据类型筛选">'+opts([...new Set(studies.map(b=>b.tag))].map(t=>[t,t]),'全部证据类型')+'</select></div></div><div class="bank" id="bank"></div>'+
- '<details class="sheet"><summary>布点核查表 · '+data.fieldRows.length+' 个填写项</summary><p>'+link(byName.get('LTBP 现场研究规程').url,'LTBP 官方馆藏')+'　'+chapterLinks()+'</p><p>在本地填写。逐通道记录来源、存疑项和适用范围，保留原始文件。'+esc(data.studyNotes[2])+'</p>'+data.fieldRows.map(([g,t,detail])=>'<p><strong>'+esc(g)+' / '+esc(t)+'</strong>'+esc(detail)+'</p>').join('')+'<button data-sheet>下载空表 CSV</button></details>'
- $('studyQuery').value=studyQuery;$('studyTag').value=studyTag
- $('studyQuery').oninput=e=>{studyQuery=e.target.value;paintBank()}
- $('studyTag').onchange=e=>{studyTag=e.target.value;paintBank()}
- paintPairs();paintBank()
-}
-function evidenceTable(list){
- return [['档案','证据类型',...fields.map(f=>f[1]),'主记录','补充来源','核对日期'],...list.map(b=>[b.title,b.tag,...fields.map(f=>b[f[0]]),byName.get(b.name).url,b.refs.map(x=>x[1]).join(' | '),data.asof])]
-}
-function fieldTable(){return [data.fieldHead,...data.fieldRows.map(r=>[...r,'','',''])]}
-function pairLink(){return 'https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left='+pairIDs[0]+'&right='+pairIDs[1]}
-function launchStudies(id){
- reset('bridges');chooseIDs(id,pairIDs[0]===id?pairIDs[1]:pairIDs[0]);studyQuery=studyTag='';jump()
-}
-
-function matches(t,s){
- if(s.group&&t.group!==s.group||s.mode&&!t.mode.includes(s.mode)||s.kind&&t.kind!==s.kind)return false
- if(s.view==='saved'&&!saved.has(t.name)||s.view==='datasets'&&t.kind!=='数据与算例'||s.view==='focus'&&!focus.includes(t.name))return false
- if(s.flag&&!(s.flag==='archive'?t.archived:t[s.flag]))return false
- return s.query.trim().split(/\s+/).every(q=>searchIndex.get(t.name).includes(folded(q)))
-}
-function setSaved(n,on){on?saved.add(n):saved.delete(n);let ok=store('saved',[...saved]);updateSaved();return ok}
-function star(n){let on=saved.has(n);return '<button class="save '+(on?'sel':'')+'" aria-pressed="'+on+'" aria-label="'+(on?'取消收藏 ':'收藏 ')+esc(n)+'" data-pick="'+esc(n)+'"><svg viewBox="0 0 24 24" width="18" height="18" fill="'+(on?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>'}
-function tile(t){
- const g=byGroup.get(t.group),cmd=t.pip?'python -m pip install '+t.pip:''
- return '<article class="tile"><div class="line"><div class="source"><i>'+idx(g.i+1)+'</i>'+esc(g.name)+'</div>'+star(t.name)+'</div><h3>'+link(t.url,t.name)+'</h3><p>'+esc(t.use)+'</p><div class="row tags">'+
- [...t.mode].map(m=>lit(modes[m],m==='P')).join('')+(t.compare?lit('对照 '+t.compare):'')+(t.archived?warn('已归档'):'')+(t.special?warn('核对许可'):'')+(t.check==='索引'?warn('索引核对'):'')+(t.kind==='在线资源'?lit('在线'):'')+
- '</div>'+(studyByName.has(t.name)?'<button class="atlasStudy" data-openstudy="'+studyByName.get(t.name).id+'">查看档案与对比 →</button>':'')+'<details><summary>'+(cmd?'安装命令与来源':'来源与使用说明')+'</summary><p>'+esc(t.kind)+' · '+statusName[t.check]+'</p><p class="row">'+link(t.url,'打开上游')+(t.guide?link(t.guide,'官方说明'):'')+(t.terms?link(t.terms,t.license==='见原文'?'条款原文':t.license):esc(t.license))+'</p>'+
- (t.name==='LTBP 现场研究规程'?'<p>'+chapterLinks()+'</p>':'')+
- (t.note?'<p class="hint">'+esc(t.note)+'</p>':'')+
- (cmd?'<code>'+esc(cmd)+'</code><div class="row"><button class="mini" data-cmd="'+esc(cmd)+'">复制命令</button>'+link(t.package||t.url,'PyPI')+'</div><p>请在独立环境核对依赖和系统支持。该命令只安装所列包。</p>':'')+
- (t.compare?'<p>仅对照所列功能，先用已知算例检查结果和交换格式。</p>':'')+'</details></article>'
-}
-function way(r,i){
- return '<article class="way"><div class="kicker">ROUTE / '+idx(i+1)+'</div><h3>'+esc(r.title)+'</h3><p><b>准备材料</b>'+esc(r.inputs)+'</p><div class="row">'+r.tools.map(n=>link(byName.get(n).url,n)).join('')+'</div><p><b>怎么做</b>'+esc(r.method)+'</p><p><b>怎么验收</b>'+esc(r.check)+'</p><footer class="line"><button class="link" data-route="'+i+'">收藏整组工具</button><button data-task="'+i+'">复制任务</button></footer></article>'
-}
-function nav(){
- $('sidebar').innerHTML='<button data-group="">全部方向<span>'+items.length+'</span></button>'+sections.map(([n,gs])=>'<p>'+esc(n)+'</p>'+gs.split(' ').map(k=>{let g=byGroup.get(k);return '<button data-group="'+g.id+'">'+esc(g.name)+'<span>'+g.num+'</span></button>'}).join('')).join('')
- $('cat').innerHTML=opts(groups.map(g=>[g.id,g.name]),'全部方向')
- $('kind').innerHTML=opts([...new Set(items.map(t=>t.kind))].map(n=>[n,n]),'全部类型')
- $('mode').innerHTML=opts(Object.entries(modes),'全部入口')
- $('chips').innerHTML=Object.entries(chips).map(([k,t])=>'<button data-flag="'+k+'">'+t+'</button>').join('')+'<button class="reset" data-clear>重置筛选</button>'
-}
-function setURL(){
- const a=new URLSearchParams()
- for(let [k,v] of Object.entries(state))if(v&&k!=='query')a.set(k,v)
- if(state.view==='bridges'){a.set('left',pairIDs[0]);a.set('right',pairIDs[1])}
- try{history.replaceState(null,'','#'+a)}catch{}
-}
-function reset(view='all',group=''){state={view,group,mode:'',kind:'',flag:'',query:''}}
-function init(){
- const a=new URLSearchParams(location.hash.slice(1)),v=a.get('view')
- reset(Object.hasOwn(tags,v)?v:'all',byGroup.has(a.get('group'))?a.get('group'):'')
- if(state.view==='bridges'){reset('bridges');chooseIDs(a.get('left'),a.get('right'));studyQuery=studyTag=''}
- if(Object.hasOwn(chips,a.get('flag')))state.flag=a.get('flag')
- if(Object.hasOwn(modes,a.get('mode')))state.mode=a.get('mode')
- if(items.some(t=>t.kind===a.get('kind')))state.kind=a.get('kind')
- render()
-}
-function render(){
- const {view,group,mode,kind,flag,query}=state,full=['ways','notes','bridges'].includes(view)
- document.body.classList.toggle('reading',view==='bridges')
- updateSaved()
- for(let b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-selected',b.dataset.view===view)
- for(let b of document.querySelectorAll('[data-group]'))b.classList.toggle('active',!full&&b.dataset.group===group)
- for(let b of document.querySelectorAll('[data-flag]')){b.classList.toggle('active',b.dataset.flag===flag);b.setAttribute('aria-pressed',b.dataset.flag===flag)}
- $('cat').value=group;$('mode').value=mode;$('q').value=query;$('kind').value=kind
- $('kind').hidden=view==='datasets'
- $('filters').hidden=full;$('density').hidden=full;$('audit').hidden=full;$('csv').hidden=full
- $('pageTitle').textContent=group?byGroup.get(group).name:tags[view]
- const out=$('results');out.className=''
- if(view==='bridges'){showStudies(out);return}
- if(view==='ways'){$('info').textContent='可逐一打开上游、收藏整组工具或复制给 Codex / Claude Code。';out.className='ways';out.innerHTML=routes.map(way).join('');return}
- if(view==='notes'){$('info').textContent=data.asof+' · 按独立入口计数';out.innerHTML=$('policy').innerHTML;return}
- current=items.filter(t=>matches(t,state))
- if(view==='focus')current.sort((a,b)=>focus.indexOf(a.name)-focus.indexOf(b.name))
- $('density').textContent=compact?'卡片视图':'紧凑列表'
- $('csv').disabled=!current.length;$('audit').disabled=!current.length
- $('info').textContent=current.length+' 项 · '+(group?byGroup.get(group).desc:view==='saved'?'只保存在当前浏览器，建议导出留存':view==='datasets'?'分开记录实测、合成、仿真和资料来源':view==='focus'?'面向桥梁监测、城市生命线和科研成果的起步选择':'点击名称直达项目，书签可收藏')
- out.className='grid'+(compact?' list':'')
- out.innerHTML=current.length?current.map(tile).join(''):'<div class="empty"><h3>'+(view==='saved'&&!saved.size?'还没有收藏':'没有匹配项')+'</h3><p>可清除筛选，或从实战路线选择一组工具。</p><button data-view="all">浏览全部</button> <button data-view="ways">看实战路线</button></div>'
-}
-function jump(){setURL();render();$('tabs').scrollIntoView({block:'start'})}
-function trial(a,r){
- let start=r?'研究任务：'+r.title+'\n准备材料：'+r.inputs+'\n工作步骤：'+r.method+'\n验收：'+r.check:'请按以下工具的用途设计可复现的最小验证，分批处理并记录未完成项。'
- return start+'\n\n'+a.map(t=>t.name+'  '+t.url+'\n'+t.use+(t.note?'。'+t.note:'')).join('\n\n')+'\n\n请先核实上游许可、维护状态、Python 版本、CLI、无界面与容器支持。只在授权的独立工作区运行，保留原始数据，先用公开样例或明确标记的合成数据。不要上传未公开资料。逐项报告版本、平台、输入、可复现命令、输出、对照、误差和失败原因。未运行项不能写成通过。'
-}
-function csvText(a){
- let rows=[['名称','研究方向','类型','接口','用途','直接链接','对照软件','核查状态','许可线索','条款','归档','安装包','说明','日期'],...a.map(t=>[t.name,byGroup.get(t.group).name,t.kind,modeText(t),t.use,t.url,t.compare,statusName[t.check],t.license,t.terms,t.archived?'是':'',t.pip,t.note,data.asof])]
- return encodeRows(rows)
-}
-function encodeRows(rows){
- return '\uFEFF'+rows.map(r=>r.map(x=>'"'+String(x??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')
-}
-function saveCSV(){saveBlob(csvText(current),'bridge-atlas-'+current.length+'.csv')}
-function saveBlob(csv,name){let a=document.createElement('a'),url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
-document.addEventListener('click',e=>{
- let b=e.target.closest('button,a[data-view]');if(!b)return
- let d=b.dataset
- if(d.openstudy)launchStudies(d.openstudy)
- else if(d.study){changePair(+d.side,d.study);$('pairs').scrollIntoView({block:'start'})}
- else if(d.pairshare!==undefined)copy(pairLink())
- else if(d.sheet!==undefined)saveBlob(encodeRows(fieldTable()),'field-template.csv')
- else if(d.paircsv!==undefined)saveBlob(encodeRows(evidenceTable(pairIDs.map(id=>studyMap.get(id)))),pairIDs.join('-')+'.csv')
- else if(d.caseall!==undefined)saveBlob(encodeRows(evidenceTable(studies)),'bridges.csv')
- else if(d.view){e.preventDefault();reset(d.view);if(d.view==='bridges')studyQuery=studyTag='';jump()}
- else if(d.group!==undefined){reset('all',d.group);jump()}
- else if(d.flag){state.flag=state.flag===d.flag?'':d.flag;setURL();render()}
- else if(d.clear!==undefined){reset(state.view);setURL();render()}
- else if(d.pick){let n=d.pick,ok=setSaved(n,!saved.has(n));if(state.view==='saved')render();else b.outerHTML=star(n);toast(!ok?'仅当前会话保存，请导出留存':saved.has(n)?'已收藏 '+n:'已移出收藏')}
- else if(d.route!==undefined){let ok=true;for(let n of routes[+d.route].tools)if(!setSaved(n,true))ok=false;toast(ok?'已收藏本路线的工具':'本次会话已收藏，请导出留存')}
- else if(d.task!==undefined){let r=routes[+d.task];copy(trial(r.tools.map(n=>byName.get(n)),r))}
- else if(d.cmd)copy(d.cmd)
-})
-for(let [id,k] of [['mode','mode'],['kind','kind'],['cat','group']])$(id).onchange=e=>{state[k]=e.target.value;setURL();render()}
-$('q').oninput=e=>{state.query=e.target.value;render()}
-$('csv').onclick=saveCSV
-$('density').onclick=()=>{compact=!compact;store('compact',compact);render()}
-$('audit').onclick=()=>{copy(trial(current))}
-window.addEventListener('hashchange',init)
-nav();init();$('app').hidden=false
-</script>
-</body></html>
+<script>@@APP@@</script>
+</body>
+</html>
