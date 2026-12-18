@@ -2,7 +2,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
-import csv, json, re, xml.etree.ElementTree as ET
+import csv, json, hashlib, re, xml.etree.ElementTree as ET
 R=Path(__file__).resolve().parents[1]
 def read(p):
     return (R/p).read_text(encoding="utf-8")
@@ -40,6 +40,9 @@ class Scan(HTMLParser):
             if a.get('href','').startswith('https://'):
                 self.urls.add(a["href"])
 web=read("index.html")
+revision=hashlib.sha256((R/"index.html").read_bytes()).hexdigest()[:12]
+fixture=read('scripts/layout.html')
+assert fixture.count("?rev="+revision)==fixture.count('<iframe ')+1
 doc=Scan()
 doc.feed(web)
 assert urls<=doc.urls
