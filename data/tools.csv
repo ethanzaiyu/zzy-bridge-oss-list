@@ -15,6 +15,24 @@ python-control,结构健康监测与模态,软件与库,Python,建立状态空�
 FilterPy,结构健康监测与模态,软件与库,Python,用卡尔曼滤波融合低频位移与高频加速度，记录噪声假设,https://github.com/rlabbe/filterpy,,仓库,MIT,https://github.com/rlabbe/filterpy/blob/master/LICENSE,filterpy,https://pypi.org/project/filterpy/,,,2026-12-18
 pyKalman,结构健康监测与模态,软件与库,Python,对含缺测的状态序列做平滑，区分在线估计与事后平滑,https://github.com/pykalman/pykalman,,仓库,BSD 系列,https://github.com/pykalman/pykalman/blob/main/LICENSE,,,,,2026-12-18
 RTKLIB,结构健康监测与模态,软件与库,命令行 · 图形界面,处理 GNSS 基线和定位结果，核查桥塔长期位移,https://github.com/tomojitakasu/RTKLIB,Trimble Business Center,仓库,待核,,,,,,2026-12-18
+pyfar,结构健康监测与模态,软件与库,Python,处理声学扫频与脉冲响应，检查传递函数和反射时延，用于台架声振交叉试验,https://github.com/pyfar/pyfar,,仓库,MIT,https://github.com/pyfar/pyfar/blob/main/LICENSE,pyfar,https://pypi.org/project/pyfar/,,,2026-12-18
+OpenModal,结构健康监测与模态,软件与库,Python · 图形界面,从几何、量测到振型动画复核实验模态分析流程,https://github.com/openmodal/OpenModal,,仓库,GPL-3.0,https://github.com/openmodal/OpenModal/blob/master/LICENSE,,,作者注明已停止活跃开发，复现旧项目时隔离环境,,2026-12-18
+PySensors,布点与同步采集,软件与库,Python,给定通道预算，分别按响应重构和状态分类选点。用未见过的工况比较跨中、支点和算法方案,https://github.com/dynamicslab/pysensors,,仓库,MIT,https://github.com/dynamicslab/pysensors/blob/master/LICENSE,python-sensors,https://pypi.org/project/python-sensors/,安装包名为 python-sensors。仅在训练集选点与建基，不要提前使用测试桥数据,,2026-12-18
+ETH 模态布点工具,布点与同步采集,示例与原型,MATLAB 依赖,用同一振型矩阵比较模态动能、有效独立和信息熵方法，检查近邻点扎堆与 MAC,https://github.com/ETH-IBK-SMECH/Optimal-Sensor-Placement,,仓库,待核,,,,MATLAB 研究代码，先看引用要求并另核再利用许可,,2026-12-18
+OptiSens,布点与同步采集,软件与库,Python · MATLAB 依赖,用导波传播模型优化激励器与传感器位置，比较板件的损伤定位不确定性,https://github.com/scanteroch/OptiSens,,仓库,MIT,https://github.com/scanteroch/OptiSens/blob/master/LICENSE,,,适合超声导波研究。换材料、几何和边界后要重新建模,,2026-12-18
+PyMeasure,布点与同步采集,软件与库,Python · 图形界面,组织台架仪器扫频、负载与重复试验，归档压电输出及仪器量程,https://github.com/pymeasure/pymeasure,,仓库,MIT,https://github.com/pymeasure/pymeasure/blob/master/LICENSE.txt,pymeasure,https://pypi.org/project/pymeasure/,核对具体仪器驱动与校准证书,,2026-12-18
+liblsl,布点与同步采集,软件与库,开发库,为实验室异构采集设备建立带时间戳的数据流，用同一脉冲检查通道间时差,https://github.com/sccn/liblsl,,仓库,MIT,https://github.com/sccn/liblsl/blob/dev/LICENSE,,,软件时间校正不能证明传感器实际同步精度,,2026-12-18
+pylsl,布点与同步采集,软件与库,Python,用 Python 对齐采样流和加载事件标记，保留源时间与接收时间,https://github.com/labstreaminglayer/pylsl,,仓库,MIT,https://github.com/labstreaminglayer/pylsl/blob/main/LICENSE,pylsl,https://pypi.org/project/pylsl/,部分平台需单独安装 liblsl,,2026-12-18
+LabRecorder,布点与同步采集,软件与库,图形界面,将多路 LSL 采样流和试验标记写入同一个 XDF 文件，供离线回放,https://github.com/labstreaminglayer/App-LabRecorder,,仓库,MIT,https://github.com/labstreaminglayer/App-LabRecorder/blob/master/LICENSE,,,,,2026-12-18
+pyxdf,布点与同步采集,软件与库,Python,读取 XDF 各通道时间戳、测值和元数据，比较校时前后丢帧与漂移,https://github.com/xdf-modules/pyxdf,,仓库,BSD-2-Clause,https://github.com/xdf-modules/pyxdf/blob/main/LICENSE,pyxdf,https://pypi.org/project/pyxdf/,,,2026-12-18
+h5py,布点与同步采集,软件与库,Python,逐组查看 Hell Bridge 和 Route 345 的 HDF5 通道、属性及维度，分块读取长记录,https://github.com/h5py/h5py,,仓库,BSD-3-Clause,https://github.com/h5py/h5py/blob/master/LICENSE,h5py,https://pypi.org/project/h5py/,,,2026-12-18
+npTDMS,布点与同步采集,软件与库,Python,读入 NI 采集的 TDMS 文件，核对量程换算、起始时间、采样间隔与组名,https://github.com/adamreeve/npTDMS,,仓库,GPL-3.0,https://github.com/adamreeve/npTDMS/blob/master/COPYING,nptdms,https://pypi.org/project/nptdms/,,,2026-12-18
+pyuff,布点与同步采集,软件与库,Python,用 UFF 交换模态试验数据，往返核对节点编号、自由度和频响函数,https://github.com/ladisk/pyuff,,仓库,MIT,https://github.com/ladisk/pyuff/blob/main/LICENSE,pyuff,https://pypi.org/project/pyuff/,,,2026-12-18
+cantools,布点与同步采集,软件与库,Python · 命令行,按 DBC 解码授权试验车辆的 CAN 记录，用轴速等通道与桥上响应配对,https://github.com/cantools/cantools,,仓库,MIT,https://github.com/cantools/cantools/blob/master/LICENSE,cantools,https://pypi.org/project/cantools/,,,2026-12-18
+rosbag2,布点与同步采集,软件与库,命令行 · 开发库,记录与回放 ROS 2 巡检机器人相机、惯导和位姿消息，复核丢帧及消息顺序,https://github.com/ros2/rosbag2,,仓库,Apache-2.0,https://github.com/ros2/rosbag2/blob/rolling/LICENSE,,,,,2026-12-18
+MCAP,布点与同步采集,软件与库,Python · 开发库,按时间与主题截取桥检机器人记录，把关键帧和惯导数据定位到同一事件窗口,https://github.com/foxglove/mcap,,仓库,MIT,https://github.com/foxglove/mcap/blob/main/LICENSE,mcap,https://pypi.org/project/mcap/,,,2026-12-18
+LTBP 构件编号,布点与同步采集,在线资源,网页资料,按结构分段、构件编号定位测点，区分桥面和其他构件的位置描述,https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/024.cfm,,索引,访问条款,,,,FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范,,2026-12-18
+LTBP 局部坐标,布点与同步采集,在线资源,网页资料,给梁、墩和其他桥梁构件定义测点局部原点，留存坐标与朝向,https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/025.cfm,,索引,访问条款,,,,FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范,,2026-12-18
 ruptures,传感器质量与异常,软件与库,Python,在历史序列中定位均值、方差或趋势变化，回查设备更换记录,https://github.com/deepcharles/ruptures,,仓库,BSD 系列,https://github.com/deepcharles/ruptures/blob/master/LICENSE,ruptures,https://pypi.org/project/ruptures/,,,2026-12-18
 River,传感器质量与异常,软件与库,Python,在线跟踪数据分布漂移，比较季节变化与异常偏移,https://github.com/online-ml/river,,仓库,BSD 系列,https://github.com/online-ml/river/blob/main/LICENSE,river,https://pypi.org/project/river/,,,2026-12-18
 PyOD,传感器质量与异常,软件与库,Python,对跨传感器特征做离群检测，分工况检查误报率,https://github.com/yzhao062/pyod,,仓库,BSD 系列,https://github.com/yzhao062/pyod/blob/master/LICENSE,pyod,https://pypi.org/project/pyod/,,,2026-12-18
@@ -30,6 +48,7 @@ Pandera,传感器质量与异常,软件与库,Python,验收点位编号、时间
 Great Expectations,传感器质量与异常,软件与库,Python,将采集完整率、重复记录等规则写成可复核的数据检查,https://github.com/fivetran/great_expectations,,仓库,Apache 系列,https://github.com/fivetran/great_expectations/blob/develop/LICENSE,,,,,2026-12-18
 lifelines,传感器质量与异常,软件与库,Python,对未失效设备保留删失标志，估计传感器服役寿命,https://github.com/CamDavidsonPilon/lifelines,,仓库,MIT,https://github.com/CamDavidsonPilon/lifelines/blob/master/LICENSE,,,,,2026-12-18
 scikit-survival,传感器质量与异常,软件与库,Python,把设备批次、环境和维修特征纳入生存模型,https://github.com/sebp/scikit-survival,,仓库,GPL 系列,https://github.com/sebp/scikit-survival/blob/main/COPYING,scikit-survival,https://pypi.org/project/scikit-survival/,,,2026-12-18
+resampy,传感器质量与异常,软件与库,Python,将多采样率信号重采样至统一网格，用已知波形复核滤波衰减与边界误差,https://github.com/bmcfee/resampy,,仓库,ISC,https://github.com/bmcfee/resampy/blob/main/LICENSE.md,resampy,https://pypi.org/project/resampy/,先检查原始时标和缺口。重采样无法还原缺失的高频成分,,2026-12-18
 rainflow,疲劳与结构耐久,软件与库,Python,将应力或应变历程转成雨流循环，保留幅值与均值,https://github.com/iamlikeme/rainflow,,仓库,MIT,https://github.com/iamlikeme/rainflow/blob/main/LICENSE.txt,rainflow,https://pypi.org/project/rainflow/,,,2026-12-18
 fatpack,疲劳与结构耐久,软件与库,Python,分级应力循环并结合选定的 S–N 曲线估计疲劳损伤,https://github.com/Gunnstein/fatpack,,仓库,ISC,https://github.com/Gunnstein/fatpack/blob/master/LICENSE,fatpack,https://pypi.org/project/fatpack/,,,2026-12-18
 pyLife,疲劳与结构耐久,软件与库,Python,复核载荷谱、材料与寿命估算，记录曲线适用范围,https://github.com/boschresearch/pylife,nCode,仓库,Apache 系列,https://github.com/boschresearch/pylife/blob/develop/LICENSE,pylife,https://pypi.org/project/pylife/,,,2026-12-18
@@ -116,6 +135,7 @@ Anomalib,无人机巡检与无损检测,软件与库,Python,用正常外观样�
 FLIR Image Extractor,无人机巡检与无损检测,示例与原型,Python,提取兼容热像中的辐射信息，核对发射率与反射温度,https://github.com/Nervengift/read_thermal.py,,仓库,CC0,https://github.com/Nervengift/read_thermal.py/blob/master/LICENSE,,,,,2026-12-18
 gprMax,无人机巡检与无损检测,软件与库,Python · 命令行,正演探地雷达回波，对比桥面板脱空、钢筋和介质变化,https://github.com/gprMax/gprMax,GPR-SLICE 建模,仓库,GPL 系列,https://github.com/gprMax/gprMax/blob/master/LICENSE,,,,,2026-12-18
 pyGIMLi,无人机巡检与无损检测,软件与库,Python,联合分析电阻率与地球物理剖面，评估地下空洞解释的非唯一性,https://github.com/gimli-org/pyGIMLi,,仓库,Apache 系列,https://github.com/gimli-org/pyGIMLi/blob/main/LICENSE.md,,,,,2026-12-18
+LTBP 冲击回波,无人机巡检与无损检测,在线资源,网页资料,按桥面网格记录冲击回波检测点，复查疑似脱空位置并与其他检测结果对照,https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/036.cfm,,索引,访问条款,,,,FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范,,2026-12-18
 COLMAP,摄影测量与点云,软件与库,命令行 · 图形界面,重建多视图相机位姿与稠密点云，留独立控制点验收,https://github.com/colmap/colmap,Metashape,仓库,BSD 系列,https://github.com/colmap/colmap/blob/main/LICENSE,,,,,2026-12-18
 PyCOLMAP,摄影测量与点云,软件与库,Python,批量读取重建模型并统计重投影残差和观测轨迹,https://colmap.github.io/pycolmap/,,页面,待核,,,,,,2026-12-18
 GLOMAP,摄影测量与点云,软件与库,命令行,复现全局运动恢复试验，对照 COLMAP 的全局重建流程,https://github.com/colmap/glomap,,仓库,见原文,https://github.com/colmap/glomap/blob/main/LICENSE,,,独立仓库已归档，现行功能请看 COLMAP。,已归档,2026-12-18
@@ -291,6 +311,10 @@ Pyomo,反演、降阶与优化,软件与库,Python,建立巡检排程与整数�
 HiGHS,反演、降阶与优化,软件与库,Python · 命令行,求解线性和混合整数规划，记录最优性间隙,https://github.com/ERGO-Code/HiGHS,Gurobi 部分模型,仓库,MIT,https://github.com/ERGO-Code/HiGHS/blob/master/LICENSE.txt,,,,,2026-12-18
 CasADi,反演、降阶与优化,软件与库,Python,建立系统辨识和最优控制问题，检查离散化误差,https://github.com/casadi/casadi,,仓库,LGPL 系列,https://github.com/casadi/casadi/blob/main/LICENSE.txt,,,,,2026-12-18
 OpenModelica,反演、降阶与优化,软件与库,图形界面 · 命令行,组合机械、电气与热系统模型，检查功率平衡,https://github.com/OpenModelica/OpenModelica,Dymola / Simulink,仓库,待核,,,,,,2026-12-18
+PySINDy,反演、降阶与优化,软件与库,Python,从响应序列辨识稀疏动力学方程，用留出激励检查外推误差和微分噪声,https://github.com/dynamicslab/pysindy,,仓库,MIT,https://github.com/dynamicslab/pysindy/blob/main/LICENSE,pysindy,https://pypi.org/project/pysindy/,,,2026-12-18
+emcee,反演、降阶与优化,软件与库,Python,用集合采样估计支座刚度、阻尼等参数的联合后验，检查链混合与参数相关性,https://github.com/dfm/emcee,,仓库,MIT,https://github.com/dfm/emcee/blob/main/LICENSE,emcee,https://pypi.org/project/emcee/,,,2026-12-18
+PINTS,反演、降阶与优化,软件与库,Python,把动力响应模型和测量误差模型分开，比较时序反演中不同噪声假设的影响,https://github.com/pints-team/pints,,仓库,BSD-3-Clause,https://github.com/pints-team/pints/blob/main/LICENSE.md,pints,https://pypi.org/project/pints/,,,2026-12-18
+StructuralIdentifiability.jl,反演、降阶与优化,软件与库,开发库,对简化常微分方程模型检查参数的结构可辨识性，再决定是否增加观测量,https://github.com/SciML/StructuralIdentifiability.jl,,仓库,MIT,https://github.com/SciML/StructuralIdentifiability.jl/blob/master/LICENSE.md,,,Julia 工具。理论可辨识性需与噪声、采样约束下的估计精度分开报告,,2026-12-18
 ZZY Paper Review,论文、专利与科研 Skills,技能与连接器,Skills / MCP,复算关键结果、逐处核查引文，对照原稿与回复信复核返修,https://github.com/ethanzaiyu/zzy-paper-review-JCR-1,,仓库,未见总许可,,,,仓库公开，复用和分发需另核授权。,,2026-12-18
 Patent Drafting Skills,论文、专利与科研 Skills,技能与连接器,Skills / MCP,从方案整理技术交底和权利要求草稿，复核附图编号与实现依据,https://github.com/Xuzhen-Li/patent-drafting-skills,,仓库,MIT,https://github.com/Xuzhen-Li/patent-drafting-skills/blob/main/LICENSE,,,以公开案例试用，未公开交底材料留在授权环境。,,2026-12-18
 RE-paper-writing,论文、专利与科研 Skills,技能与连接器,Skills / MCP,规划论文结构和证据需求，逐条核实生成内容与来源,https://github.com/Research-Equality/RE-paper-writing,,仓库,MIT,https://github.com/Research-Equality/RE-paper-writing/blob/main/LICENSE,,,,,2026-12-18
@@ -367,25 +391,31 @@ Ruff,科研复现与工程交付,软件与库,命令行,批量检查与格式化
 Podman,科研复现与工程交付,软件与库,命令行,在独立容器内复现实验环境，限制挂载与写入,https://github.com/podman-container-tools/podman,,仓库,Apache 系列,https://github.com/podman-container-tools/podman/blob/main/LICENSE,,,,,2026-12-18
 Apptainer,科研复现与工程交付,软件与库,命令行,在共享 Linux 与高性能计算集群上携带求解器环境,https://github.com/apptainer/apptainer,,仓库,BSD 系列,https://github.com/apptainer/apptainer/blob/main/LICENSE.md,,,,,2026-12-18
 git-annex,科研复现与工程交付,软件与库,命令行,跨工作站跟踪大文件副本和可用性，分开存放代码与原始记录,https://git-annex.branchable.com/,,页面,待核,,,,,,2026-12-18
-KW51 铁路桥监测,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按加固前、施工期与加固后切分，比较环境影响与模态变化,https://zenodo.org/records/3745914,,索引,访问条款,,,,,,2026-12-18
-KW51 有限元模型,桥梁实测与结构基准,数据与算例,数据与算例,数值模型。和同桥实测记录配对，先核查求解器格式、测点及坐标,https://zenodo.org/records/17366772,,索引,访问条款,,,,先核实所需软件及版本。,,2026-12-18
-Hell Bridge 试验场,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。按施加损伤阶段留出，检查损伤识别对工况的敏感性,https://zenodo.org/records/14632942,,索引,访问条款,,,,,,2026-12-18
-钢纵梁桥静动载试验,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。用静载响应交叉检查环境振动识别出的变化,https://zenodo.org/records/15497673,,索引,访问条款,,,,,,2026-12-18
-Bergsøysund 浮桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按风浪条件分层分析环境与结构响应的关系,https://zenodo.org/records/8051201,,索引,访问条款,,,,,,2026-12-18
-Gjemnessund 桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。对齐长期风况与加速度，用不同时期检验稳定性,https://zenodo.org/records/5979695,,索引,访问条款,,,,,,2026-12-18
-瑞典钢桥监测,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。先盘点通道和采样制度，再设计跨桥特征验证,https://zenodo.org/records/8300495,,索引,访问条款,,,,,,2026-12-18
-混凝土箱梁桥荷载试验,桥梁实测与结构基准,数据与算例,数据与算例,荷载试验与监测。先区分已知荷载和运营事件再作对照,https://zenodo.org/records/18860209,,索引,访问条款,,,,,,2026-12-18
+KW51 铁路桥监测,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按加固前、施工期与加固后切分，比较环境影响与模态变化,https://zenodo.org/records/3745914,,页面,访问条款,,,,,,2026-12-18
+KW51 有限元模型,桥梁实测与结构基准,数据与算例,数据与算例 · MATLAB 依赖,数值模型。和同桥实测记录配对，先核查求解器格式、测点及坐标,https://zenodo.org/records/17366772,,页面,访问条款,,,,含蓝图、列车准静力与模态示例，原脚本依赖 MATLAB 与 Stabil。仿真和同桥观测须分栏,,2026-12-18
+Hell Bridge 试验场,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。按施加损伤阶段留出，检查损伤识别对工况的敏感性,https://zenodo.org/records/14632942,,页面,访问条款,,,,v4 附 100 Hz HDF5、布点图及结构图。足尺退役试验桥已经迁至新基础,,2026-12-18
+钢纵梁桥静动载试验,桥梁实测与结构基准,数据与算例,数据与算例,受控试验。用静载响应交叉检查环境振动识别出的变化,https://zenodo.org/records/15497673,,页面,访问条款,,,,Route 345 请用 v2。作者已修正 v1 将多个场景应变错误取自同一场景的问题,,2026-12-18
+Bergsøysund 浮桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。按风浪条件分层分析环境与结构响应的关系,https://zenodo.org/records/8051201,,页面,访问条款,,,,发布文件为 2 Hz 与 10 Hz，风浪和浮托边界与陆上桥梁不同,,2026-12-18
+Gjemnessund 桥,桥梁实测与结构基准,数据与算例,数据与算例,实桥监测。对齐长期风况与加速度，用不同时期检验稳定性,https://zenodo.org/records/5979695,,页面,访问条款,,,,发布文件为 2 Hz 与 10 Hz，不能替代 200 Hz 原采样记录,,2026-12-18
+瑞典钢桥监测,桥梁实测与结构基准,数据与算例,数据与算例,Vänersborg 铁路开启桥。按 64 次开桥事件比较已确认断裂前、中、后的信号,https://zenodo.org/records/8300495,,页面,访问条款,,,,,,2026-12-18
+混凝土箱梁桥荷载试验,桥梁实测与结构基准,数据与算例,数据与算例,荷载试验与监测。先区分已知荷载和运营事件再作对照,https://zenodo.org/records/18860209,,页面,访问条款,,,,,,2026-12-18
 FHWA NBI,桥梁实测与结构基准,数据与算例,数据与算例,桥梁资产清单。按年度核对字段定义与编码变化，研究桥龄和状态分布,https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm,,页面,访问条款,,,,,,2026-12-18
-CODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,混凝土桥梁多标签病害图像，训练前核对标注粒度与许可,https://zenodo.org/records/2620293,,索引,访问条款,,,,,,2026-12-18
-SegCODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,源于 CODEBRIM 的裂缝分割标注，勿将两者当独立外测,https://zenodo.org/records/10071534,,索引,访问条款,,,,,,2026-12-18
+Z24 桥试验,桥梁实测与结构基准,数据与算例,数据与算例,瑞士斜交预应力混凝土箱梁桥。对照长期温变与拆除前的分阶段损伤试验,https://bwk.kuleuven.be/bwm/z24,,页面,非商业研究,https://bwk.kuleuven.be/bwm/z24,,,KU Leuven 限非商业研究，需登记、致谢并引用相关论文，不得转交第三方,,2026-12-18
+openLAB 损伤加载,桥梁实测与结构基准,数据与算例,数据与算例,对比不同损伤阶段的激振与振动速度，按轨道车辆位置区分通过事件,https://zenodo.org/records/18546379,,索引,访问条款,,,,,,2026-12-18
+openLAB 混凝土硬化,桥梁实测与结构基准,数据与算例,数据与算例,跟踪施工期温度和加速度，研究早龄期混凝土动力特性演变,https://zenodo.org/records/12735389,,索引,访问条款,,,,公开上传部分为 49 天，不能按整个施工期连续数据使用,,2026-12-18
+FLOOD-SHAB 斜拉桥,桥梁实测与结构基准,数据与算例,数据与算例,对齐水文事件、索力和模态指标，识别环境扰动和缺测,https://zenodo.org/records/20443860,,索引,访问条款,,,,约半小时一条特征记录，不含原始加速度时程。水位是上游代理量,,2026-12-18
+钢桁架缩尺试验,桥梁实测与结构基准,数据与算例,数据与算例,根据缩尺试件的应变与位移比较不同构件缺失后的传力变化,https://zenodo.org/records/15658671,,索引,访问条款,,,,属于实验室数据，外推前核查相似准则、支承和加载条件,,2026-12-18
+桁架桥连续倒塌案例库,桥梁实测与结构基准,数据与算例,数据与算例,按桥型、初始损伤、破坏传播与后果检索历史案例，建立待验证的场景集合,https://zenodo.org/records/8154618,,索引,访问条款,,,,案例字段不提供可直接标定触发阈值的同步传感器波形,,2026-12-18
+CODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,混凝土桥梁多标签病害图像，训练前核对标注粒度与许可,https://zenodo.org/records/2620293,,页面,访问条款,,,,,,2026-12-18
+SegCODEBRIM,巡检、管网与灾害数据,数据与算例,数据与算例,源于 CODEBRIM 的裂缝分割标注，勿将两者当独立外测,https://zenodo.org/records/10071534,,页面,访问条款,,,,,,2026-12-18
 dacl10k Toolkit,巡检、管网与灾害数据,示例与原型,Python,按上游说明取得桥检数据并复用标注与评估工具,https://github.com/phiyodr/dacl10k-toolkit,,仓库,待核,,,,,,2026-12-18
-Bridge Crack Dataset,巡检、管网与灾害数据,数据与算例,数据与算例,桥梁裂缝图像。按原始来源分组，避免邻近裁片跨集合,https://zenodo.org/records/17905739,,索引,访问条款,,,,,,2026-12-18
-FIND 裂缝融合图像,巡检、管网与灾害数据,数据与算例,数据与算例,比较融合图像对裂缝识别的增益，核查原图与衍生图对应关系,https://zenodo.org/records/6383044,,索引,访问条款,,,,,,2026-12-18
-桥梁无人机激光点云,巡检、管网与灾害数据,数据与算例,数据与算例,航测点云。检查遮挡与密度对构件提取的影响,https://zenodo.org/records/18531104,,索引,访问条款,,,,,,2026-12-18
-桥梁合成三维点云,巡检、管网与灾害数据,数据与算例,数据与算例,合成数据。仅用于预训练或算法测试，单列真实点云上的结果,https://zenodo.org/records/18593422,,索引,访问条款,,,,,,2026-12-18
-BattLeDIM,巡检、管网与灾害数据,数据与算例,数据与算例,供水漏损仿真基准。比较泄漏定位偏差、误报与首次检出延迟,https://zenodo.org/records/4017659,,索引,访问条款,,,,,,2026-12-18
-BattLeDIM 评测程序,巡检、管网与灾害数据,数据与算例,数据与算例,固定版本的评测代码与数据生成器，检查与所选数据的对应关系,https://zenodo.org/records/6962143,,索引,访问条款,,,,,,2026-12-18
-SWMM 排水与入渗池模型,巡检、管网与灾害数据,数据与算例,数据与算例,模型文件。复核降雨、入渗边界和节点积水，勿作本地实测,https://zenodo.org/records/19606749,,索引,访问条款,,,,,,2026-12-18
+Bridge Crack Dataset,巡检、管网与灾害数据,数据与算例,数据与算例,桥梁裂缝图像。按原始来源分组，避免邻近裁片跨集合,https://zenodo.org/records/17905739,,页面,访问条款,,,,,,2026-12-18
+FIND 裂缝融合图像,巡检、管网与灾害数据,数据与算例,数据与算例,比较融合图像对裂缝识别的增益，核查原图与衍生图对应关系,https://zenodo.org/records/6383044,,页面,访问条款,,,,,,2026-12-18
+桥梁无人机激光点云,巡检、管网与灾害数据,数据与算例,数据与算例,航测点云。检查遮挡与密度对构件提取的影响,https://zenodo.org/records/18531104,,页面,访问条款,,,,,,2026-12-18
+桥梁合成三维点云,巡检、管网与灾害数据,数据与算例,数据与算例,合成数据。仅用于预训练或算法测试，单列真实点云上的结果,https://zenodo.org/records/18593422,,页面,访问条款,,,,,,2026-12-18
+BattLeDIM,巡检、管网与灾害数据,数据与算例,数据与算例,供水漏损仿真基准。比较泄漏定位偏差、误报与首次检出延迟,https://zenodo.org/records/4017659,,页面,访问条款,,,,,,2026-12-18
+BattLeDIM 评测程序,巡检、管网与灾害数据,数据与算例,数据与算例,固定版本的评测代码与数据生成器，检查与所选数据的对应关系,https://zenodo.org/records/6962143,,页面,访问条款,,,,,,2026-12-18
+SWMM 排水与入渗池模型,巡检、管网与灾害数据,数据与算例,数据与算例,模型文件。复核降雨、入渗边界和节点积水，勿作本地实测,https://zenodo.org/records/19606749,,页面,访问条款,,,,,,2026-12-18
 USGS 地震目录,巡检、管网与灾害数据,数据与算例,数据与算例,检索地震事件时间、位置与震级，注意目录不提供桥址实测响应,https://earthquake.usgs.gov/earthquakes/search/,,页面,访问条款,,,,,,2026-12-18
-PEER NGA-West2,巡检、管网与灾害数据,数据与算例,数据与算例,按场地和震源参数选强震记录，下载需遵守账户及使用条款,https://ngawest2.berkeley.edu/,,索引,平台条款,,,,,,2026-12-18
+PEER NGA-West2,巡检、管网与灾害数据,数据与算例,数据与算例,按场地和震源参数选强震记录，下载需遵守账户及使用条款,https://ngawest2.berkeley.edu/,,页面,平台条款,,,,,,2026-12-18
 Firemodels EXP,巡检、管网与灾害数据,数据与算例,数据与算例,对照火灾试验测点和 FDS 模拟结果，检查仪器位置与时间对齐,https://github.com/firemodels/exp,,仓库,NIST 声明,https://github.com/firemodels/exp/blob/master/LICENSE.md,,,,,2026-12-18

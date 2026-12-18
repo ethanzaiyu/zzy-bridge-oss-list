@@ -7,6 +7,11 @@
    "desc": "加速度、应变、拉索与桥梁振动识别"
   },
   {
+   "id": "placement",
+   "name": "布点与同步采集",
+   "desc": "模态可观测性、稀疏重构、时钟校验、数据回放与格式转换"
+  },
+  {
    "id": "quality",
    "name": "传感器质量与异常",
    "desc": "断点、跳变、漂移、环境扰动与剩余寿命"
@@ -150,7 +155,8 @@
   "L": "开发库",
   "K": "Skills / MCP",
   "M": "MATLAB 依赖",
-  "D": "数据与算例"
+  "D": "数据与算例",
+  "W": "网页资料"
  },
  "items": [
   {
@@ -349,6 +355,233 @@
    "compare": "Trimble Business Center"
   },
   {
+   "name": "pyfar",
+   "group": "shm",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "处理声学扫频与脉冲响应，检查传递函数和反射时延，用于台架声振交叉试验",
+   "url": "https://github.com/pyfar/pyfar",
+   "check": "仓库",
+   "license": "MIT",
+   "terms": "https://github.com/pyfar/pyfar/blob/main/LICENSE",
+   "pip": "pyfar",
+   "package": "https://pypi.org/project/pyfar/"
+  },
+  {
+   "name": "OpenModal",
+   "group": "shm",
+   "kind": "软件与库",
+   "mode": "PG",
+   "use": "从几何、量测到振型动画复核实验模态分析流程",
+   "url": "https://github.com/openmodal/OpenModal",
+   "check": "仓库",
+   "license": "GPL-3.0",
+   "note": "作者注明已停止活跃开发，复现旧项目时隔离环境",
+   "terms": "https://github.com/openmodal/OpenModal/blob/master/LICENSE"
+  },
+  {
+   "name": "PySensors",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "给定通道预算，分别按响应重构和状态分类选点。用未见过的工况比较跨中、支点和算法方案",
+   "url": "https://github.com/dynamicslab/pysensors",
+   "check": "仓库",
+   "license": "MIT",
+   "note": "安装包名为 python-sensors。仅在训练集选点与建基，不要提前使用测试桥数据",
+   "terms": "https://github.com/dynamicslab/pysensors/blob/master/LICENSE",
+   "pip": "python-sensors",
+   "package": "https://pypi.org/project/python-sensors/",
+   "alias": "SSPOR SSPoC 稀疏布点 最优传感器布置"
+  },
+  {
+   "name": "ETH 模态布点工具",
+   "group": "placement",
+   "kind": "示例与原型",
+   "mode": "M",
+   "use": "用同一振型矩阵比较模态动能、有效独立和信息熵方法，检查近邻点扎堆与 MAC",
+   "url": "https://github.com/ETH-IBK-SMECH/Optimal-Sensor-Placement",
+   "check": "仓库",
+   "license": "待核",
+   "note": "MATLAB 研究代码，先看引用要求并另核再利用许可",
+   "special": true,
+   "alias": "optimal sensor placement EFI MKE IEI OSP"
+  },
+  {
+   "name": "OptiSens",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "PM",
+   "use": "用导波传播模型优化激励器与传感器位置，比较板件的损伤定位不确定性",
+   "url": "https://github.com/scanteroch/OptiSens",
+   "check": "仓库",
+   "license": "MIT",
+   "note": "适合超声导波研究。换材料、几何和边界后要重新建模",
+   "terms": "https://github.com/scanteroch/OptiSens/blob/master/LICENSE"
+  },
+  {
+   "name": "PyMeasure",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "PG",
+   "use": "组织台架仪器扫频、负载与重复试验，归档压电输出及仪器量程",
+   "url": "https://github.com/pymeasure/pymeasure",
+   "check": "仓库",
+   "license": "MIT",
+   "note": "核对具体仪器驱动与校准证书",
+   "terms": "https://github.com/pymeasure/pymeasure/blob/master/LICENSE.txt",
+   "pip": "pymeasure",
+   "package": "https://pypi.org/project/pymeasure/"
+  },
+  {
+   "name": "liblsl",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "L",
+   "use": "为实验室异构采集设备建立带时间戳的数据流，用同一脉冲检查通道间时差",
+   "url": "https://github.com/sccn/liblsl",
+   "check": "仓库",
+   "license": "MIT",
+   "note": "软件时间校正不能证明传感器实际同步精度",
+   "terms": "https://github.com/sccn/liblsl/blob/dev/LICENSE"
+  },
+  {
+   "name": "pylsl",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "用 Python 对齐采样流和加载事件标记，保留源时间与接收时间",
+   "url": "https://github.com/labstreaminglayer/pylsl",
+   "check": "仓库",
+   "license": "MIT",
+   "note": "部分平台需单独安装 liblsl",
+   "terms": "https://github.com/labstreaminglayer/pylsl/blob/main/LICENSE",
+   "pip": "pylsl",
+   "package": "https://pypi.org/project/pylsl/"
+  },
+  {
+   "name": "LabRecorder",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "G",
+   "use": "将多路 LSL 采样流和试验标记写入同一个 XDF 文件，供离线回放",
+   "url": "https://github.com/labstreaminglayer/App-LabRecorder",
+   "check": "仓库",
+   "license": "MIT",
+   "terms": "https://github.com/labstreaminglayer/App-LabRecorder/blob/master/LICENSE"
+  },
+  {
+   "name": "pyxdf",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "读取 XDF 各通道时间戳、测值和元数据，比较校时前后丢帧与漂移",
+   "url": "https://github.com/xdf-modules/pyxdf",
+   "check": "仓库",
+   "license": "BSD-2-Clause",
+   "terms": "https://github.com/xdf-modules/pyxdf/blob/main/LICENSE",
+   "pip": "pyxdf",
+   "package": "https://pypi.org/project/pyxdf/"
+  },
+  {
+   "name": "h5py",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "逐组查看 Hell Bridge 和 Route 345 的 HDF5 通道、属性及维度，分块读取长记录",
+   "url": "https://github.com/h5py/h5py",
+   "check": "仓库",
+   "license": "BSD-3-Clause",
+   "terms": "https://github.com/h5py/h5py/blob/master/LICENSE",
+   "pip": "h5py",
+   "package": "https://pypi.org/project/h5py/"
+  },
+  {
+   "name": "npTDMS",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "读入 NI 采集的 TDMS 文件，核对量程换算、起始时间、采样间隔与组名",
+   "url": "https://github.com/adamreeve/npTDMS",
+   "check": "仓库",
+   "license": "GPL-3.0",
+   "terms": "https://github.com/adamreeve/npTDMS/blob/master/COPYING",
+   "pip": "nptdms",
+   "package": "https://pypi.org/project/nptdms/"
+  },
+  {
+   "name": "pyuff",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "用 UFF 交换模态试验数据，往返核对节点编号、自由度和频响函数",
+   "url": "https://github.com/ladisk/pyuff",
+   "check": "仓库",
+   "license": "MIT",
+   "terms": "https://github.com/ladisk/pyuff/blob/main/LICENSE",
+   "pip": "pyuff",
+   "package": "https://pypi.org/project/pyuff/"
+  },
+  {
+   "name": "cantools",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "PC",
+   "use": "按 DBC 解码授权试验车辆的 CAN 记录，用轴速等通道与桥上响应配对",
+   "url": "https://github.com/cantools/cantools",
+   "check": "仓库",
+   "license": "MIT",
+   "terms": "https://github.com/cantools/cantools/blob/master/LICENSE",
+   "pip": "cantools",
+   "package": "https://pypi.org/project/cantools/"
+  },
+  {
+   "name": "rosbag2",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "CL",
+   "use": "记录与回放 ROS 2 巡检机器人相机、惯导和位姿消息，复核丢帧及消息顺序",
+   "url": "https://github.com/ros2/rosbag2",
+   "check": "仓库",
+   "license": "Apache-2.0",
+   "terms": "https://github.com/ros2/rosbag2/blob/rolling/LICENSE"
+  },
+  {
+   "name": "MCAP",
+   "group": "placement",
+   "kind": "软件与库",
+   "mode": "PL",
+   "use": "按时间与主题截取桥检机器人记录，把关键帧和惯导数据定位到同一事件窗口",
+   "url": "https://github.com/foxglove/mcap",
+   "check": "仓库",
+   "license": "MIT",
+   "terms": "https://github.com/foxglove/mcap/blob/main/LICENSE",
+   "pip": "mcap",
+   "package": "https://pypi.org/project/mcap/"
+  },
+  {
+   "name": "LTBP 构件编号",
+   "group": "placement",
+   "kind": "在线资源",
+   "mode": "W",
+   "use": "按结构分段、构件编号定位测点，区分桥面和其他构件的位置描述",
+   "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/024.cfm",
+   "check": "索引",
+   "license": "访问条款",
+   "note": "FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范"
+  },
+  {
+   "name": "LTBP 局部坐标",
+   "group": "placement",
+   "kind": "在线资源",
+   "mode": "W",
+   "use": "给梁、墩和其他桥梁构件定义测点局部原点，留存坐标与朝向",
+   "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/025.cfm",
+   "check": "索引",
+   "license": "访问条款",
+   "note": "FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范"
+  },
+  {
    "name": "ruptures",
    "group": "quality",
    "kind": "软件与库",
@@ -528,6 +761,20 @@
    "terms": "https://github.com/sebp/scikit-survival/blob/main/COPYING",
    "pip": "scikit-survival",
    "package": "https://pypi.org/project/scikit-survival/"
+  },
+  {
+   "name": "resampy",
+   "group": "quality",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "将多采样率信号重采样至统一网格，用已知波形复核滤波衰减与边界误差",
+   "url": "https://github.com/bmcfee/resampy",
+   "check": "仓库",
+   "license": "ISC",
+   "note": "先检查原始时标和缺口。重采样无法还原缺失的高频成分",
+   "terms": "https://github.com/bmcfee/resampy/blob/main/LICENSE.md",
+   "pip": "resampy",
+   "package": "https://pypi.org/project/resampy/"
   },
   {
    "name": "rainflow",
@@ -1536,6 +1783,17 @@
    "check": "仓库",
    "license": "Apache 系列",
    "terms": "https://github.com/gimli-org/pyGIMLi/blob/main/LICENSE.md"
+  },
+  {
+   "name": "LTBP 冲击回波",
+   "group": "inspect",
+   "kind": "在线资源",
+   "mode": "W",
+   "use": "按桥面网格记录冲击回波检测点，复查疑似脱空位置并与其他检测结果对照",
+   "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/036.cfm",
+   "check": "索引",
+   "license": "访问条款",
+   "note": "FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范"
   },
   {
    "name": "COLMAP",
@@ -3559,6 +3817,57 @@
    "compare": "Dymola / Simulink"
   },
   {
+   "name": "PySINDy",
+   "group": "inverse",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "从响应序列辨识稀疏动力学方程，用留出激励检查外推误差和微分噪声",
+   "url": "https://github.com/dynamicslab/pysindy",
+   "check": "仓库",
+   "license": "MIT",
+   "terms": "https://github.com/dynamicslab/pysindy/blob/main/LICENSE",
+   "pip": "pysindy",
+   "package": "https://pypi.org/project/pysindy/"
+  },
+  {
+   "name": "emcee",
+   "group": "inverse",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "用集合采样估计支座刚度、阻尼等参数的联合后验，检查链混合与参数相关性",
+   "url": "https://github.com/dfm/emcee",
+   "check": "仓库",
+   "license": "MIT",
+   "terms": "https://github.com/dfm/emcee/blob/main/LICENSE",
+   "pip": "emcee",
+   "package": "https://pypi.org/project/emcee/"
+  },
+  {
+   "name": "PINTS",
+   "group": "inverse",
+   "kind": "软件与库",
+   "mode": "P",
+   "use": "把动力响应模型和测量误差模型分开，比较时序反演中不同噪声假设的影响",
+   "url": "https://github.com/pints-team/pints",
+   "check": "仓库",
+   "license": "BSD-3-Clause",
+   "terms": "https://github.com/pints-team/pints/blob/main/LICENSE.md",
+   "pip": "pints",
+   "package": "https://pypi.org/project/pints/"
+  },
+  {
+   "name": "StructuralIdentifiability.jl",
+   "group": "inverse",
+   "kind": "软件与库",
+   "mode": "L",
+   "use": "对简化常微分方程模型检查参数的结构可辨识性，再决定是否增加观测量",
+   "url": "https://github.com/SciML/StructuralIdentifiability.jl",
+   "check": "仓库",
+   "license": "MIT",
+   "note": "Julia 工具。理论可辨识性需与噪声、采样约束下的估计精度分开报告",
+   "terms": "https://github.com/SciML/StructuralIdentifiability.jl/blob/master/LICENSE.md"
+  },
+  {
    "name": "ZZY Paper Review",
    "group": "papers",
    "kind": "技能与连接器",
@@ -4429,19 +4738,19 @@
    "mode": "D",
    "use": "实桥监测。按加固前、施工期与加固后切分，比较环境影响与模态变化",
    "url": "https://zenodo.org/records/3745914",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
    "name": "KW51 有限元模型",
    "group": "data",
    "kind": "数据与算例",
-   "mode": "D",
+   "mode": "DM",
    "use": "数值模型。和同桥实测记录配对，先核查求解器格式、测点及坐标",
    "url": "https://zenodo.org/records/17366772",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款",
-   "note": "先核实所需软件及版本。"
+   "note": "含蓝图、列车准静力与模态示例，原脚本依赖 MATLAB 与 Stabil。仿真和同桥观测须分栏"
   },
   {
    "name": "Hell Bridge 试验场",
@@ -4450,8 +4759,9 @@
    "mode": "D",
    "use": "受控试验。按施加损伤阶段留出，检查损伤识别对工况的敏感性",
    "url": "https://zenodo.org/records/14632942",
-   "check": "索引",
-   "license": "访问条款"
+   "check": "页面",
+   "license": "访问条款",
+   "note": "v4 附 100 Hz HDF5、布点图及结构图。足尺退役试验桥已经迁至新基础"
   },
   {
    "name": "钢纵梁桥静动载试验",
@@ -4460,8 +4770,9 @@
    "mode": "D",
    "use": "受控试验。用静载响应交叉检查环境振动识别出的变化",
    "url": "https://zenodo.org/records/15497673",
-   "check": "索引",
-   "license": "访问条款"
+   "check": "页面",
+   "license": "访问条款",
+   "note": "Route 345 请用 v2。作者已修正 v1 将多个场景应变错误取自同一场景的问题"
   },
   {
    "name": "Bergsøysund 浮桥",
@@ -4470,8 +4781,9 @@
    "mode": "D",
    "use": "实桥监测。按风浪条件分层分析环境与结构响应的关系",
    "url": "https://zenodo.org/records/8051201",
-   "check": "索引",
-   "license": "访问条款"
+   "check": "页面",
+   "license": "访问条款",
+   "note": "发布文件为 2 Hz 与 10 Hz，风浪和浮托边界与陆上桥梁不同"
   },
   {
    "name": "Gjemnessund 桥",
@@ -4480,17 +4792,18 @@
    "mode": "D",
    "use": "实桥监测。对齐长期风况与加速度，用不同时期检验稳定性",
    "url": "https://zenodo.org/records/5979695",
-   "check": "索引",
-   "license": "访问条款"
+   "check": "页面",
+   "license": "访问条款",
+   "note": "发布文件为 2 Hz 与 10 Hz，不能替代 200 Hz 原采样记录"
   },
   {
    "name": "瑞典钢桥监测",
    "group": "data",
    "kind": "数据与算例",
    "mode": "D",
-   "use": "实桥监测。先盘点通道和采样制度，再设计跨桥特征验证",
+   "use": "Vänersborg 铁路开启桥。按 64 次开桥事件比较已确认断裂前、中、后的信号",
    "url": "https://zenodo.org/records/8300495",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4500,7 +4813,7 @@
    "mode": "D",
    "use": "荷载试验与监测。先区分已知荷载和运营事件再作对照",
    "url": "https://zenodo.org/records/18860209",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4514,13 +4827,80 @@
    "license": "访问条款"
   },
   {
+   "name": "Z24 桥试验",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "瑞士斜交预应力混凝土箱梁桥。对照长期温变与拆除前的分阶段损伤试验",
+   "url": "https://bwk.kuleuven.be/bwm/z24",
+   "check": "页面",
+   "license": "非商业研究",
+   "special": true,
+   "terms": "https://bwk.kuleuven.be/bwm/z24",
+   "note": "KU Leuven 限非商业研究，需登记、致谢并引用相关论文，不得转交第三方"
+  },
+  {
+   "name": "openLAB 损伤加载",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "对比不同损伤阶段的激振与振动速度，按轨道车辆位置区分通过事件",
+   "url": "https://zenodo.org/records/18546379",
+   "check": "索引",
+   "license": "访问条款"
+  },
+  {
+   "name": "openLAB 混凝土硬化",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "跟踪施工期温度和加速度，研究早龄期混凝土动力特性演变",
+   "url": "https://zenodo.org/records/12735389",
+   "check": "索引",
+   "license": "访问条款",
+   "note": "公开上传部分为 49 天，不能按整个施工期连续数据使用"
+  },
+  {
+   "name": "FLOOD-SHAB 斜拉桥",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "对齐水文事件、索力和模态指标，识别环境扰动和缺测",
+   "url": "https://zenodo.org/records/20443860",
+   "check": "索引",
+   "license": "访问条款",
+   "note": "约半小时一条特征记录，不含原始加速度时程。水位是上游代理量"
+  },
+  {
+   "name": "钢桁架缩尺试验",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "根据缩尺试件的应变与位移比较不同构件缺失后的传力变化",
+   "url": "https://zenodo.org/records/15658671",
+   "check": "索引",
+   "license": "访问条款",
+   "note": "属于实验室数据，外推前核查相似准则、支承和加载条件"
+  },
+  {
+   "name": "桁架桥连续倒塌案例库",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "按桥型、初始损伤、破坏传播与后果检索历史案例，建立待验证的场景集合",
+   "url": "https://zenodo.org/records/8154618",
+   "check": "索引",
+   "license": "访问条款",
+   "note": "案例字段不提供可直接标定触发阈值的同步传感器波形"
+  },
+  {
    "name": "CODEBRIM",
    "group": "bench",
    "kind": "数据与算例",
    "mode": "D",
    "use": "混凝土桥梁多标签病害图像，训练前核对标注粒度与许可",
    "url": "https://zenodo.org/records/2620293",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4530,7 +4910,7 @@
    "mode": "D",
    "use": "源于 CODEBRIM 的裂缝分割标注，勿将两者当独立外测",
    "url": "https://zenodo.org/records/10071534",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4550,7 +4930,7 @@
    "mode": "D",
    "use": "桥梁裂缝图像。按原始来源分组，避免邻近裁片跨集合",
    "url": "https://zenodo.org/records/17905739",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4560,7 +4940,7 @@
    "mode": "D",
    "use": "比较融合图像对裂缝识别的增益，核查原图与衍生图对应关系",
    "url": "https://zenodo.org/records/6383044",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4570,7 +4950,7 @@
    "mode": "D",
    "use": "航测点云。检查遮挡与密度对构件提取的影响",
    "url": "https://zenodo.org/records/18531104",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4580,7 +4960,7 @@
    "mode": "D",
    "use": "合成数据。仅用于预训练或算法测试，单列真实点云上的结果",
    "url": "https://zenodo.org/records/18593422",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4590,7 +4970,7 @@
    "mode": "D",
    "use": "供水漏损仿真基准。比较泄漏定位偏差、误报与首次检出延迟",
    "url": "https://zenodo.org/records/4017659",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4600,7 +4980,7 @@
    "mode": "D",
    "use": "固定版本的评测代码与数据生成器，检查与所选数据的对应关系",
    "url": "https://zenodo.org/records/6962143",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4610,7 +4990,7 @@
    "mode": "D",
    "use": "模型文件。复核降雨、入渗边界和节点积水，勿作本地实测",
    "url": "https://zenodo.org/records/19606749",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4630,7 +5010,7 @@
    "mode": "D",
    "use": "按场地和震源参数选强震记录，下载需遵守账户及使用条款",
    "url": "https://ngawest2.berkeley.edu/",
-   "check": "索引",
+   "check": "页面",
    "license": "平台条款",
    "special": true
   },
@@ -4881,6 +5261,36 @@
    ],
    "method": "离线分块并保存页码与来源。Apple Silicon 可选 MLX LM，其他工作站按硬件选后端。接口与依赖隔离部署。",
    "check": "检查引用能否回到原页、旧版误用、未命中时的拒答、延迟和内存峰值。容器路线按操作系统选择。"
+  },
+  {
+   "title": "报警器选点与盲测",
+   "group": "placement",
+   "tools": [
+    "Hell Bridge 试验场",
+    "钢纵梁桥静动载试验",
+    "h5py",
+    "PySensors",
+    "ETH 模态布点工具",
+    "瑞典钢桥监测"
+   ],
+   "inputs": "先明确是检测局部异常、追踪整体模态还是验证事件触发。准备桥型、支承、通道图、同步误差、独立事件标签、测点预算及可安装区。",
+   "method": "先按桥、日期或独立加载场次留出盲测集，再在训练集内选点。相同预算比较人工、均匀和算法布点，逐点模拟失效。用独立标注划分有效负例和不确定时间段。",
+   "check": "分别报告重构误差、事件漏检数、每有效监测日的误报数、触发时差和失效后退化。没有独立事件时刻就不估提前量。受控损伤不能算作实际垮塌检出。"
+  },
+  {
+   "title": "多源采集与时间对齐",
+   "group": "placement",
+   "tools": [
+    "PyMeasure",
+    "pylsl",
+    "LabRecorder",
+    "pyxdf",
+    "npTDMS",
+    "SciPy"
+   ],
+   "inputs": "准备通道表、源时钟、触发接线图、量程、采样率、时区和公共脉冲记录。对 XDF 与 TDMS 分别使用对应读取器。",
+   "method": "保留原始时间戳，先查重复、缺口、乱序和饱和，再用共同事件估计各设备时间偏移及漂移。重采样前检查抗混叠滤波，另存处理参数和有效区间。",
+   "check": "用未参与校正的同步脉冲复核残差，按通道给出偏差分布、丢样数和时钟重启记录。时间不确定度大于待比较时差时，不推断响应先后。"
   }
  ],
  "focus": [
@@ -4908,7 +5318,7 @@
  "sections": [
   [
    "结构与监测",
-   "shm quality fatigue bridge fem mesh wind"
+   "shm placement quality fatigue bridge fem mesh wind"
   ],
   [
    "测量与装备",
@@ -4926,5 +5336,357 @@
    "实测与基准",
    "data bench"
   ]
+ ],
+ "studyFields": {
+  "structure": "桥型与边界",
+  "event": "工况与标签",
+  "sensors": "测点与通道",
+  "signal": "采样与文件",
+  "task": "可以研究",
+  "limit": "不能据此推断"
+ },
+ "studies": [
+  {
+   "id": "van",
+   "title": "Vänersborg",
+   "tag": "在役异常",
+   "name": "瑞典钢桥监测",
+   "structure": "瑞典铁路单叶开启桥，铆接钢桁架。开桥时构件及传感器随桥叶转动。",
+   "event": "64 次开桥事件，覆盖经核实的断裂出现前、期间及之后。",
+   "sensors": "A1–A5 共 5 个加速度计，SG1–SG16 记录杆件应变。另有倾角和气象。桥闭合时 A4 测水平方向，其余测竖向。",
+   "signal": "CSV，200 Hz 采样，论文列出 50 Hz 低通。以原文图 6、7 核轴向及截面位置。",
+   "task": "把整次开桥作为分组单元，控制开度和气象后检查异常能否跨事件复现。",
+   "limit": "64 次开桥不能视作 64 次独立断裂。未确认断裂时标前，不能估算预警提前量。",
+   "refs": [
+    [
+     "布点论文",
+     "https://doi.org/10.1016/j.dib.2023.109729"
+    ]
+   ]
+  },
+  {
+   "id": "hell",
+   "title": "Hell Bridge",
+   "tag": "受控损伤",
+   "name": "Hell Bridge 试验场",
+   "structure": "挪威退役铆接钢桁架铁路桥，长 35 m、宽 4.5 m。足尺结构迁至试验场新基础。",
+   "event": "对照基准和已知损伤状态，用模态激振器施加激励。",
+   "sensors": "数据含结构加速度、应变和激励端加速度。相关试验论文在桥面下与侧桁布置加速度计，具体通道以本版布点图为准。",
+   "signal": "v4 提供 data_100Hz.h5、Sensor layout.pdf、Drawings.pdf 及读取示例。100 Hz 是处理后采样率。",
+   "task": "按试次留出数据，在相同测点预算下比较不同布点方案，再逐个屏蔽通道检查鲁棒性。",
+   "limit": "基础已变更，受控激振与在役车流的条件不同。损伤阶段标签不能给出实桥垮塌触发时刻。",
+   "refs": [
+    [
+     "试验场",
+     "https://www.ntnu.edu/kt/hell-test-arena"
+    ],
+    [
+     "尺寸",
+     "https://link.springer.com/article/10.1007/s13349-025-01035-4"
+    ],
+    [
+     "测点图",
+     "https://link.springer.com/article/10.1007/s13349-021-00530-8"
+    ]
+   ]
+  },
+  {
+   "id": "rt345",
+   "title": "Route 345",
+   "tag": "受控损伤",
+   "name": "钢纵梁桥静动载试验",
+   "structure": "美国纽约州 Waddington，跨 Big Sucker Brook 的钢纵梁桥。跨度和支座约束待核。",
+   "event": "拆除更换前进行机械损伤试验。比较损伤前后的车辆通过和卡车三处停载。",
+   "sensors": "车过桥记录双轴加速度，静载记录应变。两类试验要分别核对工况编号。",
+   "signal": "使用 v2 的 Rt345Bridge.h5。v1 汇编脚本误把多个场景的应变取自同一场景。",
+   "task": "固定停载位置比较应变变化，再检查独立车次的振动特征是否支持相同判断。",
+   "limit": "静载应变和过车加速度来自不同试验，不宜直接拼成同步多通道样本。",
+   "refs": []
+  },
+  {
+   "id": "z24",
+   "title": "Z24",
+   "tag": "受控损伤",
+   "name": "Z24 桥试验",
+   "structure": "瑞士斜交后张预应力混凝土双室箱梁桥，跨径 14 + 30 + 14 m。中墩与主梁固结，桥台柱与梁间设混凝土铰。",
+   "event": "先长期监测，再于拆除前开展分阶段试验，包括降墩、混凝土剥落和预应力筋损伤。",
+   "sensors": "短期试验在桥面和两座桥墩布网，共 291 个自由度，分 9 次布置，保留 5 个参考通道。",
+   "signal": "短期受迫振动试验为 100 Hz，抗混叠滤波截止 30 Hz。需登记，限非商业研究，按要求致谢和引用，不得转交数据。",
+   "task": "分开建模季节性变化与受控损伤，用共同参考通道对齐不同批次振型。",
+   "limit": "291 个自由度不能当作同步安装的 291 台传感器。人工降墩记录也不能替代实际场地土参数。",
+   "refs": []
+  },
+  {
+   "id": "kw51",
+   "title": "KW51",
+   "tag": "运营与加固",
+   "name": "KW51 铁路桥监测",
+   "structure": "比利时鲁汶钢系杆拱铁路桥，长 115 m、宽 12.4 m，双线有砟曲线轨道。",
+   "event": "15 个月，覆盖斜杆连接加固前、施工期和加固后。分别提供列车经过和环境振动片段。",
+   "sensors": "桥面与拱肋各 6 个单轴加速度计，另测桥面、斜杆和钢轨应变，鲁汶侧布置纵向位移传感器，并有温湿度。",
+   "signal": "按日提供列车及环境振动窗口和模态跟踪结果。另有同桥蓝图、MATLAB / Stabil 模态及准静力算例。",
+   "task": "将实测点匹配至模型节点和自由度，按加固阶段与温度分组，用留出车次检查虚拟传感。",
+   "limit": "加固前后可比较状态变化。数据窗口不覆盖所有车次，模型输出不能当作实测缺失段。",
+   "refs": [
+    [
+     "测点布置",
+     "https://bwk.kuleuven.be/bwm/kw51"
+    ],
+    [
+     "同桥有限元模型",
+     "https://zenodo.org/records/17366772"
+    ]
+   ]
+  },
+  {
+   "id": "openload",
+   "title": "openLAB · 加载",
+   "tag": "受控损伤",
+   "name": "openLAB 损伤加载",
+   "structure": "德国包岑专为研究建造的预应力混凝土模型桥，结构尺寸及支承形式待查试验图纸。",
+   "event": "2025 年 5 月 5–7 日破坏性加载试验，多个损伤状态下施加扫频与噪声激励。",
+   "sensors": "记录激振器产生的加速度和第 1、2 跨检波器振动速度，还提供轨道车辆通过时的位置。",
+   "signal": "v1 附测点布置 PDF，先核通道编号、量纲和各文件采样率。",
+   "task": "固定激励类型比较各损伤阶段传递特性，用轨道车辆位置区分过车影响。",
+   "limit": "速度和加速度不能直接比较幅值。研究模型桥的加载阶段不能换算为在役桥事故发生概率。",
+   "refs": []
+  },
+  {
+   "id": "box",
+   "title": "混凝土箱梁",
+   "tag": "荷载试验",
+   "name": "混凝土箱梁桥荷载试验",
+   "structure": "安装监测系统的混凝土箱梁桥。发布摘要未列出桥名、跨径、支座和材料强度。",
+   "event": "车辆通过和静力加载，先按试验记录区分动态与静态工况。",
+   "sensors": "加速度、倾角、温度和应变时程。具体截面、测轴与安装方式待核。",
+   "signal": "v1 为 load_test_boxgirder_bridge.zip。读取元数据后再确定采样、同步和单位。",
+   "task": "固定荷载类别考察温度影响，对比倾角与应变的重复性。",
+   "limit": "发布说明未给出已确认损伤序列，不能把不同载荷直接标成不同损伤等级。",
+   "refs": []
+  },
+  {
+   "id": "berg",
+   "title": "Bergsøysund",
+   "tag": "环境响应",
+   "name": "Bergsøysund 浮桥",
+   "structure": "挪威钢桁架浮桥，全长 931 m，7 座混凝土浮箱支承，端部支承且无中间系泊。",
+   "event": "2014–2018 年风浪、位移和加速度监测。按海况划分数据。",
+   "sensors": "项目列出 14 个三轴加速度计、5 个风速仪、6 个波浪雷达、1 个 GNSS 位移传感器。各期有效通道需核文件。",
+   "signal": "v5 发布两档 HDF5 数据，经 200 Hz 原始采样降到 2 Hz 和 10 Hz。",
+   "task": "配对风速、波浪和桥梁低频响应，测试海况改变引起的误报。",
+   "limit": "降采样数据不能恢复原始高频冲击。浮箱支承下的响应不能直接外推至陆上固定墩桥。",
+   "refs": [
+    [
+     "布点与浮箱",
+     "https://www.ntnu.edu/kt/research/dynamics/monitoring/bergsoysund"
+    ]
+   ]
+  },
+  {
+   "id": "gjem",
+   "title": "Gjemnessund",
+   "tag": "环境响应",
+   "name": "Gjemnessund 桥",
+   "structure": "挪威悬索桥，全长 1,257 m，主跨 623 m，钢箱梁与混凝土桥塔。",
+   "event": "公开部分为 2013–2018 年风速与加速度记录。",
+   "sensors": "项目列出 2 个三轴加速度计和 1 个风速仪，位置见校方图 2。",
+   "signal": "v1 为 HDF5 文件，发布 2 Hz 和 10 Hz 两档降采样数据，原采样率为 200 Hz。",
+   "task": "按风向和风速分层建立低频振动基线，跨年份检验误报。",
+   "limit": "两个加速度测点难以支持任意局部损伤定位。公开文件无法还原高频瞬态。",
+   "refs": [
+    [
+     "仪器与位置",
+     "https://www.ntnu.edu/kt/research/dynamics/monitoring/gjemnessund"
+    ]
+   ]
+  },
+  {
+   "id": "flood",
+   "title": "FLOOD-SHAB",
+   "tag": "环境响应",
+   "name": "FLOOD-SHAB 斜拉桥",
+   "structure": "斜拉桥案例，具体几何和基础待核。水位取自约 3 km 上游的 Saline River 水文站。",
+   "event": "2026 年 4 月水文事件，含上游水位站数据中断。缺测段不能按低水位处理。",
+   "sensors": "记录模态、加速度均方根与最大值、位移计和拉索荷载传感器均值，以及气象与代理水位。",
+   "signal": "每行对应约 30 分钟记录的汇总特征，未提供原始加速度波形。",
+   "task": "对齐水文与气象变量，做缺失敏感性分析，检查环境变化下的特征漂移。",
+   "limit": "代理水位不能作为桥址实测水深或冲刷深度，汇总值不能验证毫秒级触发。",
+   "refs": []
+  },
+  {
+   "id": "early",
+   "title": "openLAB · 早龄期",
+   "tag": "施工监测",
+   "name": "openLAB 混凝土硬化",
+   "structure": "德国包岑 openLAB 研究桥施工期。结构状态随混凝土硬化演变。",
+   "event": "公开片段从 2024 年 1 月 22 日至 3 月 11 日，覆盖 49 天。",
+   "sensors": "记录加速度和温度，布设及采集系统见随附资料。",
+   "signal": "v3 仅上传部分观测，按文件逐日核实可用时间窗。",
+   "task": "把龄期、温度和动力特性联合分析，避免把正常硬化误判为结构异常。",
+   "limit": "施工状态与成桥加载试验的边界不同。不同阶段的通道不能仅凭同名拼接。",
+   "refs": []
+  },
+  {
+   "id": "truss",
+   "title": "缩尺钢桁架",
+   "tag": "缩尺试验",
+   "name": "钢桁架缩尺试验",
+   "structure": "缩尺钢桁架桥试件。相似比、支承和材料实测参数须回到试验说明查证。",
+   "event": "系列试验涉及不同构件移除后的响应。",
+   "sensors": "位移传感器和应变计，构件对应关系按原始工作表核对。",
+   "signal": "v1 提供 XLSX 试验记录。先核每列单位、试次、测点和基准状态。",
+   "task": "按试次对比局部应变和整体位移变化，为传力路径假设提供对照。",
+   "limit": "缺少相似关系和边界对应时，无法把试件响应幅值或时标直接移用于实桥。",
+   "refs": []
+  },
+  {
+   "id": "history",
+   "title": "历史连续倒塌",
+   "tag": "案例汇编",
+   "name": "桁架桥连续倒塌案例库",
+   "structure": "多座桁架桥的历史案例，含几何和结构背景。每座桥的尺寸、材料和支承需逐案核实。",
+   "event": "汇编初始损伤、传播过程、倒塌和后果信息。",
+   "sensors": "案例描述，未见可直接使用的同钟多测点时程。",
+   "signal": "1.0 版案例数据库，追溯原始事故材料时记录来源层级和冲突。",
+   "task": "按桥型和破坏路径建立情景清单，明确每个机理需要的独立观测。",
+   "limit": "案例条目不能冒充传感器波形、独立负例或总体暴露量，不能据此估算漏报率或事故率。",
+   "refs": []
+  }
+ ],
+ "fieldRows": [
+  [
+   "对象",
+   "记录编号",
+   "桥梁匿名编号、项目版本、日期、记录人和复核人"
+  ],
+  [
+   "对象",
+   "证据类型",
+   "在役实测、受控试验、缩尺试验、数值模拟、合成样本或文献摘录"
+  ],
+  [
+   "对象",
+   "数据来源",
+   "原始文件、版本或 DOI、校验值及使用权限"
+  ],
+  [
+   "结构",
+   "结构几何",
+   "桥型、总长与跨径组合、宽度、斜交角、截面与关键尺寸，m 或 °"
+  ],
+  [
+   "结构",
+   "材料与现状",
+   "材料等级、弹性模量、密度、损伤与加固史，标明试验值或设计值"
+  ],
+  [
+   "结构",
+   "支座与接触",
+   "支座类型及约束方向、限位、间隙、摩擦或碰撞假设及参数出处"
+  ],
+  [
+   "结构",
+   "基础与场地",
+   "墩台、基础类型、土层、地下水与场地动力参数，注明勘察来源"
+  ],
+  [
+   "结构",
+   "荷载与环境",
+   "车速、轴载、风温、降雨、水位或地震输入，记录测站距离及同步方式"
+  ],
+  [
+   "事件",
+   "试次与序列",
+   "工况编号、阶段、参考状态、演变及恢复时间，区分事实与推测"
+  ],
+  [
+   "事件",
+   "独立真值",
+   "巡检、试验日志、影像或其他独立证据，记录原始文件和时间定位"
+  ],
+  [
+   "事件",
+   "时间基准",
+   "时区、起止时间、时标误差与不确定区间，缺少可靠时标时不估提前量"
+  ],
+  [
+   "事件",
+   "负例与干扰",
+   "正常车流、施工、温变、停机、重启及无效区间，注明负例核实方式"
+  ],
+  [
+   "通道",
+   "测点定位",
+   "构件编号、截面、局部坐标原点、XYZ 坐标与图纸版本，m"
+  ],
+  [
+   "通道",
+   "类型与方向",
+   "测量量、轴向和正负方向、安装方式、传感器与采集卡通道、增益及单位"
+  ],
+  [
+   "通道",
+   "计量性能",
+   "量程、灵敏度、带宽、底噪、校准日期与校准记录"
+  ],
+  [
+   "通道",
+   "采样与滤波",
+   "原始及导出采样率 Hz、滤波类型与截止频率 Hz、抽取倍率和数据窗口"
+  ],
+  [
+   "通道",
+   "时钟与同步",
+   "采集时钟、硬件触发或网络校时、公共脉冲与对齐后残差 ms"
+  ],
+  [
+   "通道",
+   "质量标记",
+   "丢样、饱和、跳变、漂移、补值与原始文件索引，保留未经改写的副本"
+  ],
+  [
+   "装置",
+   "供电与触发",
+   "供电状态、采能负载、储能初值、触发逻辑版本及本地触发日志"
+  ],
+  [
+   "装置",
+   "通信与响应",
+   "本地触发、网关接收、平台显示时间及各自误差，单独报告链路失效"
+  ],
+  [
+   "验证",
+   "候选方案",
+   "允许布设的构件、通道数、费用和供电预算、参考方案及选点依据"
+  ],
+  [
+   "验证",
+   "试验划分",
+   "训练桥或试次、调参集、独立留出事件和未见工况，防止重叠窗口泄漏"
+  ],
+  [
+   "验证",
+   "事件匹配",
+   "预先约定事件窗口、重复触发合并、漏报与误报口径和不计入区间"
+  ],
+  [
+   "验证",
+   "结果与限制",
+   "事件数、漏报数、有效监测时长、误报数、时差分布、失效通道及适用范围"
+  ]
+ ],
+ "fieldHead": [
+  "分组",
+  "核查项",
+  "填写要点",
+  "实际记录",
+  "证据位置或文件",
+  "状态或不确定性"
+ ],
+ "studyNotes": [
+  "先看记录粒度。波形、降采样文件、半小时特征和事故条目回答的问题不同。",
+  "只整理发布方说明与论文。未查到的材料参数、土层、支座刚度、间隙和接触条件一律留待核实，不能默认取零。",
+  "按桥梁、独立事件或试次留出测试数据。若缺少独立真值或同步时标，报告缺口，暂不估算触发提前量。",
+  "本专题用于筛选研究证据，不能单独决定实桥安装位置、报警阈值或安全结论。"
  ]
 }

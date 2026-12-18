@@ -16,6 +16,58 @@
 @media(max-width:680px){.wrap{width:calc(100% - 30px)}.wide{display:none}.sm{display:block}.top .wrap{min-height:56px}.brand{font-size:16px;gap:7px}.brand svg{width:30px;height:30px}.actions a{font-size:13px}.actions button{min-height:33px;font-size:12px;padding:5px 8px}.intro{margin:14px auto 6px}.summary{padding:10px 14px}.metrics{gap:13px;justify-content:space-between;width:100%}.metrics b{font-size:22px}.metrics span{font-size:12px}.summary .line{display:none}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:14px;padding:12px 0}.tabs .count{font-size:11px;padding:2px 4px}.controls{gap:7px}.controls select{padding:9px 4px 9px 7px;font-size:13px}.controls .onlymobile{flex:1.3}.chips{margin:12px 0;gap:6px}.chips button{padding:5px 9px;font-size:12px;min-height:30px}.ways,.grid{grid-template-columns:1fr;gap:12px}.way,.tile,.policy{padding:16px}.way h3{font-size:18px}.tile{gap:8px}.tile h3{font-size:19px}.tags{padding:3px 0}.titlebar{margin-top:15px;gap:7px}.titlebar h2{font-size:19px}.titlebar small{font-size:12px}.titlebar button{font-size:12px}.list .tile{display:flex;align-items:stretch;gap:4px}.list .tile .tags{display:none}.list .tile details{padding-top:5px}.save{height:36px;min-height:36px;width:36px}.list .tile .source{font-size:11px}.foot{font-size:12px}#toast{width:max-content;font-size:13px}button{padding:8px 10px}}
 @media(max-width:370px){.tabs button{font-size:12px}.metrics b{display:block}.top .wrap{gap:5px}.brand{font-size:14px}.intro{margin-top:10px}.actions{gap:6px}}
 @media print{body{font-size:11pt;color:black;--bg:#fff;--ink:#111;--teal:#064b67;--panel:#fff;--muted:#323232}.actions,.tabs,.controls,.rail,.chips,button,.foot,.summary,dialog,#toast,.tile details{display:none!important}.main,.intro,.grid,.ways{display:block}.tile,.way{break-inside:avoid;padding:8px;margin:6px 0}.tile h3,.way h3{font-size:12pt}.tile h3 a:after,.way a:after{content:'  ' attr(href);font:9pt var(--mono);word-break:break-all}.banner{width:72%}}
+
+/* Evidence comparison */
+body.reading .intro{display:none}
+body.reading .tabs{margin-top:14px}
+body.reading .main{display:block;margin-top:18px}
+body.reading .rail{display:none}
+body.reading .titlebar{margin-top:0}
+.pairs{border:1px solid var(--rule);background:var(--panel);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.pair{display:grid;grid-template-columns:125px repeat(2,minmax(0,1fr));line-height:1.75}
+.pair+.pair{border-top:1px solid var(--rule)}
+.pair>*{padding:13px 19px;min-width:0;overflow-wrap:anywhere}
+.pair>*+*{border-left:1px solid var(--rule)}
+.pair>dt{font-size:14px;font-weight:650;color:var(--muted);background:var(--sub)}
+.pair>dd{margin:0}
+.pair.task>dd{background:var(--tint);color:var(--teal)}
+.pair.limit>dd{background:var(--sand);color:var(--orange)}
+.pairs dl{margin:0}
+.pair.head{background:#0d3349;color:#fff;align-items:stretch}
+.pair.head>*{padding-top:17px;padding-bottom:17px;border-color:#ffffff25}
+.pair.head .key{display:flex;align-items:center;font:bold 12px/1.55 var(--mono);letter-spacing:1.8px;color:#9cddcf}
+.pair.head label{display:flex;align-items:center;gap:10px;min-width:0}
+.pair.head label>strong{font:600 13px var(--mono);color:#ffd09a}
+.pair.head select{min-width:0;width:100%;font-size:17px;font-weight:650;line-height:1.4;color:#fff;background:#20475e;border:1px solid #a6c4d344;color-scheme:dark}
+.pair.head select:hover{border-color:#9cddcf}
+.pair.sources a{display:inline-block;font-size:14px;margin:0 12px 3px 0}
+.pair.sources a:first-child{font-weight:700}
+.pair.sources .chip{display:table;margin-bottom:5px}
+.brow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;align-items:center}
+.brow button,.atlasStudy{font-size:13px;min-height:35px;padding:6px 11px}
+.brow .tail{margin-left:auto}
+.brow .keyaction{background:var(--teal);border-color:var(--teal);color:var(--panel)}
+.brow .keyaction:hover{filter:brightness(1.12)}
+.atlasStudy{color:var(--teal);background:var(--tint);border:0;justify-self:start;align-self:start}
+.bsmall{font-size:13px;color:var(--muted);margin:12px 0 22px;max-width:84em}
+.bank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bcard{display:flex;flex-direction:column;gap:9px;background:var(--panel);border:1px solid var(--rule);border-radius:13px;padding:17px}
+.bcard h3{font-size:17px;display:flex;align-items:center;gap:8px;justify-content:space-between}
+.bcard p{font-size:14px;color:var(--muted);margin-bottom:auto}
+.bcard .brow{margin:3px 0 0}
+.bcard .brow button{font-size:12px;min-height:32px}
+.bcard .brow button[aria-pressed=true]{background:var(--tint);color:var(--teal);border-color:transparent}
+.bcard .brow small{margin-left:auto}
+.blib{margin-bottom:13px;gap:10px}
+.blib input,.blib select{min-width:0;max-width:100%;font-size:14px}
+.blib .row{flex-wrap:wrap}
+.sheet{padding:14px 0;border-bottom:1px solid var(--rule);margin-top:16px}
+.sheet summary{color:var(--teal);font-weight:600}
+.sheet p{font-size:14px;line-height:1.8;margin:7px 0}
+.sheet strong{margin-right:10px}
+@media(max-width:1050px){.bank{grid-template-columns:repeat(2,minmax(0,1fr))}.pair{grid-template-columns:109px repeat(2,minmax(0,1fr))}.pair>*{padding:11px 14px}}
+@media(max-width:700px){.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px;overflow:visible}.tabs button{padding:10px 0}.bank{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:repeat(2,minmax(0,1fr));font-size:13px}.pair.head .key{display:none}.pair>dt{grid-column:1/-1;padding:5px 10px;font-size:12px}.pair>dd:first-of-type{border:none}.pair>*{padding:10px}.pair.head>*{padding:10px 7px}.pair.head label{gap:5px}.pair.head select{font-size:14px;padding:5px 3px;min-height:36px}.pair.sources a{font-size:13px}.brow{gap:6px}.brow button{font-size:12px;padding:6px 9px}.brow .tail{margin-left:0}.blib .row{width:100%;gap:6px}.blib input{flex:1;width:54%}.blib select{width:40%}.blib h2{font-size:18px}.bcard h3{font-size:16px}.pairs{border-radius:11px}.sheet summary{font-size:14px}.bsmall{font-size:12px}body.reading .tabs{margin-top:6px}}
+@media print{.bank,.blib,.brow,.sheet,.bsmall{display:none}.pair{break-inside:avoid}.pair.head select{color:#000;background:white;border:none}.pair.head .key{color:black}.pair.sources a{font-size:9pt}.pair.sources a:after{content:' ' attr(href);word-break:break-all}}
 </style>
 </head>
 <body>
@@ -31,7 +83,7 @@
 <noscript>@@PLAIN@@</noscript>
 <div id="app" hidden>
 <nav class="tabs" aria-label="目录视图" id="tabs">
-<button data-view="all">全部资源</button><button data-view="focus">优先试用 <span class="count">@@F@@</span></button><button data-view="ways">实战路线</button><button data-view="datasets">数据基准</button><button data-view="notes">收录说明</button></nav>
+<button data-view="all">全部资源</button><button data-view="focus">优先试用 <span class="count">@@F@@</span></button><button data-view="ways">实战路线</button><button data-view="bridges">桥梁档案 <span class="count">@@B@@</span></button><button data-view="datasets">数据基准</button><button data-view="notes">收录说明</button></nav>
 <div class="main">
 <aside class="rail" id="sidebar" aria-label="研究方向"></aside>
 <section class="content">
@@ -62,7 +114,7 @@ const idx=n=>String(n).padStart(2,'0'),modeText=t=>[...t.mode].map(m=>modes[m]).
 const opts=(a,t)=>'<option value="">'+t+'</option>'+a.map(([v,n])=>'<option value="'+esc(v)+'">'+esc(n)+'</option>').join('')
 const lit=(x,on=false)=>on?'<span class="chip mint">'+esc(x)+'</span>':'<span class="chip">'+esc(x)+'</span>'
 const warn=x=>'<span class="chip hot">'+esc(x)+'</span>'
-const tags={all:'全部资源',focus:'优先试用',saved:'我的收藏',ways:'实战路线',notes:'收录说明',datasets:'数据与算例'}
+const tags={bridges:'桥梁监测与试验档案',all:'全部资源',focus:'优先试用',saved:'我的收藏',ways:'实战路线',notes:'收录说明',datasets:'数据与算例'}
 const chips={pip:'有安装命令',compare:'商业软件替代',terms:'有条款原文',special:'许可提醒',archive:'已归档'}
 const statusName={'仓库':'公开仓库已核对','页面':'网页入口已核对','索引':'已查到原始记录，未实开'}
 let state={view:'all',group:'',query:'',mode:'',kind:'',flag:''},compact=!!restore('compact',false),current=[],toastTimer
@@ -75,6 +127,62 @@ async function copy(s){try{await navigator.clipboard.writeText(s);toast('已复�
 function updateSaved(){ $('nSaved').textContent=saved.size;$('saveTab').classList.toggle('on',state.view==='saved') }
 const folded=s=>String(s).normalize('NFKC').toLowerCase().replace(/[\s._-]/g,'')
 const searchIndex=new Map(items.map(t=>[t.name,folded([t.name,t.alias,t.use,t.note,t.kind,t.pip,modeText(t),t.compare,t.license,byGroup.get(t.group).name,t.url].join(' '))]))
+
+const studies=data.studies, studyMap=new Map(studies.map(b=>[b.id,b])), studyByName=new Map(studies.map(b=>[b.name,b]))
+studyByName.set('KW51 有限元模型',studyMap.get('kw51'))
+for(let [name,b] of studyByName)searchIndex.set(name,searchIndex.get(name)+folded(Object.values(b).join(' ')))
+const fields=Object.entries(data.studyFields)
+let pairIDs=['van','hell'],studyQuery='',studyTag=''
+function chooseIDs(a,b){
+ let left=studyMap.has(a)?a:studies[0].id
+ let right=studyMap.has(b)&&b!==left?b:studies.find(s=>s.id!==left).id
+ pairIDs=[left,right]
+}
+function changePair(i,id){
+ if(!studyMap.has(id))return
+ if(id===pairIDs[1-i])pairIDs.reverse()
+ else pairIDs[i]=id
+ setURL();paintPairs();paintBank()
+}
+const sources=b=>lit(b.tag,true)+link(byName.get(b.name).url,'主记录')+b.refs.map(([label,u])=>link(u,label)).join('')
+function selector(i){
+ return '<label><strong>'+(i?'B':'A')+'</strong><select id="side'+i+'" aria-label="选择档案 '+(i?'B':'A')+'">'+studies.map(b=>'<option value="'+b.id+'"'+(b.id===pairIDs[i]?' selected':'')+'>'+esc(b.title)+'</option>').join('')+'</select></label>'
+}
+function paintPairs(){
+ const pair=pairIDs.map(id=>studyMap.get(id))
+ const line=(k,title,render)=>'<div class="pair '+k+'"><dt>'+esc(title)+'</dt>'+pair.map(b=>'<dd>'+render(b)+'</dd>').join('')+'</div>'
+ $('pairs').innerHTML='<div class="pair head"><div class="key">BRIDGE<br>ATLAS</div>'+selector(0)+selector(1)+'</div><dl>'+line('sources','证据与来源',sources)+fields.map(([k,v])=>line(k,v,b=>esc(b[k]))).join('')+'</dl>'
+ for(let i of [0,1])$('side'+i).onchange=e=>{changePair(i,e.target.value);$('side'+i).focus()}
+}
+function filterStudies(){
+ return studies.filter(b=>(!studyTag||b.tag===studyTag)&&studyQuery.trim().split(/\s+/).every(q=>searchIndex.get(b.name).includes(folded(q))))
+}
+function paintBank(){
+ const list=filterStudies()
+ $('libraryCount').textContent='全部档案 · '+list.length+' / '+studies.length
+ $('bank').innerHTML=list.map(b=>'<article class="bcard"><h3>'+link(byName.get(b.name).url,b.title)+star(b.name)+'</h3><p>'+esc(b.task)+'</p><div class="brow">'+[0,1].map(i=>'<button data-side="'+i+'" data-study="'+b.id+'" aria-pressed="'+(pairIDs[i]===b.id)+'" aria-label="'+esc(b.title)+' 放到 '+(i?'B':'A')+'">'+(pairIDs[i]===b.id?'已选 ':'放到 ')+(i?'B':'A')+'</button>').join('')+'<small>'+esc(b.tag)+'</small></div></article>').join('')||'<p class="note">无匹配档案。试试“加速度”“应变”或清除筛选。</p>'
+}
+function showStudies(out){
+ $('info').textContent=studies.length+' 份档案 · 选择两份并排比较，点击主记录查看原始来源。'
+ out.innerHTML='<div class="brow"><button class="keyaction" data-sheet>布点核查表 ↓</button><button data-paircsv>导出本组 CSV</button><button data-pairshare>复制对比链接</button><button class="tail" data-caseall>全部档案 ↓</button><button data-group="placement">布点与采集工具 →</button></div>'+
+ '<div class="pairs" id="pairs" aria-live="polite"></div>'+
+ '<div class="bsmall">'+esc(data.studyNotes[1])+' '+esc(data.studyNotes[3])+'</div>'+
+ '<div class="line blib"><h2 id="libraryCount" aria-live="polite"></h2><div class="row"><input id="studyQuery" type="search" placeholder="搜桥型、测点或工况" aria-label="搜索档案"><select id="studyTag" aria-label="按证据类型筛选">'+opts([...new Set(studies.map(b=>b.tag))].map(t=>[t,t]),'全部证据类型')+'</select></div></div><div class="bank" id="bank"></div>'+
+ '<details class="sheet"><summary>布点核查表 · '+data.fieldRows.length+' 个填写项</summary><p>在本地填写。逐通道记录来源、存疑项和适用范围，保留原始文件。'+esc(data.studyNotes[2])+'</p>'+data.fieldRows.map(([g,t,detail])=>'<p><strong>'+esc(g)+' / '+esc(t)+'</strong>'+esc(detail)+'</p>').join('')+'<button data-sheet>下载空表 CSV</button></details>'
+ $('studyQuery').value=studyQuery;$('studyTag').value=studyTag
+ $('studyQuery').oninput=e=>{studyQuery=e.target.value;paintBank()}
+ $('studyTag').onchange=e=>{studyTag=e.target.value;paintBank()}
+ paintPairs();paintBank()
+}
+function evidenceTable(list){
+ return [['档案','证据类型',...fields.map(f=>f[1]),'主记录','补充来源','核对日期'],...list.map(b=>[b.title,b.tag,...fields.map(f=>b[f[0]]),byName.get(b.name).url,b.refs.map(x=>x[1]).join(' | '),data.asof])]
+}
+function fieldTable(){return [data.fieldHead,...data.fieldRows.map(r=>[...r,'','',''])]}
+function pairLink(){return 'https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left='+pairIDs[0]+'&right='+pairIDs[1]}
+function launchStudies(id){
+ reset('bridges');chooseIDs(id,pairIDs[0]===id?pairIDs[1]:pairIDs[0]);studyQuery=studyTag='';jump()
+}
+
 function matches(t,s){
  if(s.group&&t.group!==s.group||s.mode&&!t.mode.includes(s.mode)||s.kind&&t.kind!==s.kind)return false
  if(s.view==='saved'&&!saved.has(t.name)||s.view==='datasets'&&t.kind!=='数据与算例'||s.view==='focus'&&!focus.includes(t.name))return false
@@ -87,7 +195,7 @@ function tile(t){
  const g=byGroup.get(t.group),cmd=t.pip?'python -m pip install '+t.pip:''
  return '<article class="tile"><div class="line"><div class="source"><i>'+idx(g.i+1)+'</i>'+esc(g.name)+'</div>'+star(t.name)+'</div><h3>'+link(t.url,t.name)+'</h3><p>'+esc(t.use)+'</p><div class="row tags">'+
  [...t.mode].map(m=>lit(modes[m],m==='P')).join('')+(t.compare?lit('对照 '+t.compare):'')+(t.archived?warn('已归档'):'')+(t.special?warn('核对许可'):'')+(t.check==='索引'?warn('索引核对'):'')+(t.kind==='在线资源'?lit('在线'):'')+
- '</div><details><summary>'+(cmd?'安装命令与来源':'来源与使用说明')+'</summary><p>'+esc(t.kind)+' · '+statusName[t.check]+'</p><p class="row">'+link(t.url,'打开上游')+(t.guide?link(t.guide,'官方说明'):'')+(t.terms?link(t.terms,t.license==='见原文'?'条款原文':t.license):esc(t.license))+'</p>'+
+ '</div>'+(studyByName.has(t.name)?'<button class="atlasStudy" data-openstudy="'+studyByName.get(t.name).id+'">查看档案与对比 →</button>':'')+'<details><summary>'+(cmd?'安装命令与来源':'来源与使用说明')+'</summary><p>'+esc(t.kind)+' · '+statusName[t.check]+'</p><p class="row">'+link(t.url,'打开上游')+(t.guide?link(t.guide,'官方说明'):'')+(t.terms?link(t.terms,t.license==='见原文'?'条款原文':t.license):esc(t.license))+'</p>'+
  (t.note?'<p class="hint">'+esc(t.note)+'</p>':'')+
  (cmd?'<code>'+esc(cmd)+'</code><div class="row"><button class="mini" data-cmd="'+esc(cmd)+'">复制命令</button>'+link(t.package||t.url,'PyPI')+'</div><p>请在独立环境核对依赖和系统支持。该命令只安装所列包。</p>':'')+
  (t.compare?'<p>仅对照所列功能，先用已知算例检查结果和交换格式。</p>':'')+'</details></article>'
@@ -105,19 +213,22 @@ function nav(){
 function setURL(){
  const a=new URLSearchParams()
  for(let [k,v] of Object.entries(state))if(v&&k!=='query')a.set(k,v)
+ if(state.view==='bridges'){a.set('left',pairIDs[0]);a.set('right',pairIDs[1])}
  try{history.replaceState(null,'','#'+a)}catch{}
 }
 function reset(view='all',group=''){state={view,group,mode:'',kind:'',flag:'',query:''}}
 function init(){
  const a=new URLSearchParams(location.hash.slice(1)),v=a.get('view')
  reset(Object.hasOwn(tags,v)?v:'all',byGroup.has(a.get('group'))?a.get('group'):'')
+ if(state.view==='bridges'){reset('bridges');chooseIDs(a.get('left'),a.get('right'));studyQuery=studyTag=''}
  if(Object.hasOwn(chips,a.get('flag')))state.flag=a.get('flag')
  if(Object.hasOwn(modes,a.get('mode')))state.mode=a.get('mode')
  if(items.some(t=>t.kind===a.get('kind')))state.kind=a.get('kind')
  render()
 }
 function render(){
- const {view,group,mode,kind,flag,query}=state,full=['ways','notes'].includes(view)
+ const {view,group,mode,kind,flag,query}=state,full=['ways','notes','bridges'].includes(view)
+ document.body.classList.toggle('reading',view==='bridges')
  updateSaved()
  for(let b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-selected',b.dataset.view===view)
  for(let b of document.querySelectorAll('[data-group]'))b.classList.toggle('active',!full&&b.dataset.group===group)
@@ -127,6 +238,7 @@ function render(){
  $('filters').hidden=full;$('density').hidden=full;$('audit').hidden=full;$('csv').hidden=full
  $('pageTitle').textContent=group?byGroup.get(group).name:tags[view]
  const out=$('results');out.className=''
+ if(view==='bridges'){showStudies(out);return}
  if(view==='ways'){$('info').textContent='可逐一打开上游、收藏整组工具或复制给 Codex / Claude Code。';out.className='ways';out.innerHTML=routes.map(way).join('');return}
  if(view==='notes'){$('info').textContent=data.asof+' · 按独立入口计数';out.innerHTML=$('policy').innerHTML;return}
  current=items.filter(t=>matches(t,state))
@@ -144,13 +256,23 @@ function trial(a,r){
 }
 function csvText(a){
  let rows=[['名称','研究方向','类型','接口','用途','直接链接','对照软件','核查状态','许可线索','条款','归档','安装包','说明','日期'],...a.map(t=>[t.name,byGroup.get(t.group).name,t.kind,modeText(t),t.use,t.url,t.compare,statusName[t.check],t.license,t.terms,t.archived?'是':'',t.pip,t.note,data.asof])]
+ return encodeRows(rows)
+}
+function encodeRows(rows){
  return '\uFEFF'+rows.map(r=>r.map(x=>'"'+String(x??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')
 }
-function saveCSV(){let a=document.createElement('a'),url=URL.createObjectURL(new Blob([csvText(current)],{type:'text/csv;charset=utf-8'}));a.href=url;a.download='bridge-atlas-'+current.length+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
+function saveCSV(){saveBlob(csvText(current),'bridge-atlas-'+current.length+'.csv')}
+function saveBlob(csv,name){let a=document.createElement('a'),url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
 document.addEventListener('click',e=>{
  let b=e.target.closest('button,a[data-view]');if(!b)return
  let d=b.dataset
- if(d.view){e.preventDefault();reset(d.view);jump()}
+ if(d.openstudy)launchStudies(d.openstudy)
+ else if(d.study){changePair(+d.side,d.study);$('pairs').scrollIntoView({block:'start'})}
+ else if(d.pairshare!==undefined)copy(pairLink())
+ else if(d.sheet!==undefined)saveBlob(encodeRows(fieldTable()),'field-template.csv')
+ else if(d.paircsv!==undefined)saveBlob(encodeRows(evidenceTable(pairIDs.map(id=>studyMap.get(id)))),pairIDs.join('-')+'.csv')
+ else if(d.caseall!==undefined)saveBlob(encodeRows(evidenceTable(studies)),'bridges.csv')
+ else if(d.view){e.preventDefault();reset(d.view);if(d.view==='bridges')studyQuery=studyTag='';jump()}
  else if(d.group!==undefined){reset('all',d.group);jump()}
  else if(d.flag){state.flag=state.flag===d.flag?'':d.flag;setURL();render()}
  else if(d.clear!==undefined){reset(state.view);setURL();render()}
