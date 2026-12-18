@@ -1,8 +1,8 @@
-"""Build the directory, Markdown landing page and portable HTML using only Python 3.9+."""
+"""Build the directory, Markdown landing page and portable HTML using Python 3.9+ and Node.js 18+."""
 from pathlib import Path
 from urllib.parse import urlsplit
 from html import escape as h
-import csv,json,re,sys,hashlib
+import csv,json,re,sys,hashlib,subprocess
 from collections import Counter
 R=Path(__file__).resolve().parents[1]
 url='https://github.com/ethanzaiyu/zzy-bridge-oss-list'
@@ -85,6 +85,8 @@ def renderMD():
 
 [最近更新 ↗]({weburl}#view=updates)　·　[收录记录](UPDATES.md)　·　{updated}
 
+<sub>{'交互图谱正在等待所有者设置访问密码。' if json.loads((R/'assets/lock.json').read_text(encoding='utf-8'))==dict(state='pending') else '交互图谱需要访问密码。'}下方分类清单、代码和数据均可公开查阅。</sub>
+
 ## 常用入口
 
 | 研究任务 | 工具清单 | 快速开始 |
@@ -111,7 +113,7 @@ def renderMD():
 
 [优先试用 {F} 项]({weburl}#view=focus) · [数据集]({weburl}#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
 
-<sub>初始核对 {day} · {ck["仓库"]} 个公开仓库与 {ck["页面"]} 个网页入口。{pending}数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>'''
+<sub>初始核对 {day} · {ck["仓库"]} 个公开仓库与 {ck["页面"]} 个网页入口。{pending}数据及模型另核许可。交互版启用后可下载 HTML 离线解锁。</sub>'''
  output('README.md',head)
  log=f'# 最近更新\n\n[首页](README.md) · [按日期浏览全部更新]({weburl}#view=updates) · [收录标准](METHOD.md)\n\n列出最近 20 个有实质变化的条目，每项显示最后一次变动。日期为目录核对日期。历史版本见 Git 提交记录。\n'
  if not news:log+='\n下一批核实后会显示在这里。\n'
@@ -199,7 +201,13 @@ def renderWeb(personal=False):
  s=re.sub(r'@@([A-Z]+)@@',lambda m:str(subs[m[1]]),s)
  assert '@@' not in s
  if personal:return s
- output('index.html',s)
+ # No passphrase or unwrapped private key is required at build time.
+ # Assemble in memory. Never put a plaintext HTML application in a published path.
+ plain=(s.strip()+'\n').encode('utf-8')
+ sealed=subprocess.run(['node',str(R/'scripts/lock.cjs'),'seal'],input=plain,capture_output=True,check=True).stdout
+ if not (b'id="sealed"' in sealed or b'id="awaiting"' in sealed) or b'id="dataset"' in sealed:
+  raise RuntimeError('Invalid locked output')
+ output('index.html',sealed.decode('utf-8'))
  # A cached iframe can otherwise show a different version from the deployed page.
  rev=hashlib.sha256((R/'index.html').read_bytes()).hexdigest()[:12]
  output('scripts/layout.html','''<!doctype html>

@@ -2,6 +2,12 @@
 
 [在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) · [返回图谱](README.md) · [实战路线](ROUTES.md) · [原始目录](data/catalog.json) · [CSV](data/tools.csv)
 
+## 交互版访问
+
+所有者完成设置后，打开[在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/)或带有专题参数的链接时，输入分享人单独提供的访问密码。无需注册账户。点顶部锁形按钮或刷新页面可重新上锁。收藏与显示偏好仍留在本机。共享设备上注意清理浏览记录和收藏。
+
+访问密码只用于交互页面。公开仓库中的代码、清单、CSV、分类文档和历史版本仍可读取。不要用本项目存放保密资料。旧版本与已下载的副本不受新设置约束。
+
 ## 快速使用
 
 - [首页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) 只显示常用方向与少量精选条目。点「自定义」可替换六个入口。按键盘上的 `/` 聚焦搜索框。
@@ -10,7 +16,7 @@
 - [桥梁档案](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges) 点击 A、B 选择记录，按桥型、测点或适用边界对照。点击「分享」可复制当前组合的链接。布点核查表可按组展开。
 - [研究路线](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways) 可直接搜索任务或工具。点击路线查看步骤、收藏整组或复制任务。
 - 收藏、最近打开的项目名称、首页方向和外观偏好保存在本机浏览器中。首页的最近记录可以清除。本地 HTML 和在线版的浏览器存储可能互不相通。
-- 在 GitHub [目录](README.md#目录) 展开主题就能打开对应的独立清单。每个清单的资源名直接链接上游。未启用 JavaScript 时，下载的 HTML 仍能按方向折叠浏览。
+- 在 GitHub [目录](README.md#目录) 展开主题就能打开对应的独立清单。每个清单的资源名直接链接上游。交互版需要浏览器启用 JavaScript 和 Web Crypto。
 
 ## 怎样看一项资源
 
@@ -102,15 +108,40 @@ python3 -B scripts/radar.py --input data/radar.json
 
 ## 维护目录
 
-在仓库根目录使用 Python 3.9 或更高版本，无需第三方依赖即可重建。
+在仓库根目录使用 Python 3.9+ 和 Node.js 18+ 重建。无需安装第三方包。
 
 ```bash
 python3 scripts/build.py
 python3 scripts/check.py
 ```
 
-编辑 [catalog.json](data/catalog.json) 中的资源、方向、优先试用、路线、档案与布点表字段，网页由 [模板](assets/template.html)、[样式表](assets/theme.css) 和 [交互脚本](assets/app.js) 生成。方向分册、路线和档案由构建程序同步生成。检查主链接、分组、路线引用、包名、目录锚点和导出文件。不要在未重查来源时刷新核对日期。静态测试不发起外部请求。有 Node.js 18 或更高版本时，可运行 `node scripts/test-ui.cjs` 额外测试分页、筛选和对比。打开 [窄屏预览](https://ethanzaiyu.github.io/zzy-bridge-oss-list/scripts/layout.html) 可检查不同宽度下的布局。
+编辑 [catalog.json](data/catalog.json) 中的资源、方向、优先试用、路线、档案与布点表字段，网页由 [模板](assets/template.html)、[样式表](assets/theme.css) 和 [交互脚本](assets/app.js) 生成。方向分册、路线和档案由构建程序同步生成。检查主链接、分组、路线引用、包名、目录锚点和导出文件。不要在未重查来源时刷新核对日期。静态测试不发起外部请求。可运行 `node scripts/test-ui.cjs` 额外测试分页、筛选和对比。打开 [窄屏预览](https://ethanzaiyu.github.io/zzy-bridge-oss-list/scripts/layout.html) 可检查不同宽度下的布局。
 
 在线版从 `gh-pages` 分支根目录发布。更新主分支内容后，将审核过的网页同步到发布分支，并在 Actions 检查部署结果。个人工作材料不要同步到这些公开分支。
 
 使用 [index.html](index.html) 时先下载，再用浏览器打开。交互版使用本地存储保存收藏，清除浏览器数据可能清空选择。导出的 CSV 可用于留存。一些文件预览器不执行 JavaScript，仍可用 GitHub 目录访问全部资源。
+
+### 设置或更换访问密码
+
+1. 仓库所有者打开[密码设置页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/setup.html)，输入两次新密码，点「生成加密配置」。建议用密码管理器生成独立长密码。
+2. 点「前往 GitHub 保存」，用仓库所有者账号检查目标文件为 `data/atlas-access.json`，内容应为含 `public` 和 `lock` 的 JSON。如果编辑框为空，从设置页复制**加密配置**粘贴。切勿提交密码原文。
+3. 单独提交该文件到 `main`，在[发布记录](https://github.com/ethanzaiyu/zzy-bridge-oss-list/actions/workflows/atlas-access.yml)核对结果。也可以将下载的配置交给可信维护者代为发布。发布程序校验配置、更新两个分支并在成功时移除临时输入文件。若上次发布失败且临时文件仍存在，编辑该文件并重新提交。
+4. 刷新[在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/)，使用新密码确认能打开。遗忘密码可重新设置，无法找回旧密码。
+
+设置页不收集密码。只有仓库所有者将配置提交到主分支才会触发自动更换。等待初次设置时，入口只显示提示。后续更新自动沿用当前配置。代码和源数据公开，可以自行重建图谱。此机制限制已发布交互页面的使用，无法阻止自行重建，也无法撤回旧页面、历史版本或缓存副本。
+
+#### 本地维护
+
+构建使用公开密钥封装每次生成的页面，每次独立生成内容密钥与随机数。浏览器在本机由密码派生解锁密钥，解开受保护的私钥和页面。发布环境不需要读取密码。密码强度会影响离线猜测的难度，请使用独立且足够长的随机密码。
+
+维护者可以在可信的本地 Bash 终端中执行以下命令。新密码至少 12 个字符，不要使用其他账户的密码。更换时重新生成整对密钥，核对并提交生成的锁文件、网页和预览文件。新密码须另行告知读者。原有静态副本仍可用原密码打开。
+
+```bash
+set -o pipefail
+read -r -s -p '新访问密码 ' atlas_phrase
+printf '\n'
+printf '%s' "$atlas_phrase" | node scripts/lock.cjs init && python3 -B scripts/build.py && python3 -B scripts/check.py && node scripts/test-ui.cjs
+unset atlas_phrase
+```
+
+请将相同构建结果同步到两个分支，避免对两个分支分别执行加密构建。自动更新会沿用当前密钥。密码、明文网页和未加密的私钥均不得提交。

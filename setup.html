@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,nosnippet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; form-action 'none'; base-uri 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'none'; object-src 'none'">
+<title>设置访问密码 · 桥梁科研工具图谱</title>
+<style>
+:root{color-scheme:light;--ink:#142843;--muted:#516682;--accent:#2058c9;--line:#d7e0ef;--paper:#edf3fc;--card:white;--error:#b12838;--yes:#04715b}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#f3f7ff;--muted:#b3c6e3;--accent:#94bfff;--line:#394e70;--paper:#0a1428;--card:#14253f;--error:#ffa5ac;--yes:#70e1c1}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;display:grid;place-items:center;min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse at 50% 0,#618ff326,transparent 65%),var(--paper);color:var(--ink);padding:max(18px,env(safe-area-inset-top)) 14px max(18px,env(safe-area-inset-bottom));font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+main{width:min(100%,458px);min-width:0;overflow:hidden;border-radius:24px;background:var(--card);box-shadow:0 18px 58px #0a27501a,0 2px 6px #0a275010}
+img{width:100%;height:auto;display:block}
+section{padding:24px 30px 23px}
+h1,h2{margin:0;font-size:22px;line-height:1.4;letter-spacing:-.02em;font-weight:660;outline:none}
+h2{color:var(--yes)}
+p{margin:8px 0 17px;color:var(--muted);font-size:14px}
+label{display:block;font-weight:600;font-size:14px;margin:13px 0 5px}
+button,input{font:inherit;color:inherit;border:0;background:none;outline-offset:3px}
+a,button{color:var(--accent);cursor:pointer;font-weight:570;text-decoration:none}
+button{font-size:14px;min-height:44px;padding:0 12px}
+a:hover{text-decoration:underline}
+button:disabled{opacity:.62;cursor:wait}
+.field{border:1px solid var(--line);padding:0 3px 0 13px;display:flex;align-items:center;height:49px;border-radius:11px}
+.field:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px #548bff27}
+input{min-width:0;flex:1;height:44px;font-size:16px;outline:none}
+input::placeholder{color:var(--muted);opacity:.82;font-size:14px}
+.primary{display:flex;align-items:center;justify-content:center;border-radius:12px;background:#225bd5;color:#fff;min-height:49px;width:100%;padding:10px;font-size:16px;box-shadow:0 5px 12px #245bd51f}
+.primary:hover{background:#174bb8;text-decoration:none}
+#hint,#feedback{min-height:30px;font-size:13px;color:var(--error);padding-top:4px}
+#feedback{color:var(--yes);min-height:0}
+small{display:block;margin:13px 0 0;text-align:center;font-size:12px;color:var(--muted)}
+footer{margin-top:18px;border-top:1px solid var(--line);padding-top:13px;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:14px;margin-top:6px}
+.row button{padding:0}
+.alt{font-size:13px;margin:10px 0 3px;color:var(--muted)}
+code{overflow-wrap:anywhere;color:var(--ink)}
+@media(max-width:440px){section{padding:20px 21px}main{border-radius:18px}h1,h2{font-size:20px}p{font-size:13px}footer{margin-top:14px;font-size:12px}}
+@media(max-height:520px){img{display:none}}
+</style>
+<script src="assets/setup.js" defer></script>
+</head>
+<body>
+<main>
+<img src="assets/small.svg" width="920" height="320" alt="Bridge Atlas · 桥梁科研工具图谱">
+<section>
+<div id="entry">
+<h1>设置图谱访问密码</h1>
+<p>密码只在这台设备上处理。请使用单独的长密码，避免与 GitHub 或其他账号共用。</p>
+<form id="setup" autocomplete="off">
+<label for="first">新密码</label>
+<div class="field"><input id="first" type="password" placeholder="至少 12 个字符" autocomplete="new-password" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="256" aria-describedby="hint" enterkeyhint="next" required disabled><button type="button" id="eye" aria-label="显示两次输入的密码" aria-pressed="false" disabled>显示</button></div>
+<label for="second">确认密码</label>
+<div class="field"><input id="second" type="password" placeholder="再输入一次" autocomplete="new-password" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="256" aria-describedby="hint" enterkeyhint="done" required disabled></div>
+<div id="hint" role="status" aria-live="polite"></div>
+<button class="primary" id="create" type="submit" disabled>生成加密配置</button>
+<small>下一步需要仓库所有者在 GitHub 确认发布。</small>
+</form>
+<noscript>请启用 JavaScript 后再设置密码。</noscript>
+</div>
+<div id="result" hidden>
+<h2 tabindex="-1" id="verified">加密配置已验证</h2>
+<p>还差一步。用仓库所有者账号打开 GitHub，确认文件中已有加密配置，点 <strong>Commit changes</strong> 并提交到 <strong>main</strong>。发布完成后新密码生效。</p>
+<a class="primary" id="publish" target="_blank" rel="noopener noreferrer">前往 GitHub 保存 ↗</a>
+<p class="alt">如果编辑框是空的，请复制下方的加密配置并粘贴到文件中。<strong>不要把密码粘贴到 GitHub。</strong></p>
+<div class="row"><button type="button" id="copy">复制加密配置</button><a id="download" download="atlas-access.json">下载加密配置</a><button type="button" id="reset">重新设置</button></div>
+<div id="feedback" role="status" aria-live="polite"></div>
+<p class="alt">也可以将下载的 <code>atlas-access.json</code> 交给维护者代为发布。请自行妥善保管密码。</p>
+</div>
+<footer><span>仓库与资源清单继续公开</span><a href="./">返回图谱 ↗</a></footer>
+</section>
+</main>
+</body>
+</html>
