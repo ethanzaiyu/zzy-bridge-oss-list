@@ -2,7 +2,7 @@
 
 # 疲劳与结构耐久
 
-从应力时程到循环谱、损伤与可靠度　·　9 项
+从应力时程到循环谱、损伤与可靠度　·　10 项
 
 | 资源与入口 | 科研用途与核查线索 |
 | --- | --- |
@@ -15,6 +15,7 @@
 | **[UQpy](https://github.com/SURGroup/UQpy)**<br>Python | 用抽样和代理模型传播荷载、材料及模型不确定性 <br>[许可](https://github.com/SURGroup/UQpy/blob/main/LICENSE) |
 | **[Chaospy](https://github.com/jonathf/chaospy)**<br>Python | 用多项式混沌和数值积分估计响应分布 <br>[许可](https://github.com/jonathf/chaospy/blob/master/LICENSE.txt) |
 | **[SALib](https://github.com/SALib/SALib)**<br>Python | 对索力、刚度、阻尼等参数做 Morris 筛选和 Sobol 分解 <br>[许可](https://github.com/SALib/SALib/blob/main/LICENSE.md) · [PyPI](https://pypi.org/project/SALib/) |
+| **[钢结构 DFOS 与 DIC 疲劳试验](https://zenodo.org/records/23033202)**<br>数据与算例 | 用配对的 HDF5 疲劳试验数据对照光纤应变和图像全场变形。实验室试件数据。按试件编号配对，核对测点坐标、应变单位和循环编号，不能直接推断在役桥梁的报警阈值。 <br>索引核对 · [许可](https://creativecommons.org/licenses/by/4.0/) · 2026-12-18 新增 · [v1 · Zenodo 23033202](https://doi.org/10.5281/zenodo.23033202) |
 
 ---
 
