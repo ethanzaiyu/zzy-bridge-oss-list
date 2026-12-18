@@ -19,7 +19,7 @@ function tests(){
  assert.equal(($('directions').innerHTML.match(/data-topic=/g)||[]).length,6)
  assert.equal(perPage(),width<=890?5:10)
  assert.equal(compact,width<=890)
- view('all');page(width<=890?86:43)
+ view('all');page(pageCount)
  let anchor=pageRows[0]
  tablet.matches=!tablet.matches;layoutChanged()
  assert(pageRows.includes(anchor));assert.equal(compact,width>890)
@@ -27,7 +27,7 @@ function tests(){
  assert.equal(compact,width<=890)
  menu('edit');assert.equal(($('pins').innerHTML.match(/data-pin=/g)||[]).length,6)
  dismiss()
- for(const v of ['all','ways','focus','datasets','plan']){
+ for(const v of ['all','ways','focus','datasets','plan','updates']){
   if(v==='plan'&&!plans.length)continue
   view(v)
   let found=[]
@@ -37,6 +37,14 @@ function tests(){
    if(isTools())for(const t of pageRows)assert($('results').innerHTML.includes(t.url))
   }
   assert.equal(new Set(found).size,current.length)
+  if(v==='updates'){
+   assert.deepEqual(found.map(x=>x.name),news)
+   for(const t of found){
+    assert(t.radar.date>=data.asof)
+    toolDetails(t.name);assert($('sheet').innerHTML.includes(t.radar.source));dismiss()
+   }
+   assert.equal(readParams(stateHash(state)).view,'updates')
+  }
   if(v==='all'){assert.equal(found.length,items.length);assert(csvText(current).includes(items[0].url))}
  }
  for(const g of groups){
