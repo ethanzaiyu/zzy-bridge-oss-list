@@ -58,4 +58,35 @@ with (R/"data/tools.csv").open(encoding="utf-8-sig",newline="") as f:
     assert len(values)==len(data)+1 and {v[5] for v in values[1:]}==urls
     assert {len(v) for v in values}=={len(values[0])}
     assert all(not re.match('^[+=@-]',c) for v in values for c in v)
-print('OK. Validated',len(data),'distinct main URLs in Markdown, CSV and HTML, including non-JavaScript navigation.')
+study=d['studies']
+refs=read('BRIDGES.md')
+all_ids={x['id'] for x in study}
+source={x['name']:x['url'] for x in data}
+assert len(all_ids)==len(study)>=2
+assert 'data-view="bridges"' in web
+for x in study:
+    assert '<a name="'+x['id']+'"></a>' in refs
+    assert '(BRIDGES.md#'+x['id']+')' in md
+    assert ']('+source[x['name']]+')' in refs
+    assert all(x[k].strip() and x[k] in refs for k in d['studyFields'])
+    for label,url in x['refs']:
+        assert '['+label+']('+url+')' in refs
+        u=urlsplit(url)
+        assert u.scheme=='https' and u.hostname and not u.username and not u.query
+for path in R.glob('*.md'):
+    body=path.read_text(encoding='utf-8')
+    for filename,key in re.findall(r'\]\(([A-Z]+\.md)#([a-z0-9-]+)\)',body):
+        assert '<a name="'+key+'"></a>' in read(filename),(filename,key)
+    assert set(re.findall(r'&(?:left|right)=([a-z0-9-]+)',body))<=all_ids
+for filename,num in [('bridges',len(study)),('field-template',len(d['fieldRows']))]:
+    with (R/'data'/(filename+'.csv')).open(encoding='utf-8-sig',newline='') as f:
+        rows=list(csv.reader(f))
+    assert len(rows)==num+1
+    assert all(len(row)==len(rows[0]) for row in rows)
+    assert all(not re.match('^[+=@-]',c) for row in rows for c in row)
+    if filename=='bridges':
+        assert {row[-3] for row in rows[1:]}=={source[x['name']] for x in study}
+    else:
+        assert rows[0]==d['fieldHead'] and all(row[3:]==['','',''] for row in rows[1:])
+assert all(x['check'] in ('仓库','页面','索引') for x in data)
+print('OK. Verified',len(data),'distinct URLs,',len(study),'study records and',len(d['fieldRows']),'field checks in Markdown, HTML and CSV.')
