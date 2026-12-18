@@ -66,90 +66,79 @@ def listing(t):
 def mdsection(a):
  return '\n'.join(['| 资源与入口 | 科研用途与核查线索 |','| --- | --- |']+[listing(t) for t in a])
 def renderMD():
- head=f'''<picture>
-  <source media="(max-width: 600px)" srcset="assets/small.svg">
-  <img src="assets/cover.svg" width="100%" alt="Bridge Atlas · 桥梁科研工具图谱">
-</picture>
+ head=f'''<a href="{weburl}">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/small.svg">
+    <img src="assets/cover.svg" width="100%" alt="Bridge Atlas · 桥梁科研工具图谱">
+  </picture>
+</a>
 
 <p align="center">
-  <strong>{N} 个独立入口</strong>　·　{G} 个方向　·　{T} 条实战路线
-</p>
-<p align="center">
-  <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/"><strong>打开在线图谱 ↗</strong></a> · <a href="#目录">全部资源</a> · <a href="BRIDGES.md">桥梁档案</a> · <a href="ROUTES.md">实战路线</a> · <a href="METHOD.md">核验说明</a>
+  <a href="{weburl}"><strong>打开在线图谱 ↗</strong></a>　·　<a href="{weburl}#view=all">搜索 {N} 项资源</a>　·　<a href="ROUTES.md">实战路线 {T}</a>　·　<a href="BRIDGES.md">桥梁档案 {len(studies)}</a>
 </p>
 
-从一根拉索的频率识别，到一座城市的管网与桥梁韧性。**点击资源名直达上游**。每个项目写明能解决的问题、使用方式和核查线索。
+## 常用入口
 
-**[并排比较桥梁数据 ↗]({weburl}#view=bridges)** · [20 项优先试用](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=focus) · [按任务选工具](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways) · [数据基准](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=datasets)
-
-**[下载离线版 HTML](https://raw.githubusercontent.com/ethanzaiyu/zzy-bridge-oss-list/main/index.html)**　·　[浏览 CSV](data/tools.csv)　·　[结构化数据](data/catalog.json)
-
-> [在线版](https://ethanzaiyu.github.io/zzy-bridge-oss-list/)支持搜索、收藏、筛选替代软件、导出 CSV 和复制 Codex / Claude Code 试用任务。需离线使用时，在 [HTML 文件页](index.html) 点击下载图标并用浏览器打开。
-
-## 桥梁监测专题
-
-[查看 {len(studies)} 份档案](BRIDGES.md) · [布点核查表](data/field-template.csv) · [按布点与采集筛选]({weburl}#view=all&group=placement)
-
-| 现在要回答的问题 | 先看哪些数据 | 关键区别 |
+| 研究任务 | 工具清单 | 快速开始 |
 | --- | --- | --- |
-| 加速度计数量与安装位置怎样区分？ | [Galena Creek 和 6 米钢桁架]({weburl}#view=bridges&left=galena&right=q235) | 实桥系统设计和模型试验通道需分开核对 |
-| 能否在不同试次识别损伤？ | [Hell Bridge 和 Route 345]({weburl}#view=bridges&left=hell&right=rt345) | 激振、车辆通过、静载需分别标注 |
-| 异常源于环境还是结构变化？ | [Vänersborg 和 KW51]({weburl}#view=bridges&left=van&right=kw51) | 经核实的断裂和计划内加固需要不同标签 |
-| 这些数据能验证瞬时触发吗？ | [openLAB 和 FLOOD-SHAB]({weburl}#view=bridges&left=openload&right=flood) | 时程与半小时特征的时间分辨率不同 |
-
-## 优先试用
-
-| 研究任务 | 推荐起点 |
-| --- | --- |
-'''
- for title,names in [('实桥监测','pyOMA2,SciPy,ruptures,DuckDB'),('测点与采集','PySensors,OptiSens,PyMeasure,h5py'),('有限元与抗震','OpenSeesPy,opstool,Gmsh,PyVista'),('双目与巡检','OpenCV,OpenCorr,Open3D'),('压电与装置','SfePy,ngspice,build123d'),('生命线与火灾','WNTR,PySWMM,FDS,FDSReader'),('论文与专利','ZZY Paper Review,Patent Drafting Skills')]:
-  head+='| '+title+' | '+' · '.join(link(n) for n in names.split(','))+' |\n'
- head+='''
-[进入实战路线 →](ROUTES.md)　按准备材料、操作步骤和验收条件组合使用。工具顺序仅供选型，数据接口需单独验证。
+| 结构健康监测 | [模态识别](topics/shm.md) · [布点采集](topics/placement.md) | [比较实桥与模型]({weburl}#view=bridges&left=galena&right=q235) |
+| 桥梁分析 | [有限元](topics/fem.md) · [车桥耦合](topics/bridge.md) | [抗震与韧性]({weburl}#view=ways&route=6) |
+| 现场检测 | [双目测量](topics/vision.md) · [无损检测](topics/inspect.md) | [桥面脱层]({weburl}#view=ways&route=19) |
+| 智能传感 | [压电俘能](topics/energy.md) · [物联网](topics/iot.md) | [自供电节点]({weburl}#view=ways&route=5) |
+| 学术成果 | [论文与专利](topics/papers.md) · [绘图](topics/write.md) | [论文预审]({weburl}#view=ways&route=14) |
 
 ## 目录
 
-点击方向跳到对应列表。GitHub 页面可用浏览器查找项目名。交互版可搜索 MIDAS、Abaqus、COMSOL、ArcGIS、MATLAB、Origin 等软件名，按具体功能筛选替代方案。
+展开主题，点击方向查看独立清单。也可以[按软件名搜索替代方案]({weburl}#view=all&flag=compare)。
 
 '''
- for title,gs in data['sections']:
-  head+='**'+title+'**　'+' · '.join(f'[{cg[g]["name"]} {count[g]}](#{g})' for g in gs.split())+'\n\n'
- head+=f'''> [!NOTE]
-> 核对日期为 {day}。{ck["仓库"]} 个公开仓库经 GitHub 元数据核对，{ck["页面"]} 个网页已核对入口。{pending}开源工具、研究原型、数据及在线服务分列。公开访问不代表可自由再分发，代码、权重、数据及商业服务需分别看许可。
+ for i,(title,gs) in enumerate(data['sections'],1):
+  keys=gs.split()
+  head+=''.join(f'<a name="{k}"></a>' for k in keys)+'\n'
+  head+=f'<details>\n<summary><strong>0{i}　{title}</strong>　·　{len(keys)} 个方向　·　{sum(count[g] for g in keys)} 项</summary>\n\n'
+  for k in keys:
+   head+=f'- [{cg[k]["name"]}](topics/{k}.md)　{count[k]}\n'
+  head+='\n</details>\n\n'
+ head+=f'''---
 
-'''
- for j,g in enumerate(groups,1):
-  key=g['id']
-  head+=f'<a name="{key}"></a>\n\n## {j:02}　{g["name"]}\n\n{g["desc"]}　·　{count[key]} 项　·　[回目录 ↑](#目录)\n\n'
-  head+=mdsection([t for t in items if t['group']==key])+'\n\n'
- head+='---\n\n[回到目录](#目录) · [核验与维护](METHOD.md) · [实战路线](ROUTES.md)\n'
+[优先试用 {F} 项]({weburl}#view=focus) · [数据集]({weburl}#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
+
+<sub>{day} 核对 · {ck["仓库"]} 个公开仓库与 {ck["页面"]} 个网页入口。{pending}数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>'''
  output('README.md',head)
- s='# 从问题到验证\n\n[返回图谱](README.md) · [数据表](data/tools.csv) · [核验说明](METHOD.md)\n\n选择最贴近的任务，再点具体工具名。每条路线都需按本地数据格式、版本和安全要求校核。\n\n'
- s+=' · '.join(f'[{r["title"]}](#r{i})' for i,r in enumerate(routes,1))+'\n'
+ for i,g in enumerate(groups):
+  key=g['id']
+  nav=f'[返回图谱](../README.md#目录)　·　[在线筛选]({weburl}#view=all&group={key})'
+  tools=[t for t in items if t['group']==key]
+  table=mdsection(tools).replace('](BRIDGES.md#','](../BRIDGES.md#')
+  t=f'{nav}\n\n# {g["name"]}\n\n{g["desc"]}　·　{count[key]} 项\n\n{table}\n\n'
+  prev,nxt=groups[i-1],groups[(i+1)%G]
+  t+=f'---\n\n[← {prev["name"]}]({prev["id"]}.md)　·　[回目录](../README.md#目录)　·　[{nxt["name"]} →]({nxt["id"]}.md)'
+  output('topics/'+key+'.md',t)
+ s=f'# 研究路线\n\n[首页](README.md) · [按任务搜索]({weburl}#view=ways) · [全部工具](data/tools.csv)\n\n展开一个任务即可查看输入、步骤和验收条件。\n'
  for i,r in enumerate(routes,1):
-  s+=f'\n<a name="r{i}"></a>\n\n## {i:02}　{r["title"]}\n\n'+' · '.join(link(n) for n in r['tools'])+'\n\n'
+  s+=f'\n<a name="r{i}"></a>\n<details>\n<summary><strong>{i:02}　{r["title"]}</strong></summary>\n\n'+' · '.join(link(n) for n in r['tools'])+'\n\n'
   for a,k in [('准备','inputs'),('步骤','method'),('验收','check')]:s+=f'- **{a}**　{r[k]}\n'
+  s+=f'\n[在图谱打开此路线 ↗]({weburl}#view=ways&route={i}) · [回到顶部](#研究路线)\n\n</details>\n'
  output('ROUTES.md',s)
 def renderStudies():
  s=['# 桥梁监测与试验档案','',
     f'[并排比较]({weburl}#view=bridges) · [返回图谱](README.md) · [全部档案 CSV](data/bridges.csv) · [布点核查表](data/field-template.csv)','',
     '按证据类型选数据。这里收录在役监测、受控试验、模型试件、现场检测、工程报告与历史案例，同一座桥可以有多个研究阶段。主记录和补充材料均可直接打开。','']
+ s.extend(['','<details>','<summary>数据使用边界与布点核查表</summary>',''])
  s.extend('- '+note for note in data['studyNotes'])
- s.extend(['','## 按工况找数据','','| 档案 | 证据类型 | 适合回答的问题 |','| --- | --- | --- |'])
- for b in studies:
-  s.append(f'| [{b["title"]}](#{b["id"]}) | {b["tag"]} | {b["task"]} |')
  s.extend(['','## 布点核查表','',
  '复制 [空白记录表](data/field-template.csv)，每份记录对应一个工况和一组通道。不同构件和测轴逐项增加通道行，关键参数标明资料页码或文件编号。先登记证据类型，缺项填“待核”，不在公开仓库填写现场信息。','',
  '参见 '+link('LTBP 现场研究规程')+'（2016 年版）。下列链接按官方馆藏 PDF 页序定位，阅读器忽略页码时可在文件内搜索章节编号。工程项目另核适用标准。','',
  *[f'- [{c["name"]} · PDF 第 {c["page"]} 页]({c["url"]})　`{c["code"]}`' for c in data['chapters']],'',
  '配套路线包括 [报警器选点与盲测](ROUTES.md#r17)、[多源采集与时间对齐](ROUTES.md#r18)、[多源检测与桥面脱层复核](ROUTES.md#r19) 和 [地震触发与事后研判](ROUTES.md#r20)。'])
+ s.extend(['','</details>','','## 按工况找数据'])
  for i,b in enumerate(studies,1):
   n=b['name']
   links=[link(n)]+[f'[{title}]({src})' for title,src in b['refs']]
-  s.extend(['',f'<a name="{b["id"]}"></a>','',f'## {i:02}　{b["title"]} · {b["tag"]}','',' · '.join(links),'',
+  s.extend(['',f'<a name="{b["id"]}"></a>','','<details>',f'<summary><strong>{i:02}　{b["title"]}</strong>　·　{b["tag"]}</summary>','',' · '.join(links),'',
             '| 维度 | 研究记录 |','| --- | --- |'])
   s.extend(f'| {label} | {b[k]} |' for k,label in fields.items())
-  s.extend(['',f'[与另一份档案比较]({weburl}#view=bridges&left={b["id"]}) · [回目录 ↑](#按工况找数据)'])
+  s.extend(['',f'[与另一份档案比较]({weburl}#view=bridges&left={b["id"]}) · [回目录 ↑](#按工况找数据)','','</details>'])
  output('BRIDGES.md','\n'.join(s))
  with (R/'data/bridges.csv').open('w',encoding='utf-8-sig',newline='') as f:
   c=csv.writer(f,lineterminator='\n')
@@ -171,6 +160,7 @@ def renderWeb(personal=False):
  s=(R/'assets/template.html').read_text(encoding='utf-8')
  def svg(n):
   v=(R/('assets/'+n+'.svg')).read_text(encoding='utf-8')
+  v=v.split('<!-- letterpress -->')[0]+'</g></svg>'
   if n=='small':
    v=re.sub(r'(id="|url\\?\(#)([\w-]+)',r'\1sm-\2',v).replace('aria-labelledby="aTitle aDesc"','aria-labelledby="sm-aTitle sm-aDesc"')
   return v
@@ -182,12 +172,11 @@ def renderWeb(personal=False):
 <ul><li>核对日期为 {day}，共 {N} 个不同的主链接。项目、文档、插件和数据记录可以分别成项。</li><li>核对 {ck["仓库"]} 个 GitHub 仓库的公开状态和规范地址，标记 {ret} 个归档仓库。{ck["页面"]} 个网页返回了对应入口。{pending}链接核对不含大文件下载测试。</li><li>{tt} 项提供条款或许可原文入口，名称只是阅读线索。未见许可时不推定可以再分发。数据集、模型权重和商用组件需另核。</li><li>{pip} 项给出 Python 包名和安装示例。未对全部软件进行本地安装、兼容性测试或精度验证。</li></ul>
 <h3>如何试用</h3>
 <p>在独立环境使用不含敏感信息的已知小算例，记录系统、版本、硬件、输入、单位、日志和失败条件。对采集数据保留原始值，区分实测、受控试验、合成数据及仿真。工程结论须按适用规范独立复核。</p>
-<h3>本地收藏</h3><p>目录本身不会外发查询和选项。浏览器可能限制本地文件的存储或剪贴板。可导出当前结果，或从收藏页导出个人清单。访问资源链接时会离开本页面。</p></article>'''
- nojs='<h2>按方向浏览</h2>'+''.join('<h3>'+h(g['name'])+'</h3><ul>'+''.join('<li><a href="'+h(t['url'])+'">'+h(t['name'])+'</a> · '+h(t['use'])+'</li>' for t in items if t['group']==g['id'])+'</ul>' for g in groups)
- nojs+=f'<h2>桥梁研究</h2><a href="{url}/blob/main/BRIDGES.md">查看桥梁监测与试验档案</a>'
+<h3>本地收藏</h3><p>目录把收藏、显示偏好和最近打开的项目名保存在当前浏览器，最近记录可以在首页清除。搜索词不写入分享链接。浏览器可能限制本地文件的存储或剪贴板。可导出当前结果，或从收藏页导出个人清单。访问资源链接时会离开本页面。</p></article>'''
+ nojs='<h1>桥梁科研工具图谱</h1><p>展开研究方向即可访问各项目。完整搜索、对照和收藏功能需要浏览器启用 JavaScript。</p>'+''.join('<details><summary>'+h(g['name'])+' · '+str(count[g['id']])+'</summary><ul>'+''.join('<li><a href="'+h(t['url'])+'">'+h(t['name'])+'</a> · '+h(t['use'])+'</li>' for t in items if t['group']==g['id'])+'</ul></details>' for g in groups)
+ nojs+=f'<p><a href="{url}/blob/main/BRIDGES.md">桥梁档案</a> · <a href="{url}/blob/main/ROUTES.md">实战路线</a></p>'
  top='个人研读版' if personal else 'OPEN RESEARCH'
- lead='从桥梁监测、压电俘能到城市生命线。按任务选择工具，收藏后可复制给 Codex 或 Claude Code 试用。' if personal else '从现场监测到论文复算。按任务选工具，比较实桥与试验数据的工况、测点和使用边界。'
- subs=dict(COVER=svg('cover'),SMALL=svg('small'),DATE=day,TOP=top,YEAR=day[:4],LEAD=lead,GIT=url,PLAIN=nojs,POLICY=policy,DATA=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'),N=N,G=G,F=F,R=T,B=len(studies))
+ subs=dict(THEME=(R/'assets/theme.css').read_text(encoding='utf-8'),APP=(R/'assets/app.js').read_text(encoding='utf-8'),COVER=svg('cover'),SMALL=svg('small'),DATE=day,TOP=top,YEAR=day[:4],GIT=url,PLAIN=nojs,POLICY=policy,DATA=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'),N=N,G=G,F=F,R=T,B=len(studies))
  s=re.sub(r'@@([A-Z]+)@@',lambda m:str(subs[m[1]]),s)
  assert '@@' not in s
  if personal:return s

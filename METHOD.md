@@ -2,6 +2,16 @@
 
 [在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) · [返回图谱](README.md) · [实战路线](ROUTES.md) · [原始目录](data/catalog.json) · [CSV](data/tools.csv)
 
+## 快速使用
+
+- [首页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) 只显示常用方向与少量精选条目。点「自定义」可替换六个入口。按键盘上的 `/` 聚焦搜索框。
+- [资源库](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all) 支持搜索与组合筛选。窄屏默认每页 5 项，宽屏 10 项。底部栏可直接跳页、调整数量，键盘左右键也能翻页。点名称访问上游，点详情查看许可与命令。
+- 「导出」可选择全部匹配结果或本页。搜索词留在当前浏览器会话，分享链接不携带搜索词。
+- [桥梁档案](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges) 点击 A、B 选择记录，按桥型、测点或适用边界对照。点击「分享」可复制当前组合的链接。布点核查表可按组展开。
+- [研究路线](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways) 可直接搜索任务或工具。点击路线查看步骤、收藏整组或复制任务。
+- 收藏、最近打开的项目名称、首页方向和外观偏好保存在本机浏览器中。首页的最近记录可以清除。本地 HTML 和在线版的浏览器存储可能互不相通。
+- 在 GitHub [目录](README.md#目录) 展开主题就能打开对应的独立清单。每个清单的资源名直接链接上游。未启用 JavaScript 时，下载的 HTML 仍能按方向折叠浏览。
+
 ## 怎样看一项资源
 
 目录围绕桥梁科研工作中的具体问题选用软件。优先列出能在本地运行、具有 Python 或命令行入口、提供样例或能检查输入输出的项目。另列必须交互使用的桌面工具、以服务运行的系统、研究代码、技能、实验资料和检索平台。一个软件与可独立使用的组件或示例可分别收录，跨场景重复使用只保留一个主条目。
@@ -65,7 +75,7 @@ python3 scripts/build.py
 python3 scripts/check.py
 ```
 
-编辑 [catalog.json](data/catalog.json) 中的资源、方向、优先试用、路线、档案与布点表字段，网页模板在 [template.html](assets/template.html)。检查主链接、分组、路线引用、包名、目录锚点和导出文件。不要在未重查来源时刷新核对日期。静态测试不发起外部请求。
+编辑 [catalog.json](data/catalog.json) 中的资源、方向、优先试用、路线、档案与布点表字段，网页由 [模板](assets/template.html)、[样式表](assets/theme.css) 和 [交互脚本](assets/app.js) 生成。方向分册、路线和档案由构建程序同步生成。检查主链接、分组、路线引用、包名、目录锚点和导出文件。不要在未重查来源时刷新核对日期。静态测试不发起外部请求。有 Node.js 18 或更高版本时，可运行 `node scripts/test-ui.cjs` 额外测试分页、筛选和对比。打开 [窄屏预览](https://ethanzaiyu.github.io/zzy-bridge-oss-list/scripts/layout.html) 可检查不同宽度下的布局。
 
 在线版从 `gh-pages` 分支根目录发布。更新主分支内容后，将审核过的网页同步到发布分支，并在 Actions 检查部署结果。个人工作材料不要同步到这些公开分支。
 

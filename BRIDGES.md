@@ -4,32 +4,14 @@
 
 按证据类型选数据。这里收录在役监测、受控试验、模型试件、现场检测、工程报告与历史案例，同一座桥可以有多个研究阶段。主记录和补充材料均可直接打开。
 
+
+<details>
+<summary>数据使用边界与布点核查表</summary>
+
 - 先看记录粒度。波形、降采样文件、半小时特征和事故条目回答的问题不同。
 - 依据发布方说明、报告与论文整理。未核实的土层、材料参数、支座刚度和接触条件不能默认取零。
 - 按桥梁、独立事件或试次留出测试数据。若缺少独立真值或同步时标，报告缺口，暂不估算触发提前量。
 - 本专题用于筛选研究证据，不能单独决定实桥安装位置、报警阈值或安全结论。
-
-## 按工况找数据
-
-| 档案 | 证据类型 | 适合回答的问题 |
-| --- | --- | --- |
-| [Vänersborg](#van) | 在役异常 | 把整次开桥作为分组单元，控制开度和气象后检查异常能否跨事件复现。 |
-| [Hell Bridge](#hell) | 受控损伤 | 按试次留出数据，在相同测点预算下比较不同布点方案，再逐个屏蔽通道检查鲁棒性。 |
-| [Galena Creek](#galena) | 工程报告 | 参考同一位置配置多测轴的做法，区分单轴故障与整点通信故障，设计震后事件报告。 |
-| [6 米钢桁架](#q235) | 模型试验 | 在一种激励下选点，留出另一种激励复核。相同通道预算下比较异常定位与位移重构。 |
-| [Munich 试验桥](#munich) | 荷载试验 | 复现各类通道读取和绘图，核查量纲、符号与时间轴，为台架数据导入做准备。 |
-| [SDNET2021](#sdnet) | 现场无损检测 | 按整座桥留出，比较单一检测方法与多源融合对不同深度脱层的识别能力。 |
-| [Route 345](#rt345) | 受控损伤 | 固定停载位置比较应变变化，再检查独立车次的振动特征是否支持相同判断。 |
-| [Z24](#z24) | 受控损伤 | 分开建模季节性变化与受控损伤，用共同参考通道对齐不同批次振型。 |
-| [KW51](#kw51) | 运营与加固 | 将实测点匹配至模型节点和自由度，按加固阶段与温度分组，用留出车次检查虚拟传感。 |
-| [openLAB · 加载](#openload) | 受控损伤 | 固定激励类型比较各损伤阶段传递特性，用轨道车辆位置区分过车影响。 |
-| [混凝土箱梁](#box) | 荷载试验 | 固定荷载类别考察温度影响，对比倾角与应变的重复性。 |
-| [Bergsøysund](#berg) | 环境响应 | 配对风速、波浪和桥梁低频响应，测试海况改变引起的误报。 |
-| [Gjemnessund](#gjem) | 环境响应 | 按风向和风速分层建立低频振动基线，跨年份检验误报。 |
-| [FLOOD-SHAB](#flood) | 环境响应 | 对齐水文与气象变量，做缺失敏感性分析，检查环境变化下的特征漂移。 |
-| [openLAB · 早龄期](#early) | 施工监测 | 把龄期、温度和动力特性联合分析，避免把正常硬化误判为结构异常。 |
-| [缩尺钢桁架](#truss) | 缩尺试验 | 按试次对比局部应变和整体位移变化，为传力路径假设提供对照。 |
-| [历史连续倒塌](#history) | 案例汇编 | 按桥型和破坏路径建立情景清单，明确每个机理需要的独立观测。 |
 
 ## 布点核查表
 
@@ -43,9 +25,14 @@
 
 配套路线包括 [报警器选点与盲测](ROUTES.md#r17)、[多源采集与时间对齐](ROUTES.md#r18)、[多源检测与桥面脱层复核](ROUTES.md#r19) 和 [地震触发与事后研判](ROUTES.md#r20)。
 
+</details>
+
+## 按工况找数据
+
 <a name="van"></a>
 
-## 01　Vänersborg · 在役异常
+<details>
+<summary><strong>01　Vänersborg</strong>　·　在役异常</summary>
 
 [瑞典钢桥监测](https://zenodo.org/records/8300495) · [布点论文](https://doi.org/10.1016/j.dib.2023.109729)
 
@@ -60,9 +47,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=van) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="hell"></a>
 
-## 02　Hell Bridge · 受控损伤
+<details>
+<summary><strong>02　Hell Bridge</strong>　·　受控损伤</summary>
 
 [Hell Bridge 试验场](https://zenodo.org/records/14632942) · [试验场](https://www.ntnu.edu/kt/hell-test-arena) · [尺寸](https://link.springer.com/article/10.1007/s13349-025-01035-4) · [测点图](https://link.springer.com/article/10.1007/s13349-021-00530-8)
 
@@ -77,9 +67,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=hell) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="galena"></a>
 
-## 03　Galena Creek · 工程报告
+<details>
+<summary><strong>03　Galena Creek</strong>　·　工程报告</summary>
 
 [Galena Creek 监测系统](https://rosap.ntl.bts.gov/view/dot/64360)
 
@@ -94,9 +87,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=galena) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="q235"></a>
 
-## 04　6 米钢桁架 · 模型试验
+<details>
+<summary><strong>04　6 米钢桁架</strong>　·　模型试验</summary>
 
 [6 米钢桁架振动基准](https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset)
 
@@ -111,9 +107,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=q235) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="munich"></a>
 
-## 05　Munich 试验桥 · 荷载试验
+<details>
+<summary><strong>05　Munich 试验桥</strong>　·　荷载试验</summary>
 
 [Munich 试验桥样例](https://github.com/imcs-compsim/munich-bridge-data)
 
@@ -128,9 +127,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=munich) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="sdnet"></a>
 
-## 06　SDNET2021 · 现场无损检测
+<details>
+<summary><strong>06　SDNET2021</strong>　·　现场无损检测</summary>
 
 [SDNET2021](https://commons.und.edu/data/19/) · [预处理子集](https://github.com/ehoxha91/impact_echo_datasets) · [方法报告](https://rosap.ntl.bts.gov/view/dot/54794)
 
@@ -145,9 +147,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=sdnet) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="rt345"></a>
 
-## 07　Route 345 · 受控损伤
+<details>
+<summary><strong>07　Route 345</strong>　·　受控损伤</summary>
 
 [钢纵梁桥静动载试验](https://zenodo.org/records/15497673)
 
@@ -162,9 +167,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=rt345) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="z24"></a>
 
-## 08　Z24 · 受控损伤
+<details>
+<summary><strong>08　Z24</strong>　·　受控损伤</summary>
 
 [Z24 桥试验](https://bwk.kuleuven.be/bwm/z24)
 
@@ -179,9 +187,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=z24) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="kw51"></a>
 
-## 09　KW51 · 运营与加固
+<details>
+<summary><strong>09　KW51</strong>　·　运营与加固</summary>
 
 [KW51 铁路桥监测](https://zenodo.org/records/3745914) · [测点布置](https://bwk.kuleuven.be/bwm/kw51) · [同桥有限元模型](https://zenodo.org/records/17366772) · [统计复算](https://github.com/wittenberg/CAFDA-SHM_code)
 
@@ -196,9 +207,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=kw51) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="openload"></a>
 
-## 10　openLAB · 加载 · 受控损伤
+<details>
+<summary><strong>10　openLAB · 加载</strong>　·　受控损伤</summary>
 
 [openLAB 损伤加载](https://zenodo.org/records/18546379)
 
@@ -213,9 +227,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=openload) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="box"></a>
 
-## 11　混凝土箱梁 · 荷载试验
+<details>
+<summary><strong>11　混凝土箱梁</strong>　·　荷载试验</summary>
 
 [混凝土箱梁桥荷载试验](https://zenodo.org/records/18860209)
 
@@ -230,9 +247,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=box) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="berg"></a>
 
-## 12　Bergsøysund · 环境响应
+<details>
+<summary><strong>12　Bergsøysund</strong>　·　环境响应</summary>
 
 [Bergsøysund 浮桥](https://zenodo.org/records/8051201) · [布点与浮箱](https://www.ntnu.edu/kt/research/dynamics/monitoring/bergsoysund)
 
@@ -247,9 +267,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=berg) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="gjem"></a>
 
-## 13　Gjemnessund · 环境响应
+<details>
+<summary><strong>13　Gjemnessund</strong>　·　环境响应</summary>
 
 [Gjemnessund 桥](https://zenodo.org/records/5979695) · [仪器与位置](https://www.ntnu.edu/kt/research/dynamics/monitoring/gjemnessund)
 
@@ -264,9 +287,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=gjem) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="flood"></a>
 
-## 14　FLOOD-SHAB · 环境响应
+<details>
+<summary><strong>14　FLOOD-SHAB</strong>　·　环境响应</summary>
 
 [FLOOD-SHAB 斜拉桥](https://zenodo.org/records/20443860)
 
@@ -281,9 +307,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=flood) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="early"></a>
 
-## 15　openLAB · 早龄期 · 施工监测
+<details>
+<summary><strong>15　openLAB · 早龄期</strong>　·　施工监测</summary>
 
 [openLAB 混凝土硬化](https://zenodo.org/records/12735389)
 
@@ -298,9 +327,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=early) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="truss"></a>
 
-## 16　缩尺钢桁架 · 缩尺试验
+<details>
+<summary><strong>16　缩尺钢桁架</strong>　·　缩尺试验</summary>
 
 [钢桁架缩尺试验](https://zenodo.org/records/15658671)
 
@@ -315,9 +347,12 @@
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=truss) · [回目录 ↑](#按工况找数据)
 
+</details>
+
 <a name="history"></a>
 
-## 17　历史连续倒塌 · 案例汇编
+<details>
+<summary><strong>17　历史连续倒塌</strong>　·　案例汇编</summary>
 
 [桁架桥连续倒塌案例库](https://zenodo.org/records/8154618)
 
@@ -331,3 +366,5 @@
 | 不能据此推断 | 案例条目不能冒充传感器波形、独立负例或总体暴露量，不能据此估算漏报率或事故率。 |
 
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=history) · [回目录 ↑](#按工况找数据)
+
+</details>
