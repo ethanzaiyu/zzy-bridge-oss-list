@@ -144,6 +144,7 @@ function changePair(i,id){
  else pairIDs[i]=id
  setURL();paintPairs();paintBank()
 }
+const chapterLinks=()=>data.chapters.map(c=>link(c.url,c.name+' · PDF '+c.page+' 页')).join('　')
 const sources=b=>lit(b.tag,true)+link(byName.get(b.name).url,'主记录')+b.refs.map(([label,u])=>link(u,label)).join('')
 function selector(i){
  return '<label><strong>'+(i?'B':'A')+'</strong><select id="side'+i+'" aria-label="选择档案 '+(i?'B':'A')+'">'+studies.map(b=>'<option value="'+b.id+'"'+(b.id===pairIDs[i]?' selected':'')+'>'+esc(b.title)+'</option>').join('')+'</select></label>'
@@ -159,7 +160,7 @@ function filterStudies(){
 }
 function paintBank(){
  const list=filterStudies()
- $('libraryCount').textContent='全部档案 · '+list.length+' / '+studies.length
+ $('libraryCount').textContent='档案检索 · '+list.length+' / '+studies.length
  $('bank').innerHTML=list.map(b=>'<article class="bcard"><h3>'+link(byName.get(b.name).url,b.title)+star(b.name)+'</h3><p>'+esc(b.task)+'</p><div class="brow">'+[0,1].map(i=>'<button data-side="'+i+'" data-study="'+b.id+'" aria-pressed="'+(pairIDs[i]===b.id)+'" aria-label="'+esc(b.title)+' 放到 '+(i?'B':'A')+'">'+(pairIDs[i]===b.id?'已选 ':'放到 ')+(i?'B':'A')+'</button>').join('')+'<small>'+esc(b.tag)+'</small></div></article>').join('')||'<p class="note">无匹配档案。试试“加速度”“应变”或清除筛选。</p>'
 }
 function showStudies(out){
@@ -168,7 +169,7 @@ function showStudies(out){
  '<div class="pairs" id="pairs" aria-live="polite"></div>'+
  '<div class="bsmall">'+esc(data.studyNotes[1])+' '+esc(data.studyNotes[3])+'</div>'+
  '<div class="line blib"><h2 id="libraryCount" aria-live="polite"></h2><div class="row"><input id="studyQuery" type="search" placeholder="搜桥型、测点或工况" aria-label="搜索档案"><select id="studyTag" aria-label="按证据类型筛选">'+opts([...new Set(studies.map(b=>b.tag))].map(t=>[t,t]),'全部证据类型')+'</select></div></div><div class="bank" id="bank"></div>'+
- '<details class="sheet"><summary>布点核查表 · '+data.fieldRows.length+' 个填写项</summary><p>在本地填写。逐通道记录来源、存疑项和适用范围，保留原始文件。'+esc(data.studyNotes[2])+'</p>'+data.fieldRows.map(([g,t,detail])=>'<p><strong>'+esc(g)+' / '+esc(t)+'</strong>'+esc(detail)+'</p>').join('')+'<button data-sheet>下载空表 CSV</button></details>'
+ '<details class="sheet"><summary>布点核查表 · '+data.fieldRows.length+' 个填写项</summary><p>'+link(byName.get('LTBP 现场研究规程').url,'LTBP 官方馆藏')+'　'+chapterLinks()+'</p><p>在本地填写。逐通道记录来源、存疑项和适用范围，保留原始文件。'+esc(data.studyNotes[2])+'</p>'+data.fieldRows.map(([g,t,detail])=>'<p><strong>'+esc(g)+' / '+esc(t)+'</strong>'+esc(detail)+'</p>').join('')+'<button data-sheet>下载空表 CSV</button></details>'
  $('studyQuery').value=studyQuery;$('studyTag').value=studyTag
  $('studyQuery').oninput=e=>{studyQuery=e.target.value;paintBank()}
  $('studyTag').onchange=e=>{studyTag=e.target.value;paintBank()}
@@ -196,6 +197,7 @@ function tile(t){
  return '<article class="tile"><div class="line"><div class="source"><i>'+idx(g.i+1)+'</i>'+esc(g.name)+'</div>'+star(t.name)+'</div><h3>'+link(t.url,t.name)+'</h3><p>'+esc(t.use)+'</p><div class="row tags">'+
  [...t.mode].map(m=>lit(modes[m],m==='P')).join('')+(t.compare?lit('对照 '+t.compare):'')+(t.archived?warn('已归档'):'')+(t.special?warn('核对许可'):'')+(t.check==='索引'?warn('索引核对'):'')+(t.kind==='在线资源'?lit('在线'):'')+
  '</div>'+(studyByName.has(t.name)?'<button class="atlasStudy" data-openstudy="'+studyByName.get(t.name).id+'">查看档案与对比 →</button>':'')+'<details><summary>'+(cmd?'安装命令与来源':'来源与使用说明')+'</summary><p>'+esc(t.kind)+' · '+statusName[t.check]+'</p><p class="row">'+link(t.url,'打开上游')+(t.guide?link(t.guide,'官方说明'):'')+(t.terms?link(t.terms,t.license==='见原文'?'条款原文':t.license):esc(t.license))+'</p>'+
+ (t.name==='LTBP 现场研究规程'?'<p>'+chapterLinks()+'</p>':'')+
  (t.note?'<p class="hint">'+esc(t.note)+'</p>':'')+
  (cmd?'<code>'+esc(cmd)+'</code><div class="row"><button class="mini" data-cmd="'+esc(cmd)+'">复制命令</button>'+link(t.package||t.url,'PyPI')+'</div><p>请在独立环境核对依赖和系统支持。该命令只安装所列包。</p>':'')+
  (t.compare?'<p>仅对照所列功能，先用已知算例检查结果和交换格式。</p>':'')+'</details></article>'

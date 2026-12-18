@@ -380,6 +380,18 @@
    "terms": "https://github.com/openmodal/OpenModal/blob/master/LICENSE"
   },
   {
+   "name": "CAFDA-SHM",
+   "group": "shm",
+   "kind": "示例与原型",
+   "mode": "C",
+   "use": "用 R 与 Quarto 复算 KW51 桥模态频率的协变量调整与函数型数据分析",
+   "note": "核对 Mode06 对应关系，保留数据提取脚本、包版本和中间结果",
+   "license": "MIT",
+   "url": "https://github.com/wittenberg/CAFDA-SHM_code",
+   "check": "仓库",
+   "terms": "https://github.com/wittenberg/CAFDA-SHM_code/blob/main/LICENSE"
+  },
+  {
    "name": "PySensors",
    "group": "placement",
    "kind": "软件与库",
@@ -560,26 +572,38 @@
    "package": "https://pypi.org/project/mcap/"
   },
   {
-   "name": "LTBP 构件编号",
+   "name": "LTBP 现场研究规程",
    "group": "placement",
    "kind": "在线资源",
    "mode": "W",
-   "use": "按结构分段、构件编号定位测点，区分桥面和其他构件的位置描述",
-   "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/024.cfm",
-   "check": "索引",
+   "use": "查构件编号、测量局部原点、冲击回波方法。专题附三个章节的 PDF 页码直达链接",
+   "note": "FHWA-HRT-16-007，2016 年第 1 版。用于研究设计，实际项目另核适用规范",
+   "url": "https://rosap.ntl.bts.gov/view/dot/35722",
+   "check": "页面",
    "license": "访问条款",
-   "note": "FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范"
+   "alias": "LTBP 构件编号 LTBP 局部坐标 LTBP 冲击回波 FLD-OP-SC-002 FLD-OP-SC-003 FLD-DC-NDE-004"
   },
   {
-   "name": "LTBP 局部坐标",
+   "name": "康涅狄格州桥梁长期监测",
    "group": "placement",
    "kind": "在线资源",
    "mode": "W",
-   "use": "给梁、墩和其他桥梁构件定义测点局部原点，留存坐标与朝向",
-   "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/025.cfm",
-   "check": "索引",
-   "license": "访问条款",
-   "note": "FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范"
+   "use": "参照监测网络的长期运行经验，编写传感器数据格式、噪声与校验要求",
+   "note": "第 7 卷为系统设计与数据规格研究报告",
+   "url": "https://rosap.ntl.bts.gov/view/dot/28410",
+   "check": "页面",
+   "license": "访问条款"
+  },
+  {
+   "name": "Galena Creek 监测系统",
+   "group": "placement",
+   "kind": "在线资源",
+   "mode": "W",
+   "use": "查阅在役桥梁地震监测、辅助传感与事件报告的实桥布设案例",
+   "note": "报告含传感器布置与安装说明，未将其视为可下载的地震实测波形集",
+   "url": "https://rosap.ntl.bts.gov/view/dot/64360",
+   "check": "页面",
+   "license": "访问条款"
   },
   {
    "name": "ruptures",
@@ -1785,15 +1809,73 @@
    "terms": "https://github.com/gimli-org/pyGIMLi/blob/main/LICENSE.md"
   },
   {
-   "name": "LTBP 冲击回波",
+   "name": "加铺层桥面板无损检测",
    "group": "inspect",
    "kind": "在线资源",
    "mode": "W",
-   "use": "按桥面网格记录冲击回波检测点，复查疑似脱空位置并与其他检测结果对照",
-   "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/036.cfm",
-   "check": "索引",
+   "use": "比较有加铺层的混凝土桥面板在实验室与现场条件下的检测方法适用性",
+   "note": "FHWA-HRT-21-023",
+   "url": "https://rosap.ntl.bts.gov/view/dot/54794",
+   "check": "页面",
+   "license": "访问条款"
+  },
+  {
+   "name": "无损检测与桥面板性能",
+   "group": "inspect",
+   "kind": "在线资源",
+   "mode": "W",
+   "use": "用加速试验中的多期检测结果考察病害指标与桥面板性能变化的对应关系",
+   "note": "FHWA-HRT-25-029，试件研究须与实桥验证区分",
+   "url": "https://rosap.ntl.bts.gov/view/dot/79833",
+   "check": "页面",
+   "license": "访问条款"
+  },
+  {
+   "name": "桥面养护与检测方法选择",
+   "group": "inspect",
+   "kind": "在线资源",
+   "mode": "W",
+   "use": "按桥面、铺装和劣化类型选择无损检测技术，梳理检测结果对养护判断的支持程度",
+   "note": "FHWA-HRT-25-009",
+   "url": "https://rosap.ntl.bts.gov/view/dot/79051",
+   "check": "页面",
+   "license": "访问条款"
+  },
+  {
+   "name": "SDNET2021",
+   "group": "inspect",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "五座在役桥面板的红外、探地雷达与冲击回波标注，用于跨桥脱层识别和多模态对照",
+   "note": "保留桥号、空间分区与真值地图，避免同一位置的不同模态落入训练和测试两侧",
+   "url": "https://commons.und.edu/data/19/",
    "license": "访问条款",
-   "note": "FHWA LTBP 研究规程 2016 版，供方法参考。项目须另核适用规范"
+   "check": "页面",
+   "alias": "无人机 GPR IRT IE 混凝土 脱空 桥面板无损检测"
+  },
+  {
+   "name": "CHARISMA",
+   "group": "inspect",
+   "kind": "示例与原型",
+   "mode": "P",
+   "use": "查找桥面冲击回波、超声等无损检测示例，评估多源传感结果与基础设施模型的关联",
+   "note": "各研究子项目的数据、脚本和依赖需分别核对",
+   "license": "CC0-1.0",
+   "url": "https://github.com/TFHRCFASTNDElab/CHARISMA",
+   "check": "仓库",
+   "terms": "https://github.com/TFHRCFASTNDElab/CHARISMA/blob/main/LICENSE"
+  },
+  {
+   "name": "冲击回波预处理数据",
+   "group": "inspect",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "比较 CCNY 未标注信号与 SDNET2021 预处理样本，检查裁剪和上采样对频谱的影响",
+   "note": "CCNY 子集不带真值。不要把处理后的 SDNET2021 和原始样本当作独立外部验证集",
+   "license": "待核",
+   "url": "https://github.com/ehoxha91/impact_echo_datasets",
+   "check": "仓库",
+   "special": true
   },
   {
    "name": "COLMAP",
@@ -3402,6 +3484,18 @@
    "special": true
   },
   {
+   "name": "Camber",
+   "group": "iot",
+   "kind": "软件与库",
+   "mode": "GA",
+   "use": "导入桥梁多通道 CSV，管理资产与传感器，查看时频图、阈值状态和地图",
+   "note": "原名 BridgeQ。先用内置样例测试，平台阈值功能不代表工程预警已经验证",
+   "license": "AGPL-3.0",
+   "url": "https://github.com/vukovicvl/camber",
+   "check": "仓库",
+   "terms": "https://github.com/vukovicvl/camber/blob/main/LICENSE"
+  },
+  {
    "name": "NumPy",
    "group": "science",
    "kind": "软件与库",
@@ -4846,7 +4940,7 @@
    "mode": "D",
    "use": "对比不同损伤阶段的激振与振动速度，按轨道车辆位置区分通过事件",
    "url": "https://zenodo.org/records/18546379",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款"
   },
   {
@@ -4856,7 +4950,7 @@
    "mode": "D",
    "use": "跟踪施工期温度和加速度，研究早龄期混凝土动力特性演变",
    "url": "https://zenodo.org/records/12735389",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款",
    "note": "公开上传部分为 49 天，不能按整个施工期连续数据使用"
   },
@@ -4867,7 +4961,7 @@
    "mode": "D",
    "use": "对齐水文事件、索力和模态指标，识别环境扰动和缺测",
    "url": "https://zenodo.org/records/20443860",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款",
    "note": "约半小时一条特征记录，不含原始加速度时程。水位是上游代理量"
   },
@@ -4878,7 +4972,7 @@
    "mode": "D",
    "use": "根据缩尺试件的应变与位移比较不同构件缺失后的传力变化",
    "url": "https://zenodo.org/records/15658671",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款",
    "note": "属于实验室数据，外推前核查相似准则、支承和加载条件"
   },
@@ -4889,9 +4983,34 @@
    "mode": "D",
    "use": "按桥型、初始损伤、破坏传播与后果检索历史案例，建立待验证的场景集合",
    "url": "https://zenodo.org/records/8154618",
-   "check": "索引",
+   "check": "页面",
    "license": "访问条款",
    "note": "案例字段不提供可直接标定触发阈值的同步传感器波形"
+  },
+  {
+   "name": "6 米钢桁架振动基准",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "D",
+   "use": "Q235 简支桁架模型。比较激振器与两轴车下 16 个结构状态的加速度或位移",
+   "note": "数据下载位于仓库说明，仓库许可与外部数据使用条件分别核对",
+   "license": "Apache-2.0",
+   "url": "https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset",
+   "check": "仓库",
+   "terms": "https://github.com/HuapingWan/Truss-Bridge-Model-Vibration-Benchmark-Dataset/blob/main/LICENSE",
+   "special": true
+  },
+  {
+   "name": "Munich 试验桥样例",
+   "group": "data",
+   "kind": "数据与算例",
+   "mode": "DPM",
+   "use": "复现一次加载试验的加速度、应变、力和倾角时程，用 Python 或 MATLAB 核对读数",
+   "note": "仓库只含一组样例，完整数据另向作者申请",
+   "license": "MIT",
+   "url": "https://github.com/imcs-compsim/munich-bridge-data",
+   "check": "仓库",
+   "terms": "https://github.com/imcs-compsim/munich-bridge-data/blob/main/LICENSE"
   },
   {
    "name": "CODEBRIM",
@@ -5291,6 +5410,36 @@
    "inputs": "准备通道表、源时钟、触发接线图、量程、采样率、时区和公共脉冲记录。对 XDF 与 TDMS 分别使用对应读取器。",
    "method": "保留原始时间戳，先查重复、缺口、乱序和饱和，再用共同事件估计各设备时间偏移及漂移。重采样前检查抗混叠滤波，另存处理参数和有效区间。",
    "check": "用未参与校正的同步脉冲复核残差，按通道给出偏差分布、丢样数和时钟重启记录。时间不确定度大于待比较时差时，不推断响应先后。"
+  },
+  {
+   "title": "多源检测与桥面脱层复核",
+   "group": "inspect",
+   "tools": [
+    "SDNET2021",
+    "冲击回波预处理数据",
+    "CHARISMA",
+    "LTBP 现场研究规程",
+    "加铺层桥面板无损检测",
+    "桥面养护与检测方法选择"
+   ],
+   "inputs": "准备桥面坐标系、检测网格、现场真值来源和修补范围，保留桥号、时间和测试方法。",
+   "method": "先统一红外图、雷达剖面和冲击回波测点的空间定位。留出整座桥，在其余桥上分别训练单模态和融合模型。对预处理数据按原桥号与位置查重。",
+   "check": "逐桥给出混淆矩阵、不同深度的漏检和定位偏差。单列坐标对不齐与缺测区域。若加铺层与训练样本条件不同，另行验证。"
+  },
+  {
+   "title": "地震触发与事后研判记录",
+   "group": "placement",
+   "tools": [
+    "Galena Creek 监测系统",
+    "康涅狄格州桥梁长期监测",
+    "LTBP 现场研究规程",
+    "PEER NGA-West2",
+    "OpenSeesPy",
+    "Camber"
+   ],
+   "inputs": "准备构件和测轴映射、支座和基础资料、台站信息、触发日志与授权范围。公开报告仅用作系统设计参考。",
+   "method": "区分自由场地震输入、结构响应和平台事件。先通过独立记录检查时钟、量程和方向，用明确标注的仿真演练数据接入，再用已知事件复核报告。",
+   "check": "报告本地触发、网关接收和平台显示的时间差，逐项说明数据质量、未覆盖测点和模型假设。自动报告供专业复核，不自动给出通行结论。"
   }
  ],
  "focus": [
@@ -5391,6 +5540,67 @@
    ]
   },
   {
+   "id": "galena",
+   "title": "Galena Creek",
+   "tag": "工程报告",
+   "name": "Galena Creek 监测系统",
+   "structure": "美国内华达州，两幅七跨钢筋混凝土双室箱梁桥，每幅长 526.2 m。第三跨长 210 m，由钢筋混凝土拱支承。第 2、4 跨设带弹性支承的铰。",
+   "event": "报告记录北行桥地震监测与辅助监测系统，兼顾车辆、风和温度响应。",
+   "sensors": "15 个位置布设 33 个单轴加速度计，覆盖墩顶、墩底、拱及上部结构。另设三轴地震仪，以及温度、风、位移和倾角监测。",
+   "signal": "报告第 3 章含布置图与安装说明。查表 3-1 核对通道和轴向。当前入口提供技术报告，未核到可供回放的原始事件包。",
+   "task": "参考同一位置配置多测轴的做法，区分单轴故障与整点通信故障，设计震后事件报告。",
+   "limit": "15 个位置与 33 个加速度计口径不同。该桥的通道配置和触发规则不能直接套用到其他桥梁。",
+   "refs": []
+  },
+  {
+   "id": "q235",
+   "title": "6 米钢桁架",
+   "tag": "模型试验",
+   "name": "6 米钢桁架振动基准",
+   "structure": "Q235 钢桁架模型，主跨 6.0 m、两侧各 0.7 m，主跨简支，杆件采用螺栓连接。",
+   "event": "1 组基准和 15 组竖杆截面变化工况。分别有白噪声激振和三种车重的双轴模型车通过试验。",
+   "sensors": "12 个加速度计、5 个位移传感器。不同激励模式下的实录通道不同，按仓库布点图定位。",
+   "signal": "采样率 512 Hz。激振试验记录 512 s 加速度，过车试验记录 40 s 加速度及位移。按仓库说明访问外部文件。",
+   "task": "在一种激励下选点，留出另一种激励复核。相同通道预算下比较异常定位与位移重构。",
+   "limit": "截面变化属于受控模拟损伤。模型车和试件的响应幅值、频率及触发时间不能直接换算到在役实桥。",
+   "refs": []
+  },
+  {
+   "id": "munich",
+   "title": "Munich 试验桥",
+   "tag": "荷载试验",
+   "name": "Munich 试验桥样例",
+   "structure": "慕尼黑试验桥。入口提供小样本及可视化程序，几何、边界与测轴需按原文和数据字段核对。",
+   "event": "仓库附 2022 年 4 月 11 日的一次加载试验样本。",
+   "sensors": "样本覆盖加速度、应变、力、倾角四类传感器。",
+   "signal": "样本采样率 100 Hz。附 Python 与 MATLAB 例程，约 3 TB 全量数据需向作者申请。",
+   "task": "复现各类通道读取和绘图，核查量纲、符号与时间轴，为台架数据导入做准备。",
+   "limit": "单次加载无法评估长期漂移或跨季节误报率。仓库公开不表示全量观测已随代码发布。",
+   "refs": []
+  },
+  {
+   "id": "sdnet",
+   "title": "SDNET2021",
+   "tag": "现场无损检测",
+   "name": "SDNET2021",
+   "structure": "美国北达科他州 Grand Forks 五座在役混凝土桥面板。按桥号和空间位置管理样本。",
+   "event": "2020 年夏现场检测。按现场凿除范围建立无脱层、上层钢筋网上方脱层及下方脱层三类真值。",
+   "sensors": "冲击回波、探地雷达和红外热成像结合标注地图。先核对不同测线的方向与空间坐标。",
+   "signal": "1,936 条标注冲击回波信号与 5 幅标注红外拼接图，另有标注雷达信号。注意区分原始数据与后续裁剪、上采样子集。",
+   "task": "按整座桥留出，比较单一检测方法与多源融合对不同深度脱层的识别能力。",
+   "limit": "同一桥面的相邻像素与测点不能算独立桥样本。局部缺陷图不能直接给出全桥承载力或失效时间。",
+   "refs": [
+    [
+     "预处理子集",
+     "https://github.com/ehoxha91/impact_echo_datasets"
+    ],
+    [
+     "方法报告",
+     "https://rosap.ntl.bts.gov/view/dot/54794"
+    ]
+   ]
+  },
+  {
    "id": "rt345",
    "title": "Route 345",
    "tag": "受控损伤",
@@ -5435,6 +5645,10 @@
     [
      "同桥有限元模型",
      "https://zenodo.org/records/17366772"
+    ],
+    [
+     "统计复算",
+     "https://github.com/wittenberg/CAFDA-SHM_code"
     ]
    ]
   },
@@ -5685,8 +5899,28 @@
  ],
  "studyNotes": [
   "先看记录粒度。波形、降采样文件、半小时特征和事故条目回答的问题不同。",
-  "只整理发布方说明与论文。未查到的材料参数、土层、支座刚度、间隙和接触条件一律留待核实，不能默认取零。",
+  "依据发布方说明、报告与论文整理。未核实的土层、材料参数、支座刚度和接触条件不能默认取零。",
   "按桥梁、独立事件或试次留出测试数据。若缺少独立真值或同步时标，报告缺口，暂不估算触发提前量。",
   "本专题用于筛选研究证据，不能单独决定实桥安装位置、报警阈值或安全结论。"
+ ],
+ "chapters": [
+  {
+   "name": "构件编号",
+   "code": "FLD-OP-SC-002",
+   "page": 141,
+   "url": "https://rosap.ntl.bts.gov/view/dot/35722/dot_35722_DS1.pdf#page=141"
+  },
+  {
+   "name": "局部坐标",
+   "code": "FLD-OP-SC-003",
+   "page": 147,
+   "url": "https://rosap.ntl.bts.gov/view/dot/35722/dot_35722_DS1.pdf#page=147"
+  },
+  {
+   "name": "冲击回波",
+   "code": "FLD-DC-NDE-004",
+   "page": 211,
+   "url": "https://rosap.ntl.bts.gov/view/dot/35722/dot_35722_DS1.pdf#page=211"
+  }
  ]
 }

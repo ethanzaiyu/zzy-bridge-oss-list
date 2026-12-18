@@ -34,7 +34,7 @@ fields=data['studyFields']
 studied={b['name']:b['id'] for b in studies}
 assert len(studies)==len(studied)==len({b['id'] for b in studies})
 for b in studies:
- assert b['name'] in by and by[b['name']]['kind']=='数据与算例'
+ assert b['name'] in by and by[b['name']]['kind'] in ('数据与算例','在线资源')
  assert re.fullmatch(r'[a-z][a-z0-9-]*',b['id'])
  assert all(b[k].strip() for k in fields)
  for title,src in b['refs']:
@@ -50,6 +50,8 @@ def output(path,text):
 def listing(t):
  n=link(t['name']);op=interfaces(t)
  more=[]
+ if t['name']=='LTBP 现场研究规程':
+  more.extend(f'[{c["name"]} P{c["page"]}]({c["url"]})' for c in data['chapters'])
  if t['name'] in studied:more.append('[研究档案](BRIDGES.md#'+studied[t['name']]+')')
  if t.get('archived'):more.append('**已归档**')
  if t['check']=='索引':more.append('索引核对')
@@ -90,6 +92,7 @@ def renderMD():
 
 | 现在要回答的问题 | 先看哪些数据 | 关键区别 |
 | --- | --- | --- |
+| 加速度计数量与安装位置怎样区分？ | [Galena Creek 和 6 米钢桁架]({weburl}#view=bridges&left=galena&right=q235) | 实桥系统设计和模型试验通道需分开核对 |
 | 能否在不同试次识别损伤？ | [Hell Bridge 和 Route 345]({weburl}#view=bridges&left=hell&right=rt345) | 激振、车辆通过、静载需分别标注 |
 | 异常源于环境还是结构变化？ | [Vänersborg 和 KW51]({weburl}#view=bridges&left=van&right=kw51) | 经核实的断裂和计划内加固需要不同标签 |
 | 这些数据能验证瞬时触发吗？ | [openLAB 和 FLOOD-SHAB]({weburl}#view=bridges&left=openload&right=flood) | 时程与半小时特征的时间分辨率不同 |
@@ -130,15 +133,16 @@ def renderMD():
 def renderStudies():
  s=['# 桥梁监测与试验档案','',
     f'[并排比较]({weburl}#view=bridges) · [返回图谱](README.md) · [全部档案 CSV](data/bridges.csv) · [布点核查表](data/field-template.csv)','',
-    '按证据类型选数据。这里收录在役监测、受控试验、缩尺试件与历史案例，同一座桥可以有多个研究阶段。主记录和补充材料均可直接打开。','']
+    '按证据类型选数据。这里收录在役监测、受控试验、模型试件、现场检测、工程报告与历史案例，同一座桥可以有多个研究阶段。主记录和补充材料均可直接打开。','']
  s.extend('- '+note for note in data['studyNotes'])
  s.extend(['','## 按工况找数据','','| 档案 | 证据类型 | 适合回答的问题 |','| --- | --- | --- |'])
  for b in studies:
   s.append(f'| [{b["title"]}](#{b["id"]}) | {b["tag"]} | {b["task"]} |')
  s.extend(['','## 布点核查表','',
  '复制 [空白记录表](data/field-template.csv)，每份记录对应一个工况和一组通道。不同构件和测轴逐项增加通道行，关键参数标明资料页码或文件编号。先登记证据类型，缺项填“待核”，不在公开仓库填写现场信息。','',
- '参考 '+ ' · '.join(link(n) for n in ['LTBP 构件编号','LTBP 局部坐标'])+'。这份表是研究记录建议，工程项目另核适用标准。','',
- '两条配套路线见 [报警器选点与盲测](ROUTES.md#r17) 和 [多源采集与时间对齐](ROUTES.md#r18)。'])
+ '参见 '+link('LTBP 现场研究规程')+'（2016 年版）。下列链接按官方馆藏 PDF 页序定位，阅读器忽略页码时可在文件内搜索章节编号。工程项目另核适用标准。','',
+ *[f'- [{c["name"]} · PDF 第 {c["page"]} 页]({c["url"]})　`{c["code"]}`' for c in data['chapters']],'',
+ '配套路线包括 [报警器选点与盲测](ROUTES.md#r17)、[多源采集与时间对齐](ROUTES.md#r18)、[多源检测与桥面脱层复核](ROUTES.md#r19) 和 [地震触发与事后研判](ROUTES.md#r20)。'])
  for i,b in enumerate(studies,1):
   n=b['name']
   links=[link(n)]+[f'[{title}]({src})' for title,src in b['refs']]
