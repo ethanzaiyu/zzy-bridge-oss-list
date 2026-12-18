@@ -1,0 +1,72 @@
+name: Bridge Atlas · 核验与发布
+on:
+  push:
+    branches: [main]
+    paths: ['data/radar.json']
+permissions: {}
+concurrency:
+  group: atlas-radar
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'ethanzaiyu/zzy-bridge-oss-list' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+      - name: 检查输入、重建并测试
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "$BEFORE"
+          test "$(git diff --name-only "$BEFORE" HEAD)" = data/radar.json
+          git diff --exit-code --quiet origin/gh-pages HEAD -- README.md UPDATES.md data/catalog.json data/tools.csv index.html scripts/layout.html assets topics
+          python3 -B scripts/radar.py --apply
+          python3 -B scripts/check.py
+          node scripts/test-ui.cjs
+      - name: 同时更新目录与发布分支
+        id: save
+        run: |
+          set -euo pipefail
+          files=(README.md UPDATES.md data/catalog.json data/tools.csv index.html scripts/layout.html topics)
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then
+            echo "changed=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git diff --exit-code --quiet
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "同步已核实的科研资源 · ${GITHUB_SHA:0:7}"
+          built=$(git rev-parse HEAD)
+          site="$RUNNER_TEMP/atlas-pages"
+          git worktree add --detach "$site" origin/gh-pages
+          git -C "$site" restore --source="$built" --staged --worktree -- "${files[@]}" data/radar.json
+          git -C "$site" commit -m "发布图谱 · ${built:0:7}"
+          page=$(git -C "$site" rev-parse HEAD)
+          git push --atomic origin "$built:refs/heads/main" "$page:refs/heads/gh-pages"
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+      - name: 请求 Pages 构建并核对线上文件
+        if: steps.save.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          rev=$(sha256sum index.html | cut -c1-12)
+          for i in {1..32}; do
+            if curl -fsS --max-time 12 "https://ethanzaiyu.github.io/zzy-bridge-oss-list/?rev=$rev&attempt=$i" -o "$RUNNER_TEMP/site.html" && cmp -s index.html "$RUNNER_TEMP/site.html"; then
+              echo "已核对在线图谱 $rev" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 8
+          done
+          echo "::error::已提交，尚未确认线上图谱版本"
+          exit 1
