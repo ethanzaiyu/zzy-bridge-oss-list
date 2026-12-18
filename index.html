@@ -98,7 +98,7 @@ dialog.wide{width:min(780px,94vw)}dialog::backdrop{background:#0d204d5c;backdrop
  .hero{border-radius:15px;min-height:179px;margin-top:14px}.hero h1{font-size:27px}.heroSearch{max-width:65%}.heroCopy p{font-size:13px;gap:8px}
 }
 @media(max-width:625px){
- .hero{aspect-ratio:auto;min-height:0;padding:19px 15px 14px;gap:17px;background:#112e72}.hero h1{font-size:clamp(21px,5.85vw,30px);font-weight:700;letter-spacing:.01em}.sky{display:none}.sky.phone{display:block}.sky.phone svg{width:auto;height:89%;top:0;transform:none;right:-1px}.sky.phone:after{background:linear-gradient(0deg,#112e72 0%,#173c88d0 11%,transparent 43%),linear-gradient(90deg,#102862 0%,#112f72dc 36%,transparent 72%)}
+ .hero{aspect-ratio:auto;min-height:0;padding:19px 15px 14px;gap:17px;background:#112e72}.hero h1{font-size:clamp(21px,5.85vw,30px);font-weight:700;letter-spacing:.01em}.sky{display:none}.sky.phone{display:block}.sky.phone svg{width:auto;height:89%;top:0;transform:none;right:-1px}.sky.phone:after{background:linear-gradient(0deg,#112e72 0%,#173c88d0 11%,transparent 43%),linear-gradient(90deg,#102862 0%,#112f72ef 39%,#112f7288 55%,transparent 69%)}
  .heroCopy p{font-size:11px;gap:7px;margin-top:6px}.heroCopy i{width:2px;height:2px}.heroSearch{width:100%;max-width:none;gap:7px;height:43px;min-height:43px;padding:4px 5px 4px 12px;margin-top:0;border-radius:10px}.heroSearch .ic{width:18px;height:18px}.heroSearch button{height:34px;min-height:34px;width:37px;border-radius:7px}
  .sectionhead:not(.heading){margin:11px 0 5px}.sectionhead .row{gap:6px}.vline{margin:0 1px}.textlink,.low{font-size:12px}.textlink{gap:4px}.directions{gap:8px}
  .dir{display:flex;text-align:center;align-items:center;justify-content:center;padding:10px 4px 9px;gap:3px}.dir b{font-size:14px}.dir small{font-size:11px}.dir .art{width:44px;height:33px;margin-bottom:1px}
@@ -109,7 +109,25 @@ dialog.wide{width:min(780px,94vw)}dialog::backdrop{background:#0d204d5c;backdrop
  .filterFields select{font-size:14px}
 }
 @media(max-width:383px){
- .wrap{width:calc(100% - 22px)}.hero{padding:16px 12px 12px}.heroSearch input::placeholder{font-size:12px}.board{padding-inline:11px}.switch{gap:11px}.dir b{font-size:13px}.dir{padding-block:8px}.dir .art{height:30px}.chooseBridge .letter{display:none}.twin{padding:9px}.selectors button{padding:6px}.selectors button .ic{display:none}.pick .swatch,.tool .swatch{display:none}.pager select{max-width:89px}.miniTools button{min-width:31px}.foot .row{gap:7px}.foot>span{font-size:10px}.heroCopy p{gap:4px}.topicGrid{grid-template-columns:1fr}
+ .wrap{width:calc(100% - 22px)}.hero{padding:16px 12px 12px}.heroSearch input::placeholder{font-size:12px}.board{padding-inline:11px}.switch{gap:11px}.dir b{font-size:13px}.dir{padding-block:8px}.dir .art{height:30px}.chooseBridge .letter{display:none}.twin{padding:9px}.selectors button{padding:6px}.selectors button .ic{display:none}.pick .swatch,.tool .swatch{display:none}.pager select{max-width:89px}.miniTools button{min-width:31px}.foot .row{gap:7px}.foot>span{font-size:10px}.heroCopy p{gap:4px}.topicGrid:not(#topicList){grid-template-columns:1fr}#topicList .branch{gap:3px;font-size:12px;padding:7px}#topicList .branch small{font-size:10px}
+}
+#pins small{color:var(--muted)}.pinGrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:7px 0 14px}
+.pinGrid button{padding:4px 3px;gap:3px;min-height:34px}
+.name span{min-width:0}.list .name span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:950px){.desk button[data-view=plan]{display:none}.head:has([data-view=plan]) #more{display:inline-flex}.head:has([data-view=plan]) #git{display:none}}
+@media(max-width:760px){
+ .pinGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.compareTabs button:last-child{flex:.72}
+ .grid.list{gap:7px}.grid.list .tool{padding-block:7px}.grid.list .description{-webkit-line-clamp:2;line-height:1.48;margin-top:2px}
+ .grid.list .miniTools button{min-width:36px;height:33px;min-height:33px}
+}
+@media(max-width:760px) and (max-height:740px){
+ .list .miniTools{flex-direction:row}.grid.list .description{-webkit-line-clamp:1}
+ .grid.list .tool{padding-block:6px;gap:5px}.list .swatch{display:none}
+ .heading{margin-top:9px;margin-bottom:7px}.searchbar{margin-bottom:8px}
+}
+@media(max-width:350px){
+ .pinGrid button{font-size:11px}.dir b{font-size:12px}.compareTabs button{font-size:12px}
+ .heroCopy p{font-size:10px}.query input::placeholder{font-size:12px}
 }
 @media print{.bar,#dock,.pager,.searchbar,.controls,button,.foot,.boxnote,.compareTabs,#toTop{display:none!important}body{background:white;color:black}.tool,.twin{break-inside:avoid}.grid{display:block}.tool{margin-bottom:5px}.description{display:block!important}.tool .name:after{content:"  " attr(href);font-size:9pt;word-break:break-all}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
@@ -284,12 +302,19 @@ const tablet=window.matchMedia('(max-width:890px)')
 const simple=(n,d=1)=>Number.isSafeInteger(+n)&&+n>0?+n:d
 const valid=(m,k)=>k&&Object.hasOwn(m,k)
 const homeLink='https://ethanzaiyu.github.io/zzy-bridge-oss-list/'
-let current=[],pageRows=[],pageCount=1,tab='focus',compact=!!restore('compact',true),timer,topicSet,topicSection=0,dialogId='',choosing=0
-let size=[5,10,20].includes(restore('size',0))?restore('size',0):0
+// A narrow screen and a desktop can have different preferences on one device.
+const layoutKey=()=>tablet.matches?'narrow':'wide'
+const layouts={narrow:!!restore('compact-narrow',true),wide:!!restore('compact-wide',false)}
+const sizes=Object.fromEntries(['narrow','wide'].map(k=>{
+ const n=restore('size-'+k,0)
+ return [k,[5,10,20].includes(n)?n:0]
+}))
+let current=[],pageRows=[],pageCount=1,tab='focus',compact=layouts[layoutKey()],timer,topicSet,topicSection=0,dialogId='',choosing=0
+let size=sizes[layoutKey()]
 const perPage=()=>size||(tablet.matches?5:10)
 const defaultState=(view='home')=>({view,query:'',group:'',mode:'',kind:'',flag:'',page:1,left:'galena',right:'q235',part:'base',route:0})
 let state=defaultState()
-const panelNames={base:'桥型与工况',channels:'测点与采样',scope:'适用边界',full:'全部'}
+const panelNames={base:'桥型工况',channels:'测点采样',scope:'适用边界',full:'全部'}
 const toast=message=>{
  clearTimeout(timer);let el=$('toast');($('dialog').open?$('dialog'):$('app')).appendChild(el)
  el.textContent=message;el.hidden=false;timer=setTimeout(()=>el.hidden=true,2100)
@@ -420,7 +445,7 @@ function tile(t){
  let meta='<small>'+esc(labels[t.group]?.[0]||byGroup.get(t.group).name)+'</small><small>'+esc(modeText(t))+'</small>'
  if(t.archived||t.special)meta+='<small class="flag">'+(t.archived?'已归档':'许可提醒')+'</small>'
  if(t.compare)meta+='<small>对照 '+esc(t.compare)+'</small>'
- return '<article class="tool">'+swatch(t.group)+'<div class="core">'+titleLink(t,esc(t.name)+icon('out'),'name')+'<div class="description">'+esc(t.use)+'</div><div class="meta">'+meta+'</div></div><div class="miniTools">'+star(t.name)+'<button class="low" aria-label="'+esc(t.name)+' 详情" data-detail="'+esc(t.name)+'">详情</button></div></article>'
+ return '<article class="tool">'+swatch(t.group)+'<div class="core">'+titleLink(t,'<span>'+esc(t.name)+'</span>'+icon('out'),'name')+'<div class="description">'+esc(t.use)+'</div><div class="meta">'+meta+'</div></div><div class="miniTools">'+star(t.name)+'<button class="low" aria-label="'+esc(t.name)+' 详情" data-detail="'+esc(t.name)+'">详情</button></div></article>'
 }
 function wayRow(r){
  const i=(isPlan()?plans:routes).indexOf(r)+1
@@ -494,11 +519,17 @@ function openRoute(i){
 // Every long subject list is scoped to a picker or a page.
 function startTopics(edit){
  topicSet=fav.slice();topicSection=0
- popup(edit?'edit':'topics',edit?'自定义常用方向':'研究方向','<label class="pickSearch">'+icon('search')+'<input type="search" id="topicQuery" aria-label="搜索方向" placeholder="搜方向、工具或关键词"></label><div id="subnav" class="railTabs"></div><div id="topicList" class="topicGrid"></div><div class="shelf" id="topicFooter"></div>',true)
+ popup(edit?'edit':'topics',edit?'自定义常用方向':'研究方向',(edit?'<div id="pins"></div>':'')+'<label class="pickSearch">'+icon('search')+'<input type="search" id="topicQuery" aria-label="搜索方向" placeholder="搜方向、工具或关键词"></label><div id="subnav" class="railTabs"></div><div id="topicList" class="topicGrid"></div><div class="shelf" id="topicFooter"></div>',true)
  paintTopics()
 }
 function paintTopics(){
  const edit=dialogId==='edit',q=folded($('topicQuery').value.trim())
+ if(edit){
+  $('pins').innerHTML='<small>'+(topicSet.length===6?'点 × 移除一个方向，再从下方补选':'还可添加 '+(6-topicSet.length)+' 个方向')+'</small><div class="pinGrid">'+topicSet.map(k=>{
+   const n=esc(labels[k]?.[0]||byGroup.get(k).name)
+   return '<button class="pill" data-pin="'+k+'" aria-label="移除'+n+'">'+n+icon('close')+'</button>'
+  }).join('')+'</div>'
+ }
  $('subnav').innerHTML=q?'':sections.map(([n],i)=>'<button data-section="'+i+'" class="'+(i===topicSection?'selected':'')+'">'+esc(n)+'</button>').join('')
  let set=sections[topicSection][1].split(' ')
  if(q)set=groups.filter(g=>folded([g.name,g.desc,labels[g.id]?.[0]].join(' ')).includes(q)||items.some(t=>t.group===g.id&&folded([t.name,t.alias].join(' ')).includes(q))).map(g=>g.id)
@@ -648,7 +679,7 @@ document.addEventListener('click',e=>{
   go(n,false)
  }
  else if(d.page)page(+d.page)
- else if(d.density!==undefined){compact=!compact;store('compact',compact);renderResults()}
+ else if(d.density!==undefined){const k=layoutKey();compact=layouts[k]=!compact;store('compact-'+k,compact);renderResults()}
  else if(d.export)exportAs(d.export)
  else if(d.part){state.part=d.part;renderCompare();saveLocation()}
  else if(d.compare){
@@ -665,7 +696,7 @@ document.addEventListener('change',e=>{
  switch(e.target.id){
  case 'size':{
   let start=(state.page-1)*perPage()
-  size=+v;store('size',size);go({...state,page:Math.floor(start/perPage())+1},false);break}
+  const k=layoutKey();size=sizes[k]=+v;store('size-'+k,size);go({...state,page:Math.floor(start/perPage())+1},false);break}
  case 'jump':page(+v);break
  case 'studyTag':paintBank(1);break
  default:if(dialogId==='filters')filterEstimate()
@@ -705,7 +736,16 @@ document.addEventListener('keydown',e=>{
 $('theme').onclick=()=>{const k=document.documentElement.dataset.theme==='dark'?'light':'dark';theme(k);store('theme',k)}
 $('toTop').onclick=toStart
 window.addEventListener('scroll',()=>{$('toTop').hidden=window.scrollY<320},{passive:true})
-for(const mq of [tablet,phone])mq.addEventListener('change',()=>{if(!size)state.page=1;render();saveLocation()})
+function layoutChanged(){
+ const start=(state.page-1)*(size||(tablet.matches?10:5)),k=layoutKey()
+ compact=layouts[k];size=sizes[k]
+ if(!$('catalog').hidden){
+  state.page=Math.floor(start/perPage())+1
+  renderResults();saveLocation(false,0);toStart()
+ }
+}
+tablet.addEventListener('change',layoutChanged)
+phone.addEventListener('change',()=>{if(state.view==='home')renderHome()})
 window.addEventListener('popstate',init)
 window.addEventListener('hashchange',init)
 window.addEventListener('pageshow',e=>{if(e.persisted&&state.view==='home')renderHome()})

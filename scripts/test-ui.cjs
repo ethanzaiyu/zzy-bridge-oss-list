@@ -18,6 +18,15 @@ function tests(){
  assert.equal(($('picks').innerHTML.match(/<article/g)||[]).length,width<=625?3:6)
  assert.equal(($('directions').innerHTML.match(/data-topic=/g)||[]).length,6)
  assert.equal(perPage(),width<=890?5:10)
+ assert.equal(compact,width<=890)
+ view('all');page(width<=890?86:43)
+ let anchor=pageRows[0]
+ tablet.matches=!tablet.matches;layoutChanged()
+ assert(pageRows.includes(anchor));assert.equal(compact,width>890)
+ tablet.matches=!tablet.matches;layoutChanged()
+ assert.equal(compact,width<=890)
+ menu('edit');assert.equal(($('pins').innerHTML.match(/data-pin=/g)||[]).length,6)
+ dismiss()
  for(const v of ['all','ways','focus','datasets','plan']){
   if(v==='plan'&&!plans.length)continue
   view(v)
