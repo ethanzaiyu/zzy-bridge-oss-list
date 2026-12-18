@@ -2,7 +2,7 @@
 
 # 论文、专利与科研 Skills
 
-任务清单、论文预审和交底质量控制　·　13 项
+任务清单、论文预审和交底质量控制　·　14 项
 
 | 资源与入口 | 科研用途与核查线索 |
 | --- | --- |
@@ -19,6 +19,7 @@
 | **[Anthropic Skills](https://github.com/anthropics/skills)**<br>Skills / MCP | 参考文档生成与技能组织方式，逐个子目录检查授权。不同子目录许可可能不同。 <br>条款另核 |
 | **[OpenAI Plugins](https://github.com/openai/plugins)**<br>Skills / MCP | 查阅 Codex 插件与技能示例，原 OpenAI Skills 项目已提示迁移 <br>条款另核 |
 | **[Agent Skills](https://github.com/agentskills/agentskills)**<br>Skills / MCP | 查阅技能文件规范与验证工具，便于维护实验室工作流 <br>[许可](https://github.com/agentskills/agentskills/blob/main/LICENSE) |
+| **[K-Dense Peer Review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md)**<br>Skills / MCP · 命令行 | 在投稿前核查论断、统计与引文，生成结构化审稿草稿。上游注明配套脚本使用 Python 3.11 以上标准库，可本地核查。执行前复核代理网络权限和期刊政策，先以公开样稿试验，保密稿件勿外传。 <br>[许可](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/LICENSE.md) · 2026-12-18 新增 · [Skill 2.4](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/scripts/validate_claim_evidence.py) · [指南](https://github.com/K-Dense-AI/scientific-agent-skills) |
 
 ---
 

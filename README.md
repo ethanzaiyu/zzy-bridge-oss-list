@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/"><strong>打开在线图谱 ↗</strong></a>　·　<a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all">搜索 430 项资源</a>　·　<a href="ROUTES.md">实战路线 20</a>　·　<a href="BRIDGES.md">桥梁档案 17</a>
+  <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/"><strong>打开在线图谱 ↗</strong></a>　·　<a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all">搜索 432 项资源</a>　·　<a href="ROUTES.md">实战路线 20</a>　·　<a href="BRIDGES.md">桥梁档案 17</a>
 </p>
 
 [最近更新 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=updates)　·　[收录记录](UPDATES.md)　·　2026-12-18
@@ -27,12 +27,12 @@
 
 <a name="shm"></a><a name="placement"></a><a name="quality"></a><a name="fatigue"></a><a name="bridge"></a><a name="fem"></a><a name="mesh"></a><a name="wind"></a>
 <details>
-<summary><strong>01　结构与监测</strong>　·　8 个方向　·　111 项</summary>
+<summary><strong>01　结构与监测</strong>　·　8 个方向　·　112 项</summary>
 
 - [结构健康监测与模态](topics/shm.md)　19
 - [布点与同步采集](topics/placement.md)　17
 - [传感器质量与异常](topics/quality.md)　16
-- [疲劳与结构耐久](topics/fatigue.md)　9
+- [疲劳与结构耐久](topics/fatigue.md)　10
 - [桥梁结构与车桥耦合](topics/bridge.md)　17
 - [有限元与多物理场](topics/fem.md)　15
 - [网格与仿真后处理](topics/mesh.md)　9
@@ -68,11 +68,11 @@
 
 <a name="science"></a><a name="inverse"></a><a name="papers"></a><a name="library"></a><a name="write"></a><a name="local"></a><a name="repro"></a>
 <details>
-<summary><strong>04　计算与成果</strong>　·　7 个方向　·　115 项</summary>
+<summary><strong>04　计算与成果</strong>　·　7 个方向　·　116 项</summary>
 
 - [数值计算与统计](topics/science.md)　15
 - [反演、降阶与优化](topics/inverse.md)　24
-- [论文、专利与科研 Skills](topics/papers.md)　13
+- [论文、专利与科研 Skills](topics/papers.md)　14
 - [文献、专利检索与文档解析](topics/library.md)　16
 - [学术绘图与成果输出](topics/write.md)　17
 - [本地 AI 与科研应用](topics/local.md)　17
@@ -93,4 +93,4 @@
 
 [优先试用 20 项](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=focus) · [数据集](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
 
-<sub>初始核对 2026-12-18 · 355 个公开仓库与 75 个网页入口。数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>
+<sub>初始核对 2026-12-18 · 355 个公开仓库与 76 个网页入口。另有 1 个入口仅核对发布方索引，尚未逐页打开。数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>

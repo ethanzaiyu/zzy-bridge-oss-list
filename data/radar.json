@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "op": "add",
+      "name": "钢结构 DFOS 与 DIC 疲劳试验",
+      "url": "https://zenodo.org/records/23033202",
+      "version": "v1 · Zenodo 23033202",
+      "source": "https://doi.org/10.5281/zenodo.23033202",
+      "why": "给分布式光纤和数字图像相关法提供同试件的应变对照，可研究疲劳损伤定位。",
+      "fields": {
+        "group": "fatigue",
+        "kind": "数据与算例",
+        "mode": "D",
+        "use": "用配对的 HDF5 疲劳试验数据对照光纤应变和图像全场变形",
+        "check": "索引",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/",
+        "alias": "DFOS DIC HDF5 Brenner 10.5281/zenodo.23033202 分布式光纤 数字图像相关",
+        "note": "实验室试件数据。按试件编号配对，核对测点坐标、应变单位和循环编号，不能直接推断在役桥梁的报警阈值。"
+      }
+    },
+    {
+      "op": "add",
+      "name": "K-Dense Peer Review",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md",
+      "version": "Skill 2.4",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/scripts/validate_claim_evidence.py",
+      "why": "单独定位到审稿技能及论断与证据校验脚本，可复查稿件中证据不足的结论。",
+      "fields": {
+        "group": "papers",
+        "kind": "技能与连接器",
+        "mode": "KC",
+        "use": "在投稿前核查论断、统计与引文，生成结构化审稿草稿",
+        "check": "页面",
+        "license": "MIT",
+        "terms": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/LICENSE.md",
+        "guide": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "alias": "peer-review SKILL.md 文献核验 论文审查 投稿预审",
+        "note": "上游注明配套脚本使用 Python 3.11 以上标准库，可本地核查。执行前复核代理网络权限和期刊政策，先以公开样稿试验，保密稿件勿外传。"
+      }
+    },
+    {
+      "op": "update",
+      "name": "FDSReader",
+      "url": "https://github.com/FireDynamics/fdsreader",
+      "version": "1.14.0",
+      "source": "https://github.com/FireDynamics/fdsreader/pull/145",
+      "why": "修正障碍物遮罩与单元中心切片的定位。复现旧算例时应重查切片坐标和有效区域。",
+      "fields": {
+        "license": "LGPL-3.0-only",
+        "terms": "https://github.com/FireDynamics/fdsreader/blob/v1.14.0/LICENSE.LESSER",
+        "guide": "https://pypi.org/project/fdsreader/1.14.0/",
+        "note": "该版本要求 Python 3.10 或更高。对照已知几何与定点测值检查后处理，勿把软件修复视为模型验证。"
+      }
+    }
+  ]
+}
