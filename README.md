@@ -11,6 +11,8 @@
 
 [最近更新 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=updates)　·　[收录记录](UPDATES.md)　·　2026-12-18
 
+<sub>交互图谱正在等待所有者设置访问密码。下方分类清单、代码和数据均可公开查阅。</sub>
+
 ## 常用入口
 
 | 研究任务 | 工具清单 | 快速开始 |
@@ -93,4 +95,4 @@
 
 [优先试用 20 项](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=focus) · [数据集](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
 
-<sub>初始核对 2026-12-18 · 355 个公开仓库与 76 个网页入口。另有 1 个入口仅核对发布方索引，尚未逐页打开。数据及模型另核许可。离线使用请下载 HTML 并用浏览器打开。</sub>
+<sub>初始核对 2026-12-18 · 355 个公开仓库与 76 个网页入口。另有 1 个入口仅核对发布方索引，尚未逐页打开。数据及模型另核许可。交互版启用后可下载 HTML 离线解锁。</sub>

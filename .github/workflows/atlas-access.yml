@@ -1,0 +1,100 @@
+name: Bridge Atlas · 设置访问密码
+on:
+  push:
+    branches: [main]
+    paths: ['data/atlas-access.json', 'setup.html', 'assets/setup.js', 'assets/lock-client.js', 'assets/lock.html', 'scripts/lock.cjs', 'scripts/test-access.py', '.github/workflows/atlas-access.yml']
+permissions: {}
+concurrency:
+  group: atlas-radar
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.repository == 'ethanzaiyu/zzy-bridge-oss-list' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      configured: ${{ steps.mode.outputs.configured }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: 判断是否收到密码配置
+        id: mode
+        run: |
+          if test -f data/atlas-access.json; then
+            echo 'configured=yes' >> "$GITHUB_OUTPUT"
+          else
+            echo 'configured=no' >> "$GITHUB_OUTPUT"
+          fi
+      - name: 使用临时密码测试设置、解锁与更新
+        if: steps.mode.outputs.configured == 'no'
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/browser-tools"
+          "$RUNNER_TEMP/browser-tools/bin/python" -m pip install -q --disable-pip-version-check playwright==1.56.0
+          "$RUNNER_TEMP/browser-tools/bin/python" -B scripts/test-access.py
+  publish:
+    needs: check
+    if: needs.check.outputs.configured == 'yes' && github.repository == 'ethanzaiyu/zzy-bridge-oss-list' && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+      - name: 检查所有者提交的加密配置并重建
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "$BEFORE"
+          test "$(git diff --name-only "$BEFORE" HEAD)" = data/atlas-access.json
+          git diff --exit-code --quiet origin/gh-pages HEAD -- setup.html README.md UPDATES.md data/catalog.json data/tools.csv index.html scripts/layout.html assets topics
+          test -f data/atlas-access.json && test ! -L data/atlas-access.json
+          node scripts/lock.cjs apply < data/atlas-access.json
+          python3 -B scripts/build.py
+          grep -q 'id="sealed"' index.html
+          python3 -B scripts/check.py
+          node scripts/test-ui.cjs
+      - name: 同时更新目录与发布分支
+        id: save
+        run: |
+          set -euo pipefail
+          files=(assets/lock.json README.md index.html scripts/layout.html)
+          git rm -- data/atlas-access.json
+          git add -- "${files[@]}"
+          git diff --exit-code --quiet
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "更新图谱访问配置 · ${GITHUB_SHA:0:7}"
+          built=$(git rev-parse HEAD)
+          site="$RUNNER_TEMP/atlas-pages"
+          git worktree add --detach "$site" origin/gh-pages
+          git -C "$site" restore --source="$built" --staged --worktree -- "${files[@]}"
+          git -C "$site" commit -m "发布加密图谱 · ${built:0:7}"
+          page=$(git -C "$site" rev-parse HEAD)
+          git push --atomic origin "$built:refs/heads/main" "$page:refs/heads/gh-pages"
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+      - name: 请求 Pages 构建并核对线上文件
+        if: steps.save.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          rev=$(sha256sum index.html | cut -c1-12)
+          for i in {1..32}; do
+            if curl -fsS --max-time 12 "https://ethanzaiyu.github.io/zzy-bridge-oss-list/?rev=$rev&attempt=$i" -o "$RUNNER_TEMP/site.html" && cmp -s index.html "$RUNNER_TEMP/site.html"; then
+              echo "已核对在线图谱 $rev" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 8
+          done
+          echo "::error::已提交，尚未确认线上图谱版本"
+          exit 1

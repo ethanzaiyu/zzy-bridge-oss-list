@@ -2,7 +2,9 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
-import csv, json, hashlib, re, xml.etree.ElementTree as ET
+import csv, json, hashlib, re, base64, subprocess, sys, xml.etree.ElementTree as ET
+sys.dont_write_bytecode=True
+from build import renderWeb
 R=Path(__file__).resolve().parents[1]
 def read(p):
     return (R/p).read_text(encoding="utf-8")
@@ -39,7 +41,32 @@ class Scan(HTMLParser):
                 assert 'noopener' in a.get('rel','')
             if a.get('href','').startswith('https://'):
                 self.urls.add(a["href"])
-web=read("index.html")
+# Regenerate the pre-encryption application in memory for link and data checks.
+locked=read('index.html')
+web=renderWeb(personal=True).strip()+'\n'
+assert 'id="app"' not in locked and 'id="dataset"' not in locked and 'data/catalog.json' not in locked
+assert not any(t['url'] in locked for t in data)
+profile=json.loads(read('assets/lock.json'))
+owner=read('setup.html')
+assert owner.count('type="password"')==2 and "connect-src 'none'" in owner and "form-action 'none'" in owner
+assert 'assets/setup.js' in owner and 'atlas-access.json' in owner
+if profile=={'state':'pending'}:
+    assert 'id="awaiting"' in locked and './setup.html' in locked
+    assert '<script' not in locked and '@@' not in locked
+else:
+    assert '<script id="sealed" type="application/json">' in locked
+    assert '<input id="pass" type="password"' in locked
+    packet=json.loads(locked.split('id="sealed" type="application/json">')[1].split('</script>')[0])
+    assert set(profile)=={'public','lock'} and packet['v']==1 and packet['lock']==profile['lock']
+    assert len(base64.b64decode(packet['box']['data']))==len(web.encode('utf-8'))+16
+    assert len(base64.b64decode(packet['box']['iv']))==12
+    assert len(base64.b64decode(packet['box']['key']))==384
+    assert locked.split('<script>')[1].split('</script>')[0]==read('assets/lock-client.js')
+    for full in [web,locked]:
+        js=full.split('<script>')[1].split('</script>')[0]
+        token='sha256-'+base64.b64encode(hashlib.sha256(js.encode()).digest()).decode()
+        assert token in locked
+subprocess.run(['node',str(R/'scripts/lock.cjs'),'test'],check=True)
 revision=hashlib.sha256((R/"index.html").read_bytes()).hexdigest()[:12]
 fixture=read('scripts/layout.html')
 assert fixture.count("?rev="+revision)==fixture.count('<iframe ')+1

@@ -131,5 +131,7 @@ dialog.wide{width:min(780px,94vw)}dialog::backdrop{background:#0d204d5c;backdrop
  .board .switch{gap:7px}.board .switch button{font-size:12px}
  .board #homeActions button{font-size:11px}.board #homeActions .textlink span{display:none}
 }
+@media(min-width:761px) and (max-width:870px){.controls #git{display:none}.head{gap:12px}.bar nav{gap:10px}}
+@media(max-width:354px){.controls button{width:34px}.head{gap:6px}.head .brand{font-size:17px}}
 @media print{.bar,#dock,.pager,.searchbar,.controls,button,.foot,.boxnote,.compareTabs,#toTop{display:none!important}body{background:white;color:black}.tool,.twin{break-inside:avoid}.grid{display:block}.tool{margin-bottom:5px}.description{display:block!important}.tool .name:after{content:"  " attr(href);font-size:9pt;word-break:break-all}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}

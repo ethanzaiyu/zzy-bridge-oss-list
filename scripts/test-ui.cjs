@@ -1,6 +1,11 @@
 // Exercise the shipped inline script with an in-memory DOM stub. No network access.
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path')
-const html=fs.readFileSync(process.argv[2]||path.join(__dirname,'../index.html'),'utf8')
+const page=fs.readFileSync(process.argv[2]||path.join(__dirname,'../index.html'),'utf8')
+const html=(page.includes('id="sealed" type="application/json"')||page.includes('id="awaiting"'))
+ ? require('node:child_process').execFileSync('python3',['-B','-c',
+   'from build import renderWeb;import sys;sys.stdout.buffer.write(renderWeb(personal=True).encode("utf-8"))'],
+   {cwd:__dirname,encoding:'utf8',maxBuffer:8388608})
+ : page
 const source=html.split('<script>')[1].split('</script>')[0]
 for(const width of [320,390,768,1280]){
  const elements={},memory={}
