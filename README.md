@@ -11,7 +11,7 @@
 
 [最近更新 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=updates)　·　[收录记录](UPDATES.md)　·　2026-12-18
 
-<sub>交互图谱正在等待所有者设置访问密码。下方分类清单、代码和数据均可公开查阅。</sub>
+<sub>交互图谱需要访问密码。下方分类清单、代码和数据均可公开查阅。</sub>
 
 ## 常用入口
 
