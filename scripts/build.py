@@ -2,7 +2,7 @@
 from pathlib import Path
 from urllib.parse import urlsplit
 from html import escape as h
-import csv,json,re,sys
+import csv,json,re,sys,hashlib
 from collections import Counter
 R=Path(__file__).resolve().parents[1]
 url='https://github.com/ethanzaiyu/zzy-bridge-oss-list'
@@ -181,6 +181,25 @@ def renderWeb(personal=False):
  assert '@@' not in s
  if personal:return s
  output('index.html',s)
+ # A cached iframe can otherwise show a different version from the deployed page.
+ rev=hashlib.sha256((R/'index.html').read_bytes()).hexdigest()[:12]
+ output('scripts/layout.html','''<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bridge Atlas · 窄屏预览</title>
+<style>
+body{margin:0;padding:12px;font:14px/1.5 system-ui;background:#e5eaf4;color:#13294e}main{display:flex;gap:18px;overflow:auto;padding:8px 1px}iframe{border:0;border-radius:14px;box-shadow:0 0 0 1px #c6d3eb;display:block;margin-top:5px}a{color:#204aae}section{flex:none}
+</style>
+<a href="../index.html?rev=__REV__">返回图谱</a>　·　窄屏预览　<small>__REV__</small>
+<main>
+<section>390 × 844　首页<iframe title="手机首页" src="../index.html?rev=__REV__" width="390" height="844"></iframe></section>
+<section>375 × 812　资源库<iframe title="手机资源库" src="../index.html?rev=__REV__#view=all" width="375" height="812"></iframe></section>
+<section>320 × 650　桥梁档案<iframe title="小屏对比" src="../index.html?rev=__REV__#view=bridges" width="320" height="650"></iframe></section>
+<section>768 × 960　平板<iframe title="平板首页" src="../index.html?rev=__REV__" width="768" height="960"></iframe></section>
+<section>320 × 650　资源库<iframe title="小屏资源库" src="../index.html?rev=__REV__#view=all" width="320" height="650"></iframe></section>
+</main></html>
+'''.replace('__REV__',rev))
 if __name__=='__main__':
  renderMD();renderStudies();renderCSV();renderWeb()
  print('Built',N,'entries in',G,'groups and',T,'workflows.',dict(ck))
