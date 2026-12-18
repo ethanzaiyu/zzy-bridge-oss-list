@@ -59,14 +59,16 @@ def renderMD():
   <strong>{N} 个独立入口</strong>　·　{G} 个方向　·　{T} 条实战路线
 </p>
 <p align="center">
-  <a href="#目录">全部资源</a> · <a href="ROUTES.md">实战路线</a> · <a href="#优先试用">优先试用</a> · <a href="METHOD.md">核验说明</a>
+  <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/"><strong>打开在线图谱 ↗</strong></a> · <a href="#目录">全部资源</a> · <a href="ROUTES.md">实战路线</a> · <a href="METHOD.md">核验说明</a>
 </p>
 
 从一根拉索的频率识别，到一座城市的管网与桥梁韧性。**点击资源名直达上游**。每个项目写明能解决的问题、使用方式和核查线索。
 
-**[下载交互版 HTML](https://raw.githubusercontent.com/ethanzaiyu/zzy-bridge-oss-list/main/index.html)**　·　[浏览 CSV](data/tools.csv)　·　[结构化数据](data/catalog.json)
+[20 项优先试用](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=focus) · [按任务选工具](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways) · [数据基准](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=datasets)
 
-> 在浏览器中打开下载的 HTML，即可搜索、收藏、筛选替代软件、导出 CSV 或复制 Codex / Claude Code 试用任务。若看到源码，请在 [文件页](index.html) 点击下载图标。GitHub 下方的目录可直接使用。
+**[下载离线版 HTML](https://raw.githubusercontent.com/ethanzaiyu/zzy-bridge-oss-list/main/index.html)**　·　[浏览 CSV](data/tools.csv)　·　[结构化数据](data/catalog.json)
+
+> [在线版](https://ethanzaiyu.github.io/zzy-bridge-oss-list/)支持搜索、收藏、筛选替代软件、导出 CSV 和复制 Codex / Claude Code 试用任务。需离线使用时，在 [HTML 文件页](index.html) 点击下载图标并用浏览器打开。
 
 ## 优先试用
 

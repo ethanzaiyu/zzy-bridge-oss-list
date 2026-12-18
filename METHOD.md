@@ -1,6 +1,6 @@
 # 收录、核查与复现
 
-[返回图谱](README.md) · [实战路线](ROUTES.md) · [原始目录](data/catalog.json) · [CSV](data/tools.csv)
+[在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) · [返回图谱](README.md) · [实战路线](ROUTES.md) · [原始目录](data/catalog.json) · [CSV](data/tools.csv)
 
 ## 怎样看一项资源
 
@@ -53,5 +53,7 @@ python3 scripts/check.py
 ```
 
 编辑 [catalog.json](data/catalog.json) 中的资源、方向、优先试用和路线，网页模板在 [template.html](assets/template.html)。检查主链接、分组、路线引用、包名、目录锚点和导出文件。不要在未重查来源时刷新核对日期。静态测试不发起外部请求。
+
+在线版从 `gh-pages` 分支根目录发布。更新主分支内容后，将审核过的网页同步到发布分支，并在 Actions 检查部署结果。个人工作材料不要同步到这些公开分支。
 
 使用 [index.html](index.html) 时先下载，再用浏览器打开。交互版使用本地存储保存收藏，清除浏览器数据可能清空选择。导出的 CSV 可用于留存。一些文件预览器不执行 JavaScript，仍可用 GitHub 目录访问全部资源。
